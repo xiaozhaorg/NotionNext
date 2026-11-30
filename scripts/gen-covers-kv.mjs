@@ -258,7 +258,15 @@ function colorize(line, state) {
   }
   if (rest && !state.latinUsed) {
     const m = /[A-Za-z][A-Za-z0-9+.#:/-]*/.exec(rest);
-    if (m) { push(rest.slice(0, m.index), "#ffffff"); push(m[0], CYAN); state.latinUsed = true; rest = rest.slice(m.index + m[0].length); }
+    if (m) {
+      push(rest.slice(0, m.index), "#ffffff");
+      let word = m[0];
+      let after = rest.slice(m.index + word.length);
+      // 相邻两个拉丁词之间的空格并入前一个 span，避免 satori 吞掉边界空格
+      const sp = /^ +/.exec(after);
+      if (sp && /^[A-Za-z]/.test(after.slice(sp[0].length))) { word += "\u00A0".repeat(sp[0].length); after = after.slice(sp[0].length); }
+      push(word, CYAN); state.latinUsed = true; rest = after;
+    }
   }
   if (rest && !state.numUsed) {
     const m = /[0-9]+[+A-Za-z%]*/.exec(rest);

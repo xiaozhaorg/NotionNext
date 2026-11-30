@@ -643,6 +643,14 @@
     "headline": "Agent Skills, Written to Spec",
     "subhead": "Your tutorial has invalid fields"
   },
+  "agent-skills-vs-mcp": {
+    "headline": "Agent Skills 和 MCP 区别",
+    "subhead": "一个给工具，一个给规矩"
+  },
+  "agent-skills-vs-mcp-en": {
+    "headline": "Agent Skills vs MCP",
+    "subhead": "Tools vs rules, and when to use both"
+  },
   "build-your-own-skill": {
     "headline": "从零做一个自己的 Skill",
     "subhead": "定义 · 规范 · 测试 全流程手把手"
