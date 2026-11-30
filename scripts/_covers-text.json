@@ -643,6 +643,14 @@
     "headline": "Agent Skills, Written to Spec",
     "subhead": "Your tutorial has invalid fields"
   },
+  "cloudflare-tunnel-slow": {
+    "headline": "Cloudflare Tunnel 慢怎么解决",
+    "subhead": "先定位瓶颈，再对症提速"
+  },
+  "cloudflare-tunnel-slow-en": {
+    "headline": "Cloudflare Tunnel Slow?",
+    "subhead": "Find the bottleneck, then fix it"
+  },
   "agent-skills-vs-mcp": {
     "headline": "Agent Skills 和 MCP 区别",
     "subhead": "一个给工具，一个给规矩"
