@@ -643,6 +643,14 @@
     "headline": "Agent Skills, Written to Spec",
     "subhead": "Your tutorial has invalid fields"
   },
+  "idm-trial-and-alternatives": {
+    "headline": "IDM 不激活能用吗",
+    "subhead": "30 天试用后会发生什么"
+  },
+  "idm-trial-and-alternatives-en": {
+    "headline": "Do You Need to Activate IDM?",
+    "subhead": "Trial limits and 4 free alternatives"
+  },
   "cloudflare-tunnel-slow": {
     "headline": "Cloudflare Tunnel 慢怎么解决",
     "subhead": "先定位瓶颈，再对症提速"
