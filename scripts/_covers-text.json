@@ -651,6 +651,14 @@
     "headline": "Do You Need to Activate IDM?",
     "subhead": "Trial limits and 4 free alternatives"
   },
+  "cloudflare-ip-selected-risk": {
+    "headline": "优选 IP 会被封吗",
+    "subhead": "失效原因 · 自动切换 · 值不值得折腾"
+  },
+  "cloudflare-ip-selected-risk-en": {
+    "headline": "Do Fast Cloudflare IPs Stop Working?",
+    "subhead": "Degradation, auto-switching, and when to bother"
+  },
   "cloudflare-tunnel-slow": {
     "headline": "Cloudflare Tunnel 慢怎么解决",
     "subhead": "先定位瓶颈，再对症提速"
