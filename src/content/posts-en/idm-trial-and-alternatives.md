@@ -64,6 +64,8 @@ The closest free equivalent to IDM, sometimes called "the free IDM." The interfa
 
 **Official site**: [neatdownloadmanager.com](https://www.neatdownloadmanager.com/)
 
+**On a Chinese UI**: NDM ships in English only, with no in-app language switch. Community patches exist ([Windows](https://github.com/lygtdj/NeatDownloadManager-zh) / [macOS](https://github.com/hardwin2023/NeatDownloadManager-zh)), but they modify the app binary, may trigger antivirus warnings, and need reapplying after every update. If you need a Chinese interface, Motrix or FDM support it natively.
+
 ### Free Download Manager (FDM)
 
 An established open-source cross-platform tool, around as long as IDM. Beyond regular downloads it handles BitTorrent — something IDM doesn't. The UI isn't as IDM-like as NDM's, but it's open source and covers more protocols.

@@ -63,6 +63,8 @@ IDM 的授权校验在本地，脚本改的是本地状态。所以：
 
 **官网**：[neatdownloadmanager.com](https://www.neatdownloadmanager.com/)
 
+**关于中文界面**：NDM 官方只有英文，设置里没有语言选项，网上说的"在设置里切换简体中文"是错的。想要中文只有两条路：用第三方汉化补丁（[Windows 版](https://github.com/lygtdj/NeatDownloadManager-zh) / [macOS 版](https://github.com/hardwin2023/NeatDownloadManager-zh)），它们直接改程序文件，杀毒软件可能误报，版本更新后会失效，也不是官方项目，风险自己评估；或者干脆换成原生支持中文的 Motrix 或 FDM，省事得多。
+
 ### Free Download Manager（FDM）
 
 老牌开源工具，跨平台，历史和 IDM 一样长。除了常规下载，还支持 BT 和种子——这是 IDM 没有的。界面没有 NDM 那么像 IDM，但胜在功能面和开源透明。
