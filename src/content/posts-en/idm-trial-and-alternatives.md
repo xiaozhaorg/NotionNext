@@ -62,17 +62,25 @@ These aren't compromised substitutes — they're legitimate options. Pick by how
 
 The closest free equivalent to IDM, sometimes called "the free IDM." The interface and workflow follow IDM closely: browser extension for grabbing downloads, multithreading, resume support. If you use IDM for those core features, switching costs almost nothing.
 
+**Official site**: [neatdownloadmanager.com](https://www.neatdownloadmanager.com/)
+
 ### Free Download Manager (FDM)
 
 An established open-source cross-platform tool, around as long as IDM. Beyond regular downloads it handles BitTorrent — something IDM doesn't. The UI isn't as IDM-like as NDM's, but it's open source and covers more protocols.
+
+**Official site**: [freedownloadmanager.org](https://www.freedownloadmanager.org/)
 
 ### Motrix
 
 A modern open-source downloader based on aria2, available on Windows, macOS and Linux. It handles HTTP, FTP, BitTorrent and magnet links, and can act as a graphical front end for aria2. If you want a clean interface and broad protocol support, start here.
 
+**Official site**: [motrix.app](https://motrix.app/)
+
 ### aria2
 
 The engine behind the previous three. Pure command line, no interface, but extremely light and stable, and happy running on a server indefinitely. Good if you're comfortable with a terminal or want to wire downloading into your own scripts and automation. For everyday use, pick one of the three above.
+
+**Official site**: [aria2.github.io](https://aria2.github.io/)
 
 **Quick guide**: IDM feel → NDM; open source plus torrents → FDM; good UI plus protocols → Motrix; scriptable → aria2.
 

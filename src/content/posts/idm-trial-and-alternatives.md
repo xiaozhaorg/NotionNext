@@ -61,17 +61,25 @@ IDM 的授权校验在本地，脚本改的是本地状态。所以：
 
 最接近 IDM 的免费替代，也有人叫它"免费版 IDM"。界面和用法都照着 IDM 来，浏览器扩展抓下载、多线程加速、断点续传都有。如果你用 IDM 就是为了那几样核心功能，换它几乎零学习成本。
 
+**官网**：[neatdownloadmanager.com](https://www.neatdownloadmanager.com/)
+
 ### Free Download Manager（FDM）
 
 老牌开源工具，跨平台，历史和 IDM 一样长。除了常规下载，还支持 BT 和种子——这是 IDM 没有的。界面没有 NDM 那么像 IDM，但胜在功能面和开源透明。
+
+**官网**：[freedownloadmanager.org](https://www.freedownloadmanager.org/)
 
 ### Motrix
 
 国产开源下载器，基于 aria2，界面是现代风格，支持 Windows/macOS/Linux。它同时处理 HTTP、FTP、BT、磁力链接，还能当 aria2 的图形前端用。如果你喜欢清爽的界面和多协议支持，这个是首选。
 
+**官网**：[motrix.app](https://motrix.app/)
+
 ### aria2
 
 上面三个的"内核"。纯命令行，没有界面，但极其轻量、稳定，能挂在服务器上长期跑。适合愿意折腾、或者想把它接进自己脚本和自动化流程的人。日常下载用前面三个就够了，除非你有自动化的需求。
+
+**官网**：[aria2.github.io](https://aria2.github.io/)
 
 **快速判断**：想要 IDM 手感 → NDM；想要开源 + BT → FDM；想要好看 + 多协议 → Motrix；想要能写进脚本 → aria2。
 
