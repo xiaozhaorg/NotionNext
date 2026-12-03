@@ -651,6 +651,14 @@
     "headline": "Do You Need to Activate IDM?",
     "subhead": "Trial limits and 4 free alternatives"
   },
+  "xinblog": {
+    "headline": "XinBlog 是什么",
+    "subhead": "零服务器成本 · 也有代价"
+  },
+  "xinblog-en": {
+    "headline": "XinBlog Review",
+    "subhead": "A free blog on Cloudflare, with tradeoffs"
+  },
   "cloudflare-ip-selected-risk": {
     "headline": "优选 IP 会被封吗",
     "subhead": "失效原因 · 自动切换 · 值不值得折腾"
