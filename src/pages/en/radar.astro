@@ -28,7 +28,7 @@ const categoryNames: Record<string, string> = {
   offline: "Offline", edu: "Education", invite: "Invites", carpool: "Carpool", dev: "Dev",
   trade: "Trading", design: "Design", security: "Security", other: "Other",
 };
-const categories = (stats?.byCategory ?? []).map((c: any) => ({
+const categories: { key: string; label: string; n: number }[] = (stats?.byCategory ?? []).map((c: any) => ({
   key: c.category,
   label: categoryNames[c.category] ?? c.category,
   n: c.n,
