@@ -1,6 +1,7 @@
 ---
 import { SITE } from "@/config";
 import { htmlLang, ogLocale, localeFromPath, getAltURL, type Locale } from "@/locales/ui";
+import type { FaqItem } from "@/utils/faq";
 import "@/styles/global.css";
 
 interface Props {
@@ -23,6 +24,8 @@ interface Props {
   noindex?: boolean;
   /** 封面图的描述性 alt 文本（文章详情页可传 coverAlt） */
   imageAlt?: string;
+  /** 文章页的问答对，用于输出 FAQPage 结构化数据 */
+  faq?: FaqItem[];
 }
 
 const {
@@ -37,6 +40,7 @@ const {
   altURL,
   noindex = false,
   imageAlt,
+  faq,
 } = Astro.props;
 
 // 自动推断 locale
@@ -122,6 +126,18 @@ if (type === "article") {
     keywords: tags?.join(", "),
     inLanguage: htmlLang(currentLocale),
   });
+
+  // FAQPage：仅当正文确实提取到疑问式问答对时输出，避免空 schema 干扰
+  if (faq && faq.length > 0) {
+    schemas.push({
+      "@type": "FAQPage",
+      mainEntity: faq.map((f) => ({
+        "@type": "Question",
+        name: f.question,
+        acceptedAnswer: { "@type": "Answer", text: f.answer },
+      })),
+    });
+  }
 }
 
 // BreadcrumbList 面包屑 JSON-LD

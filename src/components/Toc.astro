@@ -1,0 +1,110 @@
+---
+import { t, type Locale } from "@/locales/ui";
+
+interface Props {
+  headings: { depth: number; slug: string; text: string }[];
+  locale?: Locale;
+}
+
+const { headings, locale = "zh" } = Astro.props;
+const items = headings.filter((h) => (h.depth === 2 || h.depth === 3) && h.slug);
+---
+
+{items.length >= 2 && (
+  <details class="toc" open>
+    <summary>{t(locale, "toc_title")}<span class="toc-toggle" aria-hidden="true">−</span></summary>
+    <nav aria-label={t(locale, "toc_title")}>
+      <ol>
+        {items.map((h) => (
+          <li class={h.depth === 3 ? "toc-sub" : ""}>
+            <a href={`#${h.slug}`} data-toc-link={h.slug}>{h.text}</a>
+          </li>
+        ))}
+      </ol>
+    </nav>
+  </details>
+)}
+
+<script>
+  function initToc() {
+    const details = document.querySelector<HTMLDetailsElement>(".toc");
+    if (!details || details.dataset.ready) return;
+    details.dataset.ready = "1";
+
+    const toggle = details.querySelector<HTMLElement>(".toc-toggle");
+    details.addEventListener("toggle", () => {
+      if (toggle) toggle.textContent = details.open ? "−" : "+";
+    });
+
+    const links = Array.from(details.querySelectorAll<HTMLAnchorElement>("a[data-toc-link]"));
+    if (!links.length || !("IntersectionObserver" in window)) return;
+
+    const bySlug = new Map(links.map((a) => [a.dataset.tocLink!, a]));
+    const targets = Array.from(document.querySelectorAll<HTMLElement>(".prose h2[id], .prose h3[id]"));
+    const visible = new Set<string>();
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const e of entries) {
+          const id = (e.target as HTMLElement).id;
+          if (e.isIntersecting) visible.add(id);
+          else visible.delete(id);
+        }
+        const first = targets.find((el) => visible.has(el.id));
+        links.forEach((a) => a.classList.remove("active"));
+        if (first) bySlug.get(first.id)?.classList.add("active");
+      },
+      { rootMargin: "-80px 0px -70% 0px", threshold: 0 }
+    );
+    targets.forEach((el) => observer.observe(el));
+  }
+
+  initToc();
+  document.addEventListener("astro:page-load", initToc);
+</script>
+
+<style>
+  .toc {
+    margin: 0 0 1.75rem;
+    padding: 0.9rem 1.1rem;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background: color-mix(in srgb, var(--color-primary) 4%, var(--color-card));
+  }
+  .toc summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--color-text);
+    list-style: none;
+  }
+  .toc summary::-webkit-details-marker { display: none; }
+  .toc-toggle {
+    color: var(--color-text-muted);
+    font-weight: 400;
+  }
+  .toc nav { margin-top: 0.7rem; }
+  .toc ol {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    max-height: 15rem;
+    overflow-y: auto;
+  }
+  .toc li { margin: 0.2rem 0; }
+  .toc li.toc-sub { padding-left: 1rem; }
+  .toc a {
+    display: block;
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: var(--color-text-muted);
+    text-decoration: none;
+    padding: 0.15rem 0;
+    transition: color var(--transition-base);
+  }
+  .toc a:hover,
+  .toc a.active { color: var(--color-primary); }
+</style>

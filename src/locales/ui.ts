@@ -29,6 +29,7 @@ const zh = {
 
   // Related posts
   related_title: "📚 相关阅读",
+  toc_title: "本文目录",
 
   // Tags page
   tags_all: "🏷️ 所有标签",
@@ -106,6 +107,7 @@ const en = {
 
   // Related posts
   related_title: "📚 Related Posts",
+  toc_title: "On this page",
 
   // Tags page
   tags_all: "🏷️ All Tags",
