@@ -43,13 +43,17 @@ Short version: for small single-file edits they're close. Once a change spans se
 
 ## What Does It Cost?
 
+Cursor has three tiers — Free, Pro, and Business — and most individuals pick between the free tier and the $20 Pro plan.
+
 - **Free:** 2,000 AI completions per month — enough for light use
 - **Pro:** $20/month
 - **Business:** $40/month
 
 Try the free tier for a week before paying.
 
-## The Traps to Know Before You Switch
+## What Should You Know Before Switching?
+
+Lay the pros and cons out before you move — code privacy and extension compatibility are the two that are easiest to overlook.
 
 Pros:
 
@@ -66,6 +70,8 @@ Cons:
 - $20/month isn't cheap
 
 ## Should You Switch?
+
+It depends on how you work and where you work — match yourself to the case below.
 
 - Code every day, heavy AI user → yes, worth it
 - Long-time VS Code user → try the free tier first

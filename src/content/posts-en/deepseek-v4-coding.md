@@ -84,6 +84,8 @@ Code you already wrote against the OpenAI SDK mostly runs as-is. That's a big pa
 
 ## Why Is It So Cheap?
 
+It's not corner-cutting — the savings come from architecture and strategy choices.
+
 - Self-developed MoE architecture — only part of the model activates per inference
 - Aggressive inference optimization
 - The team is focused on AGI, not monetizing the API yet
@@ -98,6 +100,8 @@ Code you already wrote against the OpenAI SDK mostly runs as-is. That's a big pa
 In short: high-volume, low-complexity tasks are where it shines.
 
 ## What to Know Before You Switch
+
+Know a few things up front so the switch doesn't catch you off guard.
 
 - Possible rate limiting during peak hours
 - Long-context performance is a bit weaker than GPT's

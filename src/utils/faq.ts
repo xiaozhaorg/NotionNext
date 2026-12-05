@@ -4,7 +4,7 @@ export interface FaqItem {
 }
 
 const QUESTION =
-  /[?？]|[吗呢吧]$|怎么|如何|为什么|什么|哪些|能不能|要不要|值不值|有没有|是不是$|^\s*(is|are|do|does|can|should|why|how|what|which|when)\b/i;
+  /[?？]|[吗呢吧]$|怎么|如何|为什么|什么|多少|哪些|在哪|能不能|要不要|该不该|行不行|值不值|有没有|是不是$|^\s*(is|are|do|does|can|should|why|how|what|which|when)\b/i;
 const MAX_ANSWER = 300;
 
 function cleanInline(s: string): string {
