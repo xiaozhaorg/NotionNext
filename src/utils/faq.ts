@@ -4,7 +4,7 @@ export interface FaqItem {
 }
 
 const QUESTION =
-  /[?？]$|[吗呢吧]$|怎么|如何|为什么|什么|哪些|能不能|要不要|值不值|有没有|是不是$|^\s*(is|are|do|does|can|should|why|how|what|which|when)\b/i;
+  /[?？]|[吗呢吧]$|怎么|如何|为什么|什么|哪些|能不能|要不要|值不值|有没有|是不是$|^\s*(is|are|do|does|can|should|why|how|what|which|when)\b/i;
 const MAX_ANSWER = 300;
 
 function cleanInline(s: string): string {
@@ -36,8 +36,11 @@ export function extractFaqs(body: string, max = 8): FaqItem[] {
   for (let i = 0; i < lines.length; i++) {
     const m = /^#{2,3}\s+(.+?)\s*$/.exec(lines[i]);
     if (!m) continue;
-    const question = cleanInline(m[1]);
+    let question = cleanInline(m[1]);
     if (!question || !QUESTION.test(question)) continue;
+    // 「疑问+结论」钩子式标题：只保留问号前的疑问部分作为问题
+    const qMark = question.search(/[?？]/);
+    if (qMark > 0) question = question.slice(0, qMark + 1);
 
     const paragraphs: string[] = [];
     let inFence = false;

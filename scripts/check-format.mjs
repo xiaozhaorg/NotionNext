@@ -99,9 +99,17 @@ for (const base of BASES) {
     }
 
     // 检测 5: 正文有代码/命令但无 ``` 包裹
+    // 先标记 fenced 代码块内的行，避免把合法命令误判为裸命令
+    const inFence = bodyLines.map(() => false);
+    let fence = false;
+    bodyLines.forEach((l, i) => {
+      if (/^\s*```/.test(l)) { fence = !fence; return; }
+      inFence[i] = fence;
+    });
     const bareCode = bodyLines
       .map((l, i) => ({ l, i }))
-      .filter(({ l }) => {
+      .filter(({ l, i }) => {
+        if (inFence[i]) return false;
         const trimmed = l.trim();
         return trimmed.length > 5 && trimmed.length < 120 &&
           !/#{1,6}\s/.test(trimmed) &&

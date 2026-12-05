@@ -706,5 +706,13 @@
   "tailscale-connected-cant-reach-lan-en": {
     "headline": "Connected, But LAN Is Dead",
     "subhead": "Why Tailscale can't reach your NAS, and the fix"
+  },
+  "docker-running-but-cant-access": {
+    "headline": "容器在跑，却打不开",
+    "subhead": "Docker 端口访问不通？一条链排到根因"
+  },
+  "docker-running-but-cant-access-en": {
+    "headline": "Running, But Not Reachable",
+    "subhead": "Why Docker ports won't open, and where to look"
   }
 }
