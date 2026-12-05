@@ -15,7 +15,7 @@ zhSlug: "github-actions-advanced"
 
 Here are five techniques you can apply today, each with working configuration.
 
-## 1. Dependency Caching
+## 1. How Do You Cache Dependencies?
 
 A cache in the wrong place is worse than no cache.
 
@@ -80,7 +80,7 @@ When you need finer control, use `actions/cache` directly:
 | Cache mysteriously misses | Caches are scoped per branch and cannot read unrelated branches; fork PRs cannot read them either |
 | Cache gets slower over time | 10 GB per repo, LRU eviction. Don't use one giant key prefix to keep things simple |
 
-## 2. Matrix Builds
+## 2. How Do You Use Matrix Builds?
 
 A matrix fans one job out across a set of configurations. The syntax is trivial; `fail-fast` is the part that matters.
 
@@ -132,7 +132,7 @@ A 20-minute suite split four ways finishes in about 5 minutes:
 
 Vitest and Jest support `--shard` natively; Playwright takes the same flag.
 
-## 3. Scheduled Workflows
+## 3. How Do You Schedule Workflows?
 
 `schedule` uses POSIX cron: five fields, **minute hour day-of-month month day-of-week**.
 
@@ -160,7 +160,7 @@ on:
   workflow_dispatch:            # Allows running it by hand from the Actions tab
 ```
 
-## 4. Secret Management
+## 4. How Do You Manage Secrets?
 
 ### Pick the right scope
 
@@ -217,7 +217,7 @@ permissions:
 
 The tradeoff is manual upgrades. Let Dependabot open the PRs for you.
 
-## 5. Reusable Workflows
+## 5. How Do You Reuse Workflows?
 
 When several repos share build steps, don't copy YAML. Define a reusable workflow with `workflow_call`:
 

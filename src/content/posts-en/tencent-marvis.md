@@ -10,11 +10,13 @@ coverAlt: "A laptop and work notes on a tidy office desk"
 zhSlug: "tencent-marvis"
 ---
 
-Tencent's Yingyongbao (App Store) team officially launched Marvis in May 2026 — an OS-level AI assistant that pays homage to Iron Man's Jarvis.
+Want AI to actually do your work, but it only answers one question at a time and stalls on anything complex?
 
-Unlike traditional chatbots, once Marvis is installed you'll see six little "workhorses" each doing their own job in a virtual office. These are Marvis's six built-in expert agents, standing by 24/7.
+Tencent's Yingyongbao team launched **Marvis** — an OS-level AI assistant that takes a different route: install it and you'll see six little "workhorses" in a virtual office, six expert Agents on call 24/7. Say one thing, and they split the job.
 
-## Six Agents: An AI Team That Works for You
+Who are the six Agents, what can they do for you, is 10 million tokens a day really free, and is it any good in practice? Here's my hands-on take.
+
+## What Can the Six Agents Actually Do?
 
 Marvis's most innovative feature is its multi-agent collaboration architecture.
 
@@ -46,7 +48,7 @@ It turns your entire computer into a conversational smart object:
 
 It can even check whether your hardware can run a certain game smoothly, how healthy your battery is, and whether your network is working properly.
 
-## Efficiency Mode and Privacy Mode: Switch as Needed
+## How Do You Pick Efficiency or Privacy Mode?
 
 Marvis offers two working modes.
 
@@ -61,7 +63,7 @@ Interestingly, the device-cloud collaboration isn't a simple either/or choice. I
 
 This design both reduces token consumption and minimizes unnecessary data transfer.
 
-## Remote Control from Your Phone: A Personal Computer in Your Pocket
+## How Do You Control It from Your Phone?
 
 Marvis supports Windows, Mac, iOS, and Android, with seamless sync across devices under the same account.
 
@@ -71,7 +73,7 @@ Even when the computer is locked, you can remotely enter the password from your 
 
 Anything you can do on your computer, you can do remotely from your phone — truly creating a personal computer you can carry anywhere.
 
-## 10 Million Tokens Per Day: Genuinely Free
+## Is 10 Million Tokens a Day Really Free?
 
 Marvis launched with a major perk right out of the gate:
 

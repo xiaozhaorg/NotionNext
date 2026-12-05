@@ -19,7 +19,7 @@ Mac 自带的 Spotlight 能搜文件、算数学、开应用，但也就到此�
 
 这篇讲安装配置、必备扩展和自定义脚本。
 
-## 为什么选 Raycast？
+## 为什么用 Raycast，不用 Spotlight？
 
 - **启动极快**：输入响应几乎没有延迟，比 Spotlight 跟手
 - **扩展生态丰富**：几千个社区扩展，剪贴板、窗口管理、Git、GitHub、待办……
@@ -42,7 +42,7 @@ Mac 自带的 Spotlight 能搜文件、算数学、开应用，但也就到此�
 
 为什么用 `⌥ Space`：拇指自然位置，且不和系统快捷键冲突。这个改动是"从 Spotlight 迁移到 Raycast"的关键一步——不改快捷键，你永远会习惯性按回 `⌘ Space`。
 
-## 必备扩展
+## 哪些扩展必装？
 
 ### 效率类
 
@@ -170,7 +170,7 @@ echo "$(date '+%Y-%m-%d %H:%M') $1" >> ~/notes/inbox.md
 
 **脚本放在哪**：Raycast 设置 → **Extensions → Script Directories**，指定一个目录（比如 `~/raycast-scripts`），里面的可执行脚本自动成为命令。
 
-## AI 集成
+## AI 功能怎么用？
 
 Raycast 内置 AI 命令（免费版有额度限制）：
 
@@ -217,7 +217,7 @@ text: |
 
 设置 → **Extensions → Aliases**，把长命令名映射到一两个字符。用得多了，Raycast 会记住你的使用频率，常用命令自动排前面。
 
-## 我的推荐配置
+## 我的推荐配置是什么？
 
 如果只改五个设置：
 

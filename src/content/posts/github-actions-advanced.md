@@ -18,7 +18,7 @@ enSlug: "github-actions-advanced"
 
 这篇讲 5 个能立刻见效的进阶技巧，每个都附可用的 YAML。
 
-## 一、依赖缓存加速
+## 一、怎么给依赖加速？
 
 缓存用错地方，比不用还糟。
 
@@ -83,7 +83,7 @@ enSlug: "github-actions-advanced"
 | 缓存莫名失效 | 缓存按分支隔离，读不到不相关分支的缓存；fork 来的 PR 也读不到 |
 | 缓存越攒越慢 | 单仓库缓存上限 10 GB，LRU 淘汰。key 别图省事用一个大而全的前缀 |
 
-## 二、矩阵构建
+## 二、矩阵构建怎么用？
 
 矩阵是把一组配置展开成多个并行 job。关键不在语法，在 `fail-fast`。
 
@@ -135,7 +135,7 @@ jobs:
 
 Vitest 和 Jest 都原生支持 `--shard`，Playwright 用 `--shard` 参数同理。
 
-## 三、定时任务
+## 三、定时任务怎么配？
 
 `schedule` 用 POSIX cron，五个字段，**分钟 小时 日 月 星期**。
 
@@ -163,7 +163,7 @@ on:
   workflow_dispatch:            # 允许在 Actions 页面手动运行
 ```
 
-## 四、密钥管理
+## 四、密钥怎么管？
 
 ### 按作用域选对位置
 
@@ -220,7 +220,7 @@ permissions:
 
 缺点是升级得手动改。可以用 Dependabot 自动提 PR 来管这件事。
 
-## 五、可复用工作流
+## 五、工作流怎么复用？
 
 多个仓库的构建步骤雷同时，不要复制 YAML。用 `workflow_call` 定义一个可复用工作流：
 

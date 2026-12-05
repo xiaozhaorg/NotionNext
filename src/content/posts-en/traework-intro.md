@@ -10,9 +10,11 @@ coverAlt: "A blue tech-styled AI neural network concept image symbolizing TraeWo
 zhSlug: "traework-intro"
 ---
 
-If you follow ByteDance's TRAE lineup, you're probably already familiar with it — TraeCode is the AI-native IDE, while its "other half," **TraeWork**, is an AI platform focused on office work. Simply put: **you hand off a task, and it gets it done in the cloud** — from organizing documents and processing data to building web pages and putting together PPT decks, it's all within its wheelhouse.
+Want to hand documents, spreadsheets, or a PPT to AI — but not have it chew up your own machine for half an hour?
 
-This article covers what TraeWork is, how to use it, and how free users can stack up credits without spending a dime, with a new-user signup bonus at the end.
+ByteDance's TRAE ecosystem has **TraeWork**, the office-focused counterpart to the TraeCode IDE. You hand off a task and it runs in the cloud — your local machine is just a client, tasks run in parallel in the background, no local compute needed.
+
+Here's what it is, how to use it, how to stretch the free credits, and a new-user signup bonus at the end.
 
 ## 1. What Is TraeWork?
 
@@ -25,7 +27,7 @@ TraeWork is the **AI office platform** in ByteDance's TRAE ecosystem, complement
 
 Unlike running tasks on your local machine, TraeWork is built around **cloud execution**: once you create a task, it automatically processes it using cloud models. Your computer only needs a lightweight desktop client, and tasks can run in parallel in the background without eating up your local compute.
 
-## 2. What Kinds of Tasks Can It Handle?
+## 2. What Tasks Can It Actually Handle?
 
 According to its official positioning, TraeWork targets "all kinds of tasks." Common use cases include:
 
@@ -37,7 +39,7 @@ According to its official positioning, TraeWork targets "all kinds of tasks." Co
 
 You can think of it as a **cloud-based AI task workstation**: describe what you need clearly, and leave the rest to it.
 
-## 3. The Credit System: How It Works and How to Save
+## 3. How Do Credits Work and How Do You Save Them?
 
 TraeWork uses **credit-based billing**. TRAE credits come in two types:
 
@@ -68,7 +70,7 @@ On top of that, free users get exclusive subsidies when using built-in models (s
 
 Members also get a 75% discount (billed at 25% of the normal rate) on models like Seed-2.1-Turbo and Seed-Code. If you run low on credits, you can also buy more (1,000 credits / ¥50).
 
-## 4. My Hands-On Impressions
+## 4. How Is It in Real Use?
 
 The most noticeable thing after using it is that it's **"task-based" rather than "conversation-based"**: instead of burning time in endless back-and-forth chat, you write out your requirements, submit the task, and let the cloud run it — go do your own thing and come back to check the results when it's done. For repetitive, batch-style office work, it's a lot more efficient than asking an AI question by question.
 

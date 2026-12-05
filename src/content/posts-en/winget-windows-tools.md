@@ -10,7 +10,6 @@ coverAlt: "Close-up of densely packed chips and data cables on a green circuit b
 zhSlug: "winget-windows-tools"
 ---
 
-![image](/images/remote/1518770660439-4636190af475.webp)
 
 macOS has Homebrew, Linux has apt — and now Windows has winget.
 
@@ -21,13 +20,13 @@ winget ships built-in on Windows 11. On Windows 10 you need to install it manual
 - Install **App Installer** from the Microsoft Store
 - Or download it from GitHub: https://github.com/microsoft/winget-cli/releases
 
-## Common Commands
+## What Are the Common Commands?
 
-## Batch-Installing a Development Environment
+## How Do You Batch-Install a Dev Environment?
 
-## Combining with PowerShell Scripts
+## How Do You Combine It with PowerShell?
 
-## Recommended Software Packages
+## Which Packages Are Worth Installing?
 
 | Software | Package ID |
 | --- | --- |
@@ -39,7 +38,7 @@ winget ships built-in on Windows 11. On Windows 10 you need to install it manual
 | Obsidian | Obsidian.Obsidian |
 | Postman | Postman.Postman |
 
-## winget vs. Scoop
+## winget or Scoop — Which to Pick?
 
 | Aspect | winget | Scoop |
 | --- | --- | --- |

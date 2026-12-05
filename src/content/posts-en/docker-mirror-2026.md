@@ -16,7 +16,7 @@ If you use Docker in China, you have probably hit this wall: `docker pull nginx`
 
 This guide is a systematic rundown of the domestic Docker registry mirrors that are still working as of July 2026, all personally tested and verified.
 
-## 1. Why You Need a Registry Mirror
+## 1. Why Do Pulls Keep Timing Out?
 
 Docker Hub's official servers are overseas, so accessing them from China comes with several pain points:
 
@@ -229,7 +229,7 @@ Then point the Worker route at your custom domain and add it to `daemon.json`:
 
 > ⚠️ **Note:** The Cloudflare Workers free tier allows 100,000 requests per day. A team sharing one proxy may burn through that quickly — consider upgrading to a paid plan.
 
-## 9. Troubleshooting
+## 9. How Do You Troubleshoot?
 
 ### Q1: Still timing out after configuration?
 
@@ -266,7 +266,7 @@ Mirrors get blocked on a cycle. Track these channels for the latest working addr
 - 1Panel community forum
 - GitHub — search for `docker-mirror` projects
 
-## 10. Summary and Recommendations
+## 10. Which Option Is Worth Using?
 
 Configuring a registry mirror is now mandatory for using Docker in China in 2026. A few takeaways:
 

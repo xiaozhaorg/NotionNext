@@ -47,7 +47,7 @@ For multi-host, production-scale orchestration you will eventually want Kubernet
 
 ---
 
-## Installing Docker Compose
+## How Do You Install Docker Compose?
 
 Modern Docker Desktop and the Docker Engine ship Compose as a plugin, so on most systems the command is `docker compose` (with a space). The older standalone binary `docker-compose` (with a hyphen) is still around but considered legacy.
 
@@ -174,7 +174,7 @@ That removes the container and the network Compose created for it. Your `index.h
 
 ---
 
-## Common Docker Compose Commands
+## Which Commands Do You Use Every Day?
 
 These are the commands you will use 95% of the time. All of them must be run from the directory that contains `docker-compose.yml`.
 
@@ -549,7 +549,7 @@ On Docker Desktop and Swarm, this enforces hard limits. For the legacy `mem_limi
 
 ---
 
-## Best Practices
+## What Are the Best Practices?
 
 The example above works, but real projects need a few more habits to stay healthy over time.
 

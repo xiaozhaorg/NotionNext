@@ -1,7 +1,7 @@
 ---
 title: "Under 20MB with Support for 40+ Databases! This Open-Source DBX Client Is a Must-Have"
 pubDatetime: "2026-06-02T00:00:00.000Z"
-description: "Is Navicat too expensive and DBeaver too bloated? DBX is a free, lightweight, cross-platform open-source database client that comes in under 20MB and supports 40+ databases."
+description: "Is Navicat too expensive and DBeaver too bloated? DBX is a free, lightweight, cross-platform open-source database client — under 20MB, supporting 40+ databases."
 author: "Xiaozha"
 tags: ["Database", "Open Source"]
 draft: false
@@ -10,46 +10,31 @@ coverAlt: "Close-up of chips and data cables densely packed on a green circuit b
 zhSlug: "dbx-intro"
 ---
 
-## Under 20MB with Support for 40+ Databases!
+Navicat's license price makes you balk, and DBeaver feels heavy and slow? Want a database client that's free, open source, lightweight, and connects to all the mainstream databases?
 
-This open-source DBX client is a must-have.
+**DBX** is exactly that — a cross-platform client built with Rust + Tauri 2, under 20MB, supporting MySQL, PostgreSQL, SQLite, Redis, and 40+ more. Completely open source and free.
 
-### Introduction: Is Navicat Too Expensive and DBeaver Too Bloated?
+Lightweight, fast, multi-database — it ticks all three. Here's whether it's worth the switch.
 
-Have you been looking for a database client that is free and open source, lightweight and compact, yet still supports a wide range of mainstream databases?
+## What Can It Do
 
-Today, let me introduce a hidden gem I've come across — DBX.
+- **Ultra lightweight** — installer under 20MB, tiny disk footprint
+- **Cross-platform** — Windows, Linux, and macOS
+- **Low memory** — thanks to Rust and Tauri 2
+- **AI-powered** — built-in AI features for database work
+- **40+ databases** — MySQL, PostgreSQL, SQLite, Redis, and more
+- **Cloud sync** — WebDAV syncs your config across machines
+- **Code snippets** — common SQL snippets built in
 
-### What Is DBX?
+## How Do You Install It
 
-DBX is a cross-platform database client built on the Rust + Tauri 2 tech stack. It has a remarkably small footprint while supporting a rich variety of database types, including MySQL, PostgreSQL, SQLite, Redis, and more. Best of all, it's completely open source and free.
+Visit [https://dbxio.com/cn](https://dbxio.com/cn), pick the installer for your OS, download and install. Done.
 
-### Key Features of DBX
+## Summary
 
-- **Ultra lightweight:** The installer comes in at under 20MB and takes up very little disk space.
-- **Cross-platform:** Works on Windows, Linux, and macOS.
-- **Low memory usage:** Thanks to the design of the Rust language and the Tauri 2 framework.
-- **AI-powered:** Built-in AI features that double your database management efficiency.
-- **Broad database support:** 40+ databases, including MySQL, PostgreSQL, SQLite, Redis, and more.
-- **Cloud sync:** Supports WebDAV for syncing your configuration, so you don't have to set everything up again when you switch computers.
-- **Code snippets:** Comes with common SQL snippets built in to boost development efficiency.
-- **And more:** Continuously updated...
-
-### How to Install
-
-Visit the official website at [https://dbxio.com/cn](https://dbxio.com/cn), pick the installer that matches your operating system, and download and install it. That's all there is to it.
-
-### Summary
-
-If you're tired of Navicat's hefty price tag and DBeaver's bloated experience, give DBX a try — this open-source powerhouse weighs in at under 20MB.
-
-It's not only free, lightweight, and cross-platform, but it also supports mainstream databases like MySQL and Redis, and even comes with an AI assistant and cloud-based configuration sync.
-
-DBX open source repository: [https://github.com/t8y2/dbx](https://github.com/t8y2/dbx)
-
----
+If you're tired of Navicat's price and DBeaver's bloat, give DBX a try — an open-source powerhouse under 20MB. Free, lightweight, cross-platform, with MySQL/Redis support, an AI assistant, and config sync.
 
 ## Resources
 
-- [https://dbxio.com/cn](https://dbxio.com/cn)
-- [https://github.com/t8y2/dbx](https://github.com/t8y2/dbx)
+- DBX official site: https://dbxio.com/cn
+- Open-source repo: https://github.com/t8y2/dbx

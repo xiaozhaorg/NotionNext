@@ -174,7 +174,7 @@ winget upgrade --all --silent --accept-source-agreements --accept-package-agreem
 
 `Tee-Object` 一边显示一边写文件，出问题能回头看。
 
-## 推荐软件包
+## 有哪些软件包值得装？
 
 按类别，附 winget ID：
 
@@ -232,7 +232,7 @@ winget upgrade --all --silent --accept-source-agreements --accept-package-agreem
 
 **查找 ID 的方法**：`winget search <关键词>`，结果第一列就是。
 
-## winget vs Scoop
+## winget 和 Scoop 选哪个？
 
 这两个是最常被比较的 Windows 包管理器，定位不同：
 

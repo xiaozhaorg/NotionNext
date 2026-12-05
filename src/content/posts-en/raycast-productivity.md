@@ -10,13 +10,12 @@ coverAlt: "Headphones and a music player interface sitting beside a MacBook"
 zhSlug: "raycast-productivity"
 ---
 
-![image](/images/remote/1516116216624-53e697fedbea.webp)
 
 Raycast is a productivity powerhouse on the Mac — a launcher, a toolbox, and a scripting platform all rolled into one.
 
 This guide walks you through getting the most out of Raycast.
 
-## Why Choose Raycast?
+## Why Raycast Over Spotlight?
 
 - Blazing-fast launch speed
 - A rich ecosystem of extensions
@@ -28,7 +27,7 @@ This guide walks you through getting the most out of Raycast.
 
 Download it from https://www.raycast.com, then set the shortcut `⌥ Space` to replace the default `⌘ Space`.
 
-## Must-Have Extensions
+## Which Extensions Are Must-Haves?
 
 ### Productivity
 
@@ -51,13 +50,13 @@ Download it from https://www.raycast.com, then set the shortcut `⌥ Space` to r
 - Calendar - calendar integration
 - Translate - translation
 
-## Custom Scripts
+## How Do You Write Custom Scripts?
 
 Raycast supports JavaScript, Bash, and Python scripts.
 
 For example, querying the weather:
 
-## Advanced Tips
+## What Are the Advanced Tips?
 
 - AI integration:
   One-click calls to ChatGPT / Claude

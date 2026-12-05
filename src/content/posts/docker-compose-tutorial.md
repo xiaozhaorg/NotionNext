@@ -20,7 +20,7 @@ enSlug: "docker-compose-tutorial"
 
 这篇带你用大约五分钟，从零到一个能跑的多容器环境。内容涵盖安装、第一个 `docker-compose.yml`、每天都会用的命令、一个完整的 WordPress + MySQL 项目、YAML 字段速查，以及区分"玩具项目"和"生产级栈"的最佳实践。
 
-## Docker Compose 是什么
+## Docker Compose 是什么，能解决什么？
 
 Docker Compose 用来定义和运行多容器 Docker 应用。你把整个栈——Web 应用、数据库、缓存、队列、反向代理——写在一个 YAML 文件里，然后用一条命令全部拉起来。
 
@@ -322,7 +322,7 @@ services:
 
 防止某个容器把机器内存吃光，连带拖垮其他服务。
 
-## 最佳实践
+## 有哪些最佳实践？
 
 ### 1. 环境变量全部走 `.env`
 
