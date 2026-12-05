@@ -46,7 +46,7 @@ R2 的零出口费不是促销，是它商业模式决定的：Cloudflare 靠的
 
 超出免费额度需要绑卡，但个人用量基本都在免费区间内。10GB 存图片能放几千张，存备份也够放不少东西。
 
-## 创建 R2 存储桶
+## 怎么创建存储桶？
 
 登录 Cloudflare Dashboard → 左侧 **R2** → **Create Bucket**。
 
@@ -56,7 +56,7 @@ R2 的零出口费不是促销，是它商业模式决定的：Cloudflare 靠的
 
 创建完进 Bucket 详情页，可以直接在网页上拖拽上传文件——适合临时传几个文件，批量还是用客户端。
 
-## S3 兼容 API 访问
+## 怎么用 S3 API 访问？
 
 R2 的 API 完全兼容 S3 协议，所以任何支持 S3 的工具都能直接用，只改 endpoint 和密钥。
 
@@ -80,7 +80,7 @@ https://<account-id>.r2.cloudflarestorage.com
 
 `<account-id>` 在 Dashboard 右侧栏能看到。记住这个，下面所有客户端配置都要用。
 
-## 用 rclone 操作 R2
+## 怎么用 rclone 操作？
 
 rclone 是命令行里的"网盘瑞士军刀"，同步、挂载、校验都能干，配 R2 最顺手。
 
@@ -137,7 +137,7 @@ rclone mount r2:my-bucket /mnt/r2 --vfs-cache-mode writes
 
 `sync` 是镜像同步（删本地也删远端），`copy` 是单向复制（不删远端）。做备份用 `sync` 要谨慎，先 `--dry-run` 看一眼。
 
-## 用 AWS CLI 操作 R2
+## 怎么用 AWS CLI 操作？
 
 已经习惯 AWS CLI 的话，加个 profile 就行，不用装新工具。
 
@@ -171,7 +171,7 @@ aws s3 sync ./dist s3://my-bucket/ \
   --endpoint-url https://<account-id>.r2.cloudflarestorage.com --profile r2
 ```
 
-## 自定义域名（公开访问）
+## 怎么绑自定义域名公开访问？
 
 R2 桶默认**私有**，直接用 API 才能访问。想让文件能通过 URL 公开下载，两条路：
 
@@ -197,7 +197,7 @@ https://cdn.example.com/文件路径
 
 **建议**：生产用途一定绑自己的域名，别用 r2.dev。
 
-## 公开桶 vs 私有桶
+## 公开桶和私有桶怎么选？
 
 ### 完全公开桶
 
@@ -219,7 +219,7 @@ aws s3 presign s3://my-bucket/private-file.jpg \
 
 生成一个临时链接发给用户，过期自动作废。这是对接"用户头像""付费下载"这类场景的正确做法。
 
-## R2 + Workers 做图片处理
+## 怎么用 Workers 做图片处理？
 
 R2 存原图，Workers 在边缘做缩放裁剪，按需返回。这是把 R2 当图床用的完整方案，省掉自己搭图片服务的麻烦。
 
@@ -266,7 +266,7 @@ https://cdn.example.com/images/photo.jpg?w=400&h=300
 
 返回自动裁剪 + 转 WebP 的缩略图。原图不动，一份存储多种尺寸。
 
-## 从 AWS S3 迁移
+## 怎么从 S3 迁过来？
 
 已经在用 S3 的话，迁过去就是改 endpoint 的事。
 
@@ -309,7 +309,7 @@ const s3 = new S3Client({
 
 `region` 固定填 `auto`，这是 R2 的特殊要求。
 
-## R2 vs S3 vs GCS vs Azure Blob
+## 和 S3/GCS/Azure Blob 比怎么样？
 
 | | R2 | AWS S3 | Google GCS | Azure Blob |
 |---|---|---|---|---|

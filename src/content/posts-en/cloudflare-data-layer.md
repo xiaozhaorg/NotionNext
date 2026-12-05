@@ -12,7 +12,7 @@ coverAlt: "Data center server racks with dense cabling and blinking lights"
 
 Completing the Cloudflare series: I previously wrote about [building a free blog on Workers](/en/article/cloudflare-workers-blog/)) and [R2 object storage](/en/article/cloudflare-r2-storage/)). This post covers the data layer — D1, KV, and Queues, the three fundamentals for storing data in Worker apps: relational data, key-value data, and async tasks.
 
-## Know the Three First
+## Which One Is For What?
 
 | Service | Type | Best For | Consistency |
 |---|---|---|---|
@@ -140,7 +140,7 @@ export default {
 
 The request returns "queued" immediately while the real work happens in the queue — that's load shedding.
 
-## A Typical Combination
+## How Do You Combine Them?
 
 A full-stack Cloudflare blog/app can be assembled like this:
 
@@ -149,7 +149,7 @@ A full-stack Cloudflare blog/app can be assembled like this:
 - **R2**: images and static files (see the [R2 guide](/en/article/cloudflare-r2-storage/)))
 - **Queues**: thumbnail generation and notifications after R2 uploads
 
-## Pricing
+## How Much Does It Cost?
 
 All three come with generous free tiers (D1: storage and reads/writes; KV: operations; Queues: messages) — more than enough for personal projects. Beyond that, usage-based pricing applies; see the [Cloudflare pricing page](https://www.cloudflare.com/plans/developer-platform/) for current numbers.
 

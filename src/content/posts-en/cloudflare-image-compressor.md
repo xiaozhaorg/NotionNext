@@ -21,7 +21,7 @@ Today we're building an online image compressor on Cloudflare Pages — pure fro
 - **Free**: Cloudflare Pages free hosting, no traffic limits
 - **Monetizable**: Add ads and earn from traffic
 
-## Tech Stack
+## What Tech Stack?
 
 Core approach: **compress images in the browser using JavaScript**.
 
@@ -31,7 +31,7 @@ Key libraries:
 
 Everything runs in the browser — no backend server needed.
 
-## Implementation
+## How Is It Built?
 
 ### Project Structure
 
@@ -82,7 +82,7 @@ Beyond compression, supports format conversion:
 
 WebP is typically 25-35% smaller than JPG with nearly identical quality.
 
-## Deployment
+## How Do You Deploy It?
 
 ### Option A: GitHub Integration
 
@@ -98,7 +98,7 @@ WebP is typically 25-35% smaller than JPG with nearly identical quality.
 3. Drag your project folder
 4. Done
 
-## User Experience Tips
+## How Do You Improve the Experience?
 
 ### Drag & Drop
 Users can drag images directly onto the page — faster than file picker.
@@ -112,7 +112,7 @@ Show before/after comparison so users see the results.
 ### Progress Indicator
 Display progress bar for large image processing.
 
-## Ad Monetization
+## How Do You Add Ads?
 
 - **Google AdSense**: Most mainstream, needs approval
 - **Chinese ad networks**: Fast approval, lower rates
@@ -120,7 +120,7 @@ Display progress bar for large image processing.
 
 Build good UX and traffic first, then add ads.
 
-## Pitfalls to Avoid
+## Which Pitfalls Should You Avoid?
 
 1. **Browser memory limits**: Very large images may fail
 2. **Format compatibility**: Older browsers may not support WebP

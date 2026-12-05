@@ -26,7 +26,7 @@ enSlug: "cloudflare-navigation-site"
 - **零成本**：不需要买服务器，Cloudflare Pages 免费托管
 - **可分享**：生成链接后，团队或朋友都能用
 
-## 技术方案
+## 用什么方案搭？
 
 用的是开源项目 **WebStack**，这是一个纯静态的导航站模板：
 
@@ -40,7 +40,7 @@ enSlug: "cloudflare-navigation-site"
 - WebStack Hugo 版本：https://github.com/shenweiyan/WebStack-Hugo
 - 官方演示站：https://webstack.cc
 
-## 部署步骤
+## 怎么部署上线？
 
 ### 第一步：Fork 项目
 
@@ -97,7 +97,7 @@ enSlug: "cloudflare-navigation-site"
 2. 输入域名，按提示添加 DNS 记录
 3. 等待 DNS 生效，几分钟内就能通过域名访问
 
-## 内容分类建议
+## 内容怎么分类？
 
 一个好的导航站需要合理的分类结构：
 
@@ -112,7 +112,7 @@ enSlug: "cloudflare-navigation-site"
 
 根据自己的实际需求调整，不需要一开始就加太多。
 
-## 进阶玩法
+## 有哪些进阶玩法？
 
 基础版搭好后，可以考虑这些升级：
 
@@ -132,7 +132,7 @@ enSlug: "cloudflare-navigation-site"
 
 接入 Cloudflare Analytics 或 Umami，看看哪些网站被点击最多，优化分类。
 
-## 避坑指南
+## 哪些坑要避开？
 
 搭建过程中可能遇到的问题：
 

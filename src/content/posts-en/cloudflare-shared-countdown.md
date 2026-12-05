@@ -14,7 +14,7 @@ Team projects, event planning, exam prep — sometimes you need a countdown that
 
 Most countdown apps require registration or don't support sharing. Today we're building a shared countdown timer on Cloudflare Pages — create a timer, get a shareable link, everyone sees the same countdown, zero cost.
 
-## Use Cases
+## Where Can You Use It?
 
 - **Event countdown**: Annual meetings, team building, launches
 - **Task timers**: Team sprint deadlines
@@ -22,7 +22,7 @@ Most countdown apps require registration or don't support sharing. Today we're b
 - **Birthday parties**: Before the event starts
 - **Product launches**: Pre-release countdowns
 
-## Feature Design
+## What Features Does It Have?
 
 Core features:
 
@@ -34,7 +34,7 @@ Core features:
 | Auto-refresh | Page updates remaining time automatically |
 | Completion alert | Popup when countdown ends |
 
-## Technical Implementation
+## How Is It Built?
 
 ### Project Structure
 
@@ -82,7 +82,7 @@ function formatTime(ms) {
 }
 ```
 
-## Deployment
+## How Do You Deploy It?
 
 ### Step 1: Create Project
 
@@ -99,7 +99,7 @@ Push code to GitHub.
 
 Deploy, create a countdown, copy the link and share with friends to verify sync.
 
-## Advanced Improvements
+## How Can You Improve It?
 
 ### 1. Visual Effects
 - Large, prominent countdown digits
@@ -118,7 +118,7 @@ Save countdowns in localStorage for quick access.
 ### 4. Timezone Support
 Auto-detect user timezone, display local countdown.
 
-## Pitfalls to Avoid
+## Which Pitfalls Should You Avoid?
 
 1. **Time sync**: Different devices have clock differences — use server time calibration
 2. **Link validity**: Set reasonable countdown ranges

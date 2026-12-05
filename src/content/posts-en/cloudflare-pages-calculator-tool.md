@@ -10,9 +10,11 @@ coverAlt: "Code editor showing calculator project code"
 zhSlug: "cloudflare-pages-calculator-tool"
 ---
 
-Many people want to start a side project but give up when they hear they need to buy a server or rent a domain. In reality, you can deploy a fully functional online tool site on Cloudflare Pages at zero cost.
+Want to put up an online tool site and earn a little ad revenue — but the cost of a server, a domain, and setup makes you walk away?
 
-In this tutorial I'll walk through building a multi-function calculator — mortgage, tax, BMI and more — deployed entirely on Cloudflare Pages, completely free, and ready for ad monetization.
+You can run a tool site on Cloudflare Pages for exactly zero cost.
+
+This tutorial walks through a real case: build a multi-function calculator with pure front-end code, deploy it on Cloudflare Pages without spending a cent, and wire up ads. Tech choices, deployment, SEO, and monetization — step by step.
 
 ## Why Cloudflare Pages?
 
@@ -24,7 +26,7 @@ Unlike Cloudflare Workers, Pages is purpose-built for static sites and suits too
 - **Git integration**: Push code and deploy automatically
 - **Built-in analytics**: Free traffic stats, no third-party tools needed
 
-## Tech Stack
+## What Tech Stack Does It Use?
 
 The entire calculator site uses only frontend technologies — no backend:
 
@@ -34,7 +36,7 @@ HTML + CSS + JavaScript (vanilla, no framework)
 
 Vanilla code is the smallest and fastest option. Vue or React work too, but add unnecessary weight for a tool site.
 
-## Core Calculator Features
+## What Calculators Did I Build?
 
 ### 1. Mortgage Calculator
 Supports equal principal-and-interest and equal principal repayment modes. Input loan amount, term, and rate to get monthly payment, total interest, and total cost.
@@ -66,7 +68,7 @@ calculator-tool/
     └── unit.js
 ```
 
-## Deployment Steps
+## How Do You Deploy It?
 
 ### Step 1: Push to GitHub
 
@@ -94,7 +96,7 @@ Click "Save and Deploy" — your tool site goes live in seconds.
 2. Enter your domain, follow the DNS setup instructions
 3. Wait for DNS propagation (usually a few minutes)
 
-## Ad Monetization
+## How Do You Add Ads and Earn?
 
 Once traffic picks up, consider adding ads:
 
@@ -104,7 +106,7 @@ Once traffic picks up, consider adding ads:
 
 Focus on building the tool and growing traffic first.
 
-## Pitfalls to Avoid
+## Which Pitfalls Can You Avoid Ahead of Time?
 
 1. **Keep it lightweight**: Calculator sites need speed, not fancy animations
 2. **Mobile-first**: Most visitors use phones — make forms easy to fill

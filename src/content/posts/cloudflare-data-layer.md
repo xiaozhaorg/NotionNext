@@ -20,7 +20,7 @@ coverAlt: "数据中心服务器机架中密集的线缆与闪烁的指示灯"
 
 Cloudflare 系列补全：之前写了 [Workers 免费建站](/article/cloudflare-workers-blog/) 和 [R2 对象存储](/article/cloudflare-r2-storage/)，这篇讲数据层——D1、KV、Queues 是 Worker 应用存数据的三个基本盘，覆盖了"关系型数据、键值数据、异步任务"三大需求。
 
-## 一、先搞清楚三者的定位
+## 一、三者各自适合什么？
 
 | 服务 | 类型 | 适合场景 | 一致性 |
 |---|---|---|---|
@@ -149,7 +149,7 @@ export default {
 
 请求立即返回"已入队"，真正的活儿在队列里慢慢干——这就是削峰。
 
-## 五、实战组合建议
+## 五、实际项目里怎么组合？
 
 一个典型的 Cloudflare 全栈博客/应用可以这样搭：
 
@@ -158,7 +158,7 @@ export default {
 - **R2**：图片等静态文件（见 [R2 实战](/article/cloudflare-r2-storage/)）
 - **Queues**：R2 上传后的缩略图生成、通知发送
 
-## 六、成本
+## 六、要花多少钱？
 
 三者都有慷慨的免费额度（D1 有存储与读写额度、KV 有读写次数、Queues 有消息条数），个人项目基本用不完；超出后按官方定价计费，具体数字以 [Cloudflare 定价页](https://www.cloudflare.com/plans/developer-platform/) 为准。
 

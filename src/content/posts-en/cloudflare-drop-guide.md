@@ -10,29 +10,13 @@ coverAlt: "Blue storage array lights in cloud server room"
 zhSlug: "cloudflare-drop-guide"
 ---
 
-🚀
+Want to put a static page online for someone to see — but a server, environment setup, Nginx, SSL, and DNS eat half your day?
 
-**Cloudflare Drop: Complete Guide** — deploy a static website by drag-and-drop, zero barrier, no account required.
+On July 8, 2026, Cloudflare launched **Cloudflare Drop**, which cuts all of that down to this: no account, no server, no technical skill. Drag a folder into the browser and get a public URL in seconds.
 
-![image](/images/remote/1563986768609-322da13575f3.webp)
+"Deploy first, sign up later" — the reverse of the usual flow — opens a fresh lane in static hosting. This guide walks you through it: what it can do, how to go live in three steps, how it compares to Pages, and what the limits are.
 
-## 1. Introduction
-
-Deploying a website has never been this easy. Remember the tedious process of deploying your first static site?
-
-Buy a server, configure the environment, install Nginx, apply for an SSL certificate, set up DNS... the whole routine could easily swallow half a day.
-
-On July 8, 2026, Cloudflare quietly launched a product that made every front-end developer take notice — Cloudflare Drop.
-
-Its positioning is remarkably simple:
-
-No account required. No server to configure. You don't even need to be technical. Just drag your files in, and your website goes live.
-
-This "deploy first, sign up later" flow — the reverse of the usual approach — opens up a fresh lane in the static site hosting space.
-
-Today, let's take a thorough look at this product.
-
-## 2. What Is Cloudflare Drop?
+## 1. What Exactly Is Cloudflare Drop?
 
 ### Core positioning
 
@@ -58,7 +42,7 @@ Cloudflare Drop is a zero-barrier tool for quickly deploying static websites. Ju
 
 Not supported: server-side scripts (PHP, Node.js, etc.), databases, and dynamic websites that require a runtime environment.
 
-## 3. Quick Start: Get Your Site Live in Three Steps
+## 2. How Do You Go Live in Three Steps?
 
 ### Step 1: Prepare your static files
 
@@ -87,7 +71,7 @@ After claiming, you can:
 - Set a longer expiration period
 - View access statistics
 
-## 4. Cloudflare Drop vs. Cloudflare Pages
+## 3. Drop vs. Pages: What's the Difference?
 
 A lot of people will ask: doesn't Cloudflare already have Pages? What's the difference between Drop and Pages?
 
@@ -106,7 +90,7 @@ In short:
 - Drop = fast, temporary, zero barrier — great for demos and sharing prototypes
 - Pages = complete, powerful, production-grade — right for real projects
 
-## 5. Recommended Use Cases
+## 4. When Should You Actually Use It?
 
 ### 1. Quick prototype showcases
 
@@ -128,7 +112,7 @@ Convert Markdown to HTML and deploy it — a far better experience than sending 
 
 When filing a bug on an open-source project, deploying a minimal reproduction with Drop is far clearer than describing it in words.
 
-## 6. Limitations and Things to Watch Out For
+## 5. What Are the Limits and Catch?
 
 ### Free-tier limits
 
@@ -149,7 +133,7 @@ When filing a bug on an open-source project, deploying a minimal reproduction wi
 - Don't upload illegal or inappropriate content
 - For production, use a proper product like Cloudflare Pages
 
-## 7. Pro Tips
+## 6. Any Pro Tips?
 
 ### 1. A single file works too
 
@@ -173,7 +157,7 @@ Place a `404.html` file in the root directory, and Cloudflare Drop will automati
 
 Create a `_redirects` file in the root directory to configure URL redirect rules.
 
-## 8. Summary
+## 7. Summary
 
 Cloudflare Drop is simple in scope, but it hits a very precise need: "I just want to get a static page online as quickly and easily as possible."
 

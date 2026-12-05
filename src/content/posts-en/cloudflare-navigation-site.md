@@ -22,7 +22,7 @@ Instead of continuing to fight with your bookmarks, build a navigation site. Tod
 - **Zero cost**: No server needed, Cloudflare Pages free hosting
 - **Shareable**: Generate a link for your team or friends
 
-## Technical Approach
+## What Approach Does It Use?
 
 Using the open-source **WebStack** project — a pure static navigation site template:
 
@@ -36,7 +36,7 @@ Using the open-source **WebStack** project — a pure static navigation site tem
 - WebStack Hugo version: https://github.com/shenweiyan/WebStack-Hugo
 - Live demo: https://webstack.cc
 
-## Deployment Steps
+## How Do You Deploy It?
 
 ### Step 1: Fork the Project
 
@@ -82,7 +82,7 @@ Edit the config file to add your own sites:
 
 Push changes to GitHub — Cloudflare Pages auto-deploys.
 
-## Category Suggestions
+## How Should You Organize Categories?
 
 | Category | Examples |
 |----------|----------|
@@ -93,7 +93,7 @@ Push changes to GitHub — Cloudflare Pages auto-deploys.
 | Learning | Courses, tech blogs |
 | Daily Use | Email, cloud storage, social |
 
-## Advanced Features
+## What Advanced Features Are There?
 
 ### 1. Add Search
 Add a search bar with JavaScript for quick filtering.
@@ -107,7 +107,7 @@ Store config in a shared repo for multiple contributors.
 ### 4. Analytics
 Add Cloudflare Analytics or Umami to track popular links.
 
-## Pitfalls to Avoid
+## Which Pitfalls Should You Avoid?
 
 1. **Build output directory**: For static sites, use `/` or `.`
 2. **CSS path issues**: Check paths in config if styles are broken

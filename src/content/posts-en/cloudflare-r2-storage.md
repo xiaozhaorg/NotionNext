@@ -72,7 +72,7 @@ For a content-heavy app (images, videos, downloads), the egress savings alone ar
 
 ---
 
-## Creating an R2 Bucket
+## How Do You Create a Bucket?
 
 To use R2, you need a Cloudflare account (the free tier works). Once you are logged in:
 
@@ -89,7 +89,7 @@ You now have a bucket. Next, you need API credentials to talk to it.
 
 ---
 
-## S3-Compatible API Access
+## How Do You Use the S3 API?
 
 R2 speaks the AWS S3 API, but you need **account-specific S3 credentials** to authenticate. Generate them once per project.
 
@@ -125,7 +125,7 @@ You can read the `<account_id>` from the endpoint Cloudflare gives you. Every bu
 
 ---
 
-## Using rclone with R2
+## How Do You Use rclone?
 
 [`rclone`](https://rclone.org) is the Swiss Army knife of cloud storage. It speaks R2 (and S3, GCS, Azure, Backblaze, etc.) and lets you sync, copy, mount, and encrypt files between any two backends.
 
@@ -183,7 +183,7 @@ rclone mount r2:my-app-uploads ~/r2-mount --vfs-cache-mode writes
 
 ---
 
-## Using the AWS CLI with R2
+## How Do You Use the AWS CLI?
 
 Because R2 is S3-compatible, you can use the official `aws` CLI. Configure a **named profile** so you don't overwrite your AWS credentials.
 
@@ -254,7 +254,7 @@ That's it — the same commands you used against S3 work against R2.
 
 ---
 
-## Custom Domain Setup for Public Access
+## How Do You Bind a Custom Domain?
 
 R2 buckets are private by default. To serve files publicly, you have two options: a **public bucket URL** (`*.r2.dev`) or a **custom domain** (your own domain).
 
@@ -291,7 +291,7 @@ It is now accessible at `https://cdn.example.com/images/cat.jpg`, cached at the 
 
 ---
 
-## Public Bucket vs Private Bucket
+## Public or Private Bucket?
 
 Most apps need both:
 
@@ -339,7 +339,7 @@ This pattern keeps your bucket fully private while still letting users download 
 
 ---
 
-## R2 + Cloudflare Workers for Image Transformation
+## How Do You Transform Images with Workers?
 
 R2 alone is just storage. Pair it with **Cloudflare Workers** and you get a powerful, free image transformation pipeline.
 
@@ -396,7 +396,7 @@ Now `https://r2-images.<subdomain>.workers.dev/images/cat.jpg` serves the R2 obj
 
 ---
 
-## Migration from AWS S3 to R2
+## How Do You Migrate from S3?
 
 Moving data from S3 to R2 is straightforward. The two main options:
 
@@ -442,7 +442,7 @@ Most S3-compatible SDKs only need the endpoint changed. Path-style addressing is
 
 ---
 
-## R2 vs S3 vs GCS vs Azure Blob — Comparison
+## How Does It Compare to S3, GCS, and Azure Blob?
 
 | Feature | Cloudflare R2 | AWS S3 | Google Cloud Storage | Azure Blob Storage |
 | --- | --- | --- | --- | --- |

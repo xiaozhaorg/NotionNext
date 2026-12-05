@@ -45,7 +45,7 @@ Cloudflare 上有三种跑博客的方式，选错会白费很多功夫：
 
 这篇讲 **Workers + KV** 方案，因为它最能体现 Workers 的能力。但先说清楚：**如果你只是想把 Markdown 博客挂上去，直接跳到文末看 Pages 方案，那才是你的答案。**
 
-## 前置准备
+## 要先准备什么？
 
 - 一个 Cloudflare 账号（免费注册）
 - 安装 Node.js（建议 18+）
@@ -66,7 +66,7 @@ wrangler login
 
 浏览器会自动打开授权页面，点允许。
 
-## 创建项目
+## 怎么创建项目？
 
 用 Hono 框架——专为边缘计算设计的轻量 Web 框架，在 Workers 上跑得极快。
 
@@ -76,7 +76,7 @@ cd my-blog
 npm install
 ```
 
-## 编写 Worker 代码
+## Worker 代码怎么写？
 
 创建 `src/index.ts`：
 
@@ -125,7 +125,7 @@ app.get('/posts/:slug', async (c) => {
 export default app
 ```
 
-## 配置 Wrangler
+## Wrangler 怎么配？
 
 `wrangler.toml`：
 
@@ -147,7 +147,7 @@ id = "<your-kv-id>"
 
 `compatibility_date` 决定用哪个版本的 Workers 运行时，设新一点能用到更多特性，但别设成未来日期。
 
-## 用 KV 存储文章
+## 怎么用 KV 存文章？
 
 ### 1. 创建命名空间
 
@@ -183,7 +183,7 @@ wrangler kv:key get --binding=BLOG_POSTS "hello-world"
 
 能输出内容就对了。
 
-## 本地预览与部署
+## 怎么本地预览和部署？
 
 ### 本地跑
 
@@ -217,7 +217,7 @@ Workers & Pages → 你的项目 → Settings → Triggers → Custom Domains �
 wrangler deploy --routes '["blog.example.com/*"]'
 ```
 
-## 缓存与性能优化
+## 缓存和性能怎么优化？
 
 Workers 默认不缓存 HTML 响应。给动态内容加缓存能大幅降低 KV 读取和提升速度：
 
@@ -257,7 +257,7 @@ app.get('/posts/:slug', async (c) => {
 
 发新文章后想立即生效，用 Cache API 的 purge，或者简单点——把文章 key 加个版本号（`hello-world-v2`），旧的自然就失效了。
 
-## 免费额度限制
+## 免费额度有哪些限制？
 
 | 项目 | 免费额度 | 注意 |
 |---|---|---|
@@ -297,7 +297,7 @@ Pages 把"构建 + 分发 + 缓存 + 预览"全包了，而 Workers 方案这些
 
 这些需求 Pages 做不到，才值得上 Workers。
 
-## 成本分析
+## 到底要花多少钱？
 
 | 项目 | 传统建站 | Cloudflare Workers |
 |---|---|---|

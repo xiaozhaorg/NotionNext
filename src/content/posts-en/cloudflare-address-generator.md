@@ -21,7 +21,7 @@ Today we're building an online address generator on Cloudflare Pages — one cli
 - **Demo development**: Need realistic-looking data for showcases
 - **Privacy safe**: All data is virtual, no real user info
 
-## Feature Design
+## What Features Does It Have?
 
 | Field | Description |
 |-------|-------------|
@@ -34,7 +34,7 @@ Today we're building an online address generator on Cloudflare Pages — one cli
 | Zip Code | Proper postal code format |
 | Company | Random company names |
 
-## Technical Implementation
+## How Is It Built?
 
 ### Project Structure
 
@@ -73,7 +73,7 @@ function generateBatch(count) {
 }
 ```
 
-## Deployment
+## How Do You Deploy It?
 
 ### Step 1: Push to GitHub
 
@@ -90,7 +90,7 @@ Push project to a GitHub repository.
 
 Add custom domain in Pages settings, configure DNS.
 
-## Advanced Features
+## What Advanced Features Can You Add?
 
 ### 1. Output Format Selection
 - JSON: For frontend development
@@ -106,13 +106,13 @@ Support English, Japanese, and other locales.
 ### 4. Data Validation
 Auto-verify generated data meets format rules.
 
-## Ad Monetization
+## How Do You Add Ads?
 
 - Banner ads at page top
 - Information flow ads below toolbar
 - Promotional links near export button
 
-## Pitfalls to Avoid
+## Which Pitfalls Should You Avoid?
 
 1. **Data diversity**: Base data must be rich enough
 2. **Randomness**: Ensure each generation produces unique results

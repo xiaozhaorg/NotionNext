@@ -60,7 +60,7 @@ For this tutorial we use the modern **Workers Static Assets** approach: static f
 
 ---
 
-## Prerequisites
+## What Do You Need First?
 
 You need only three things:
 
@@ -87,7 +87,7 @@ Click **Allow** on the authorization page. Wrangler stores the token locally in 
 
 ---
 
-## Scaffolding the Project
+## How Do You Scaffold the Project?
 
 Start from the official template. We use the **Hono** framework — a tiny web framework designed specifically for edge runtimes, with first-class Cloudflare Workers bindings.
 
@@ -116,7 +116,7 @@ my-blog/
 
 ---
 
-## Writing the Worker Code
+## How Do You Write the Worker Code?
 
 Replace `src/index.ts` with a Hono app that serves a homepage listing articles and a detail route. We will wire in KV storage in a moment — for now, start with the routing skeleton.
 
@@ -173,7 +173,7 @@ This is intentionally simple. A real blog would render Markdown to HTML (Hono ha
 
 ---
 
-## Configuring Wrangler
+## How Do You Configure Wrangler?
 
 `wrangler.toml` is where you declare the project name, entrypoint, static assets, and KV bindings.
 
@@ -201,7 +201,7 @@ Two details matter here:
 
 ---
 
-## Storing Blog Content in Cloudflare KV
+## How Do You Store Posts in KV?
 
 Cloudflare KV (Key-Value store) is a global, low-latency data store. Perfect for blog content: keys are `article:<slug>`, values are Markdown strings. Free plan allows **100,000 reads and 1,000 writes per day** — far more than a blog needs.
 
@@ -257,7 +257,7 @@ That is the whole pattern — `BLOG_KV.get()` on the detail route, `BLOG_KV.list
 
 ---
 
-## Local Preview and Deploy
+## How Do You Preview and Deploy?
 
 ### Run locally
 
@@ -307,7 +307,7 @@ Both options require the domain to be on Cloudflare's nameservers (or at least a
 
 ---
 
-## Caching and Performance Optimization
+## How Do You Optimize Caching and Performance?
 
 Workers sit behind Cloudflare's CDN, so static assets get cached almost for free if you send the right headers. But you can do better with the **Cache API**, which lets your Worker read from and write to the CDN cache programmatically.
 
@@ -356,7 +356,7 @@ For a blog that changes rarely, a `Cache-Control: public, max-age=3600` on artic
 
 ---
 
-## Free Plan Limits You Should Know
+## What Are the Free Plan Limits?
 
 Workers is free, but "free" has boundaries. Knowing them prevents surprises:
 
