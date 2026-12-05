@@ -10,11 +10,10 @@ coverAlt: "Blue tech lighting of cloud computing and a server room"
 zhSlug: "mealie-recipe-app"
 ---
 
-![image](/images/remote/1460925895917-afdab827c52f.webp)
 
 Mealie is an open-source, self-hosted recipe app that helps you manage all of your favorite recipes in one place. If you're tired of the endless ads on Xiachufang (下厨房) or Douguo (豆果美食) and want full ownership of your personal recipe collection, Mealie is the perfect replacement — your data stays on your own server, under your control.
 
-## Core Features
+## What Can It Do?
 
 - **Web recipe import** with automatic parsing
 - **Manual recipe creation** via a Markdown editor
@@ -46,14 +45,14 @@ Mealie is an open-source, self-hosted recipe app that helps you manage all of yo
 - Ingredient autocomplete support
 - Numbered steps
 
-## Handy Features
+## What Else Can It Do?
 
 - **Meal planning:** weekly and daily plans
 - **Shopping lists:** auto-generated from your meal plan
 - **Tag categories:** Chinese, Western, Sichuan, and more
 - **Print optimization:** one recipe per page
 
-## Recommended Practices
+## What Are the Best Practices?
 
 - Save all of your everyday recipes
 - Create a shared family account

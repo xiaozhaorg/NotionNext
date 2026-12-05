@@ -21,7 +21,7 @@ enSlug: "bitwarden-self-host"
 
 这篇从部署讲到迁移，包括怎么把它安全暴露到公网。
 
-## 为什么选 Vaultwarden？
+## 为什么选它，不用官方 Bitwarden？
 
 - **完全免费开源**：没有付费墙，Bitwarden 收费的高级功能（TOTP、附件、紧急访问）这里都有
 - **兼容官方客户端**：iOS、Android、浏览器插件、桌面端全能用，不用换习惯
@@ -142,7 +142,7 @@ sudo cloudflared service install
 
 改完再登录，密码就同步到你自己服务器了。
 
-## 安全加固
+## 怎么加固安全？
 
 密码管理器是单点故障——它丢了，你所有账号都暴露。加固值得花时间：
 
@@ -205,7 +205,7 @@ docker compose up -d
 
 数据在卷里，升级不丢。Vaultwarden 升级频繁（跟 Bitwarden 协议走），建议每月看一眼 release。
 
-## 从 1Password 迁移
+## 怎么从 1Password 迁过来？
 
 ### 1. 从 1Password 导出
 

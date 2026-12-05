@@ -32,7 +32,7 @@ The motivation for self-hosting photos is simple:
 
 ---
 
-## Immich Features
+## What Can Immich Do?
 
 What you get out of the box:
 
@@ -301,7 +301,7 @@ After the scan completes, go to **Statistics** (your user profile). You should s
 
 ---
 
-## Backup Strategy: External Drive, S3 / R2 Sync
+## How Do You Back Up the Photos?
 
 Immich is your primary photo storage. **Primary storage is not backup.** A drive failure should never take your photos with it.
 
@@ -341,7 +341,7 @@ Keep at least 7 days of database dumps off-site as well.
 
 ---
 
-## Performance Tips: GPU Acceleration for Face Recognition
+## How Do You Speed It Up with GPU?
 
 Face recognition and CLIP embedding are the most CPU-heavy operations in Immich. On a CPU-only machine, scanning 100k photos can take days.
 
@@ -415,7 +415,7 @@ Even with a GPU, scanning an existing library of 100k+ photos takes hours. Run i
 
 ---
 
-## Immich vs Google Photos vs Nextcloud Photos vs PhotoPrism
+## How Does It Compare to Other Photo Apps?
 
 | Feature | Immich | Google Photos | Nextcloud Photos | PhotoPrism |
 | --- | --- | --- | --- | --- |

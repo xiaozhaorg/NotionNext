@@ -16,7 +16,7 @@ The self-hosting community has a saying: **RAID without a backup is not a backup
 
 This post lays out a backup plan that actually works — not "remember to copy files regularly", but something automated, encrypted, verifiable, and capable of genuinely pulling you out of a disaster.
 
-## Accept This First: Drives Will Fail
+## Why Do You Need Backups at All?
 
 Mechanical drives have an AFR (annualized failure rate) around 1-3%. With four drives in a machine, the odds of at least one failing within a year are not small. SSDs are better, but they tend to die abruptly with no warning.
 
@@ -47,7 +47,7 @@ Mapped to home self-hosting:
 
 The third line is what most people skip — "I already have two copies on the machine". Theft, fire, and a lightning strike take both.
 
-## Tool Choice: Restic
+## Why Pick Restic?
 
 Plenty of backup tools exist. For home use I recommend **Restic**:
 
@@ -113,7 +113,7 @@ duration: 0:02:14
 
 12450 files unchanged, only 412MB transferred — that is the value of incremental.
 
-## What to Back Up?
+## What Should You Back Up?
 
 Not everything deserves backup space. By priority:
 
@@ -151,7 +151,7 @@ docker exec mariadb mysqldump -u root -p<password> --all-databases | gzip > all-
 
 Then back up that dump file with Restic. To restore, start an empty database and import the SQL.
 
-## Automate It
+## How Do You Automate It?
 
 Manual backups get forgotten eventually. Put it in cron:
 
@@ -201,7 +201,7 @@ echo "$(date '+%F %T') backup complete"
 
 `--prune` actually deletes expired data and **can take a long time** (it rewrites the repository index), so keep it in the small hours.
 
-## The Critical Step: Verify You Can Restore
+## How Do You Verify a Backup Actually Works?
 
 The most commonly skipped step, and the most important.
 
@@ -250,7 +250,7 @@ chmod 600 /root/.restic-pass
 
 **Consider a backup of the backup**: R2 is redundant, but a suspended account, leaked key, or accidentally deleted bucket takes the backup with it. For truly critical data (photos, password vault), keep a local copy too, or use a second cloud.
 
-## Common Mistakes
+## What Are the Common Mistakes?
 
 | Mistake | Consequence |
 |---|---|

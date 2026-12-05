@@ -23,7 +23,7 @@ Jellyfin 是完全免费开源的媒体服务器，是 Plex 和 Emby 的最佳�
 
 这篇从部署讲到硬件转码调优——那是 Jellyfin 体验的分水岭。
 
-## 为什么选 Jellyfin 而不是 Plex？
+## 为什么选 Jellyfin，不用 Plex？
 
 Plex 免费版在 2025 年的涨价和远程播放收费，把大量用户推到了 Jellyfin：
 
@@ -150,7 +150,7 @@ Jellyfin 默认用几个刮削器，推荐主力配 TMDB（电影电视剧数据
 
 如果你在别处（比如 Emby、Kodi）已经整理好了元数据，把 `.nfo` 文件放到媒体旁边，Jellyfin 会优先读本地文件，不去网上刮。适合精心整理过的收藏。
 
-## 硬件转码
+## 硬件转码怎么配？
 
 这是 Jellyfin 体验的核心。**没有硬解，4K HEVC 在手机上基本播不动**；有硬解，N100 这种百元小主机都能同时转两三路 1080p。
 
@@ -234,7 +234,7 @@ hwaccel: nvenc
 
 **TV 端**是体验重点。Jellyfin for Android TV 免费好用；Apple TV 上 Swiftfin 是开源原生客户端，Infuse 画质和界面更好但要付费。
 
-## 远程访问
+## 远程怎么看？
 
 ### 方案 A：反向代理
 
@@ -297,7 +297,7 @@ Jellyfin 不自动下字幕，但支持外挂字幕文件。把 `.srt` / `.ass` 
 
 如果你用 Kodi 或 Emby 整理过元数据，把 `.nfo` 和图片一起拷过来，Jellyfin 会直接复用，省去重新刮削。
 
-## Jellyfin vs Plex vs Emby
+## 和 Plex、Emby 比怎么样？
 
 | | Jellyfin | Plex | Emby |
 |---|---|---|---|

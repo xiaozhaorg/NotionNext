@@ -39,7 +39,7 @@ The privacy argument is the big one: when n8n moves data between your CRM, your 
 
 ---
 
-## Core Concepts: Nodes, Workflows, Triggers, Credentials
+## What Are the Core Concepts?
 
 Before building workflows, you need four mental models.
 
@@ -417,7 +417,7 @@ Combine this with the RSS workflow and you get "every morning, summarize the 5 t
 
 ---
 
-## Execution Modes: How Workflows Run
+## What Execution Modes Are There?
 
 - **Manual** — the Manual Trigger, or the "Execute Workflow" button. Perfect for testing and one-off jobs.
 - **Schedule** — the Schedule Trigger runs on a cron pattern (every X minutes/hours, or a custom cron like `0 8 * * 1` for Mondays at 8am).
@@ -427,7 +427,7 @@ Combine this with the RSS workflow and you get "every morning, summarize the 5 t
 
 ---
 
-## Security Best Practices
+## How Do You Secure It?
 
 n8n is a powerful automation hub — treat it like the crown jewels it processes.
 

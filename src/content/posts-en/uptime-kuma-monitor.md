@@ -123,7 +123,7 @@ The card turns green when the check passes. Uptime Kuma immediately starts recor
 
 ---
 
-## Monitor Types Explained
+## What Can You Monitor?
 
 Uptime Kuma supports far more than HTTP. Here are the ones you will actually use:
 
@@ -157,7 +157,7 @@ curl -fsS -m 10 --retry 5 -o /dev/null "https://kuma.example.com/api/push/<your-
 
 ---
 
-## Notifications: Telegram, Discord, Slack, Email, Webhook, Ntfy
+## How Do You Set Up Alerts?
 
 Uptime Kuma ships with **90+ notification providers**. Under **Settings → Notifications → Setup Notification**, you add a notification and then attach it to monitors (or set it as a **default** so every new monitor uses it).
 
@@ -207,7 +207,7 @@ No subscriptions, no push gateways, no cost.
 
 ---
 
-## Public Status Page
+## How Do You Make a Public Status Page?
 
 One of Uptime Kuma's best features is a **public status page** — a real-time, always-on dashboard you can share with users or clients.
 
@@ -234,7 +234,7 @@ Uptime Kuma checks the certificate over the network and pings you via your confi
 
 ---
 
-## Exposing It Safely: Cloudflare Tunnel
+## How Do You Expose It Safely?
 
 Uptime Kuma runs on your server and you don't want to open port 3001 to the public internet. Two options:
 

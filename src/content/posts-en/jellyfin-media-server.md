@@ -33,7 +33,7 @@ Jellyfin works with: movies (`.mkv`, `.mp4`, `.avi`, etc.), TV shows (with seaso
 
 ---
 
-## Why Choose Jellyfin Over Plex?
+## Why Jellyfin Instead of Plex?
 
 Plex remains the most polished commercial media server, but it has accumulated a list of constraints that annoy self-hosters:
 
@@ -238,7 +238,7 @@ Jellyfin reads NFOs and skips network fetches for that item, useful when you wan
 
 ---
 
-## Hardware Transcoding: Intel QuickSync, NVIDIA NVENC, AMD AMF
+## How Do You Set Up Hardware Transcoding?
 
 If you only ever stream files that your clients can play natively, you don't need transcoding. But most homes have at least one mismatch â€” a 4K HEVC file streamed to a phone that can't decode HEVC, or a 1080p file sent over a slow cellular link.
 
@@ -336,7 +336,7 @@ The TV apps support direct play for the codecs your TV supports; everything else
 
 ---
 
-## Remote Access: Cloudflare Tunnel or Reverse Proxy
+## How Do You Watch Remotely?
 
 You shouldn't open port 8096 to the public internet. The two recommended options:
 
@@ -415,7 +415,7 @@ For movies missing subtitles, **OpenSubtitles** plugin (install under Plugins â†
 
 ---
 
-## Jellyfin vs Plex vs Emby
+## How Does It Compare to Plex and Emby?
 
 | Feature | Jellyfin | Plex | Emby |
 | --- | --- | --- | --- |

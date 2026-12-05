@@ -428,7 +428,7 @@ It comes with a built-in browser extension and mobile-optimized web app, making 
 
 ---
 
-## Putting It All Together
+## Which Ones Should You Install First?
 
 If the list feels overwhelming, here's a suggested order for a beginner:
 

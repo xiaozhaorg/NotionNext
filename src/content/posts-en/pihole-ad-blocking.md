@@ -16,7 +16,7 @@ You install an ad blocker on your phone, a browser extension on your laptop, and
 
 This post covers the principle, Pi-hole v6 deployment, and the places where most online tutorials are still stuck on the v5 architecture and will send you into a wall.
 
-## How DNS Ad Blocking Works?
+## How Does DNS Ad Blocking Actually Work?
 
 Every request starts with a **DNS query**: translating a domain like `ads.doubleclick.net` into an IP address.
 
@@ -33,7 +33,7 @@ The interception happens at the **DNS layer, earlier than any browser**:
 
 A side benefit: **you can finally see what your devices talk to**. Which domains your smart TV has contacted is right there in the query log — the most direct evidence of what your "smart" appliances are doing.
 
-## Pi-hole or AdGuard Home
+## Pi-hole or AdGuard Home — Which to Pick?
 
 These are the two mainstream choices. The state of things in 2026:
 
@@ -162,7 +162,7 @@ nslookup ads.doubleclick.net
 
 Or open a page with ads and check whether the slots are empty.
 
-## Blocklists: the Gravity System
+## How Do You Manage Blocklists?
 
 Blocking power comes from blocklists. Pi-hole ships one official list, but **add a few of your own**:
 
@@ -201,7 +201,7 @@ The kids' tablet gets strict lists, the TV gets an empty group with no filtering
 
 **Identifying clients by MAC address beats IP** — IPs change with DHCP leases, MACs do not. But MAC-based identification requires Pi-hole to be the DHCP server (disabling the router's), which adds complexity. For home use, IP-based is usually enough.
 
-## Whitelisting: When Something Breaks
+## What if It Blocks Too Much?
 
 On day one something will probably stop working — an app, an image, a page. Nine times out of ten it is a false positive.
 
@@ -215,7 +215,7 @@ Common whitelist candidates: analytics domains (Google Analytics, Baidu Tongji),
 
 **Build the habit**: when a site misbehaves, check the Query Log first. Do not uninstall Pi-hole.
 
-## Encrypted DNS: Hiding Your Queries from the ISP
+## How Do You Encrypt DNS Queries?
 
 By default Pi-hole forwards surviving queries to an upstream DNS (Alibaba, Cloudflare) — **in plaintext**. Your ISP still sees every domain you look up.
 
@@ -276,7 +276,7 @@ Point Pi-hole's upstream at Unbound.
 
 **Option A is enough for home use.** Option B is for the privacy-obsessed.
 
-## Redundancy: One DNS Server Is Not Enough
+## Why Do You Need a Backup DNS?
 
 DNS is the network's throat. **If Pi-hole dies, the whole house goes offline.** Production practice is two instances:
 
@@ -286,7 +286,7 @@ DNS is the network's throat. **If Pi-hole dies, the whole house goes offline.** 
 
 Devices prefer the primary and fail over automatically. Sync lists with [Gravity Sync](https://github.com/vmstan/gravity-sync), which replicates the primary's whitelist and lists to the secondary.
 
-## What It Cannot Block?
+## What Can't It Block?
 
 Set expectations up front:
 

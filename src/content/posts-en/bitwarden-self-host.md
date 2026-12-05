@@ -10,13 +10,12 @@ coverAlt: "Blue tech lighting over cloud computing and server room racks"
 zhSlug: "bitwarden-self-host"
 ---
 
-![image](/images/remote/1460925895917-afdab827c52f.webp)
 
 1Password costs $36 a year?
 
 Vaultwarden, self-hosted, is completely free — and your data stays fully under your control.
 
-## Why Choose Vaultwarden?
+## Why Pick It Over Official Bitwarden?
 
 - Completely free and open source
 - Compatible with Bitwarden clients
@@ -36,14 +35,14 @@ Expose your self-hosted Vaultwarden instance to the internet securely with a Clo
 
 Download the Bitwarden client, enter your domain as the server address, and you're good to go.
 
-## Security Recommendations
+## How Do You Harden Security?
 
 - Enable 2FA
 - Disable public registration (set `SIGNUPS_ALLOWED=false` after creating your account)
 - Back up the `data` directory regularly
 - Set up fail2ban to prevent brute-force attacks
 
-## Migrating from 1Password
+## How Do You Migrate from 1Password?
 
 - Export your data from 1Password as a CSV
 - Import it in the Bitwarden web vault

@@ -10,13 +10,12 @@ coverAlt: "Warm scene of team members collaborating around a desk"
 zhSlug: "nas-diy-guide"
 ---
 
-![image](/images/remote/1522202176988-66273c2fd55f.webp)
 
 Want a home data center of your very own?
 
 This NAS DIY guide helps you get started from zero — hardware shopping, system setup, remote access, and a media library of your own, all covered step by step.
 
-## 1. Hardware Selection
+## 1. How Do You Pick the Hardware?
 
 How much you spend depends on how many drives you need and how much headroom you want. For most people, one of these two configurations is the right starting point.
 
@@ -34,7 +33,7 @@ How much you spend depends on how many drives you need and how much headroom you
 - **Storage:** 4 × 8TB
 - **Case:** 6–8 bay
 
-## 2. Choosing a NAS Operating System
+## 2. Which NAS OS Should You Choose?
 
 Your operating system choice shapes everything that comes next. Here's a quick comparison of the most popular options:
 
