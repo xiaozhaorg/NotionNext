@@ -13,11 +13,15 @@ coverAlt: "发光的 AI 芯片与电路板特写，象征大模型算力"
 enSlug: "deepseek-v4-coding"
 ---
 
-写代码用 GPT-5.6，一个月 API 账单看得心疼？想找个便宜又不掉链子的替代？
+用 GPT-5.6 写代码，一个月 API 账单看得心疼？想找个便宜又不掉链子的替代？
 
-DeepSeek V4 价格只有它的 1/10，编程能力却没落下。这篇实测对比，看完你就知道值不值得换。
+DeepSeek V4 价格只有它的十分之一。能不能真的拿来写代码，还是便宜没好货？
 
-## 一、价格对比
+这篇按我实际测的讲清楚：价格差多少、写代码能不能顶用、API 怎么接、哪些活适合交给它。
+
+## 一、价格到底差多少
+
+先看最直观的：
 
 | 模型 | 输入价格 | 输出价格 |
 |------|----------|----------|
@@ -25,11 +29,13 @@ DeepSeek V4 价格只有它的 1/10，编程能力却没落下。这篇实测对
 | Claude Sonnet 4 | $3/1M | $15/1M |
 | **DeepSeek V4** | **$0.14/1M** | **$0.28/1M** |
 
-## 二、编程能力实测
+输入价格是 GPT 的二十分之一左右，输出是四十分之一。高频调用的场景，这个差距会直接体现在账单上。
 
-### 任务：用 Python 写一个 LRU Cache
+## 二、写代码到底行不行
 
-**DeepSeek V4 一次成功：**
+价格便宜没用，写得烂照样费钱改。
+
+我拿一道经典的算法题试它——用 Python 写 LRU Cache：
 
 ```python
 from collections import OrderedDict
@@ -53,7 +59,13 @@ class LRUCache:
             self.cache.popitem(last=False)
 ```
 
-## 三、API 使用
+一次过，用 `OrderedDict` 实现得很标准。
+
+但说句实在的：一道算法题说明不了"全面超越 GPT-5.6"。这只能证明——常规的编码任务它能顶得住。复杂的架构设计、超长上下文的推理，别拿一个例子就下结论，得放到你自己的真实项目里试。
+
+## 三、API 怎么接
+
+DeepSeek 的 API 兼容 OpenAI 格式，改动成本很低——换个 `base_url` 和 `api_key` 就行：
 
 ```python
 from openai import OpenAI
@@ -71,23 +83,32 @@ response = client.chat.completions.create(
 print(response.choices[0].message.content)
 ```
 
-## 四、为什么 DeepSeek 这么便宜
+之前用 OpenAI SDK 写的代码，基本原样能跑。这也是它容易上手的原因。
 
-- 自研 MoE 架构
-- 高效推理优化
-- 团队专注 AGI 不急于变现
+## 四、它为什么能这么便宜
 
-## 五、推荐使用场景
+- 自研 MoE 架构，推理时只激活部分参数
+- 推理优化做得狠
+- 团队主打 AGI，不急着靠 API 变现
 
-- 日常编程辅助
-- 代码补全
+## 五、哪些活适合交给它
+
+- 日常编程辅助、代码补全
 - 代码审查
 - 学习编程
 - 批量代码生成
 
-## 六、注意事项
+简单说：量大、单任务不复杂的场景，它性价比最高。
+
+## 六、换之前，这几个坑先知道
 
 - 高峰期可能限流
-- 长上下文表现略弱于 GPT
-- 中文能力极强
-- 推荐搭配 Cursor / Cline 使用
+- 长上下文表现比 GPT 略弱
+- 中文能力很强，中文注释、中文需求沟通很顺
+- 搭配 Cursor / Cline 用，能进一步摊薄成本
+
+## 资源汇总
+
+- DeepSeek 官网：https://www.deepseek.com/
+- API 文档：https://api-docs.deepseek.com/
+- OpenAI Python SDK：https://github.com/openai/openai-python

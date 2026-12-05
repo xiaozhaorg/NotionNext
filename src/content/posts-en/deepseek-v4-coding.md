@@ -10,40 +10,102 @@ coverAlt: "Close-up of a glowing AI chip and circuit board, symbolizing large-mo
 zhSlug: "deepseek-v4-coding"
 ---
 
-![image](/images/remote/1707343843982-f8275f3994c5.webp)
+Watching your API bill climb while coding with GPT-5.6? Want something cheaper that still pulls its weight?
 
-DeepSeek V4's coding ability has improved by a large margin, and it costs only one-tenth as much as GPT-5.6.
+DeepSeek V4 costs about a tenth as much. Can it actually write code, or is cheap just cheap?
 
-## 1. Price Comparison
+Here's what I actually tested: the price gap, whether it holds up on real coding tasks, how to wire up the API, and which jobs to hand it.
+
+## How Big Is the Price Gap?
+
+Start with the number that matters most:
 
 | Model | Input price | Output price |
 | --- | --- | --- |
 | GPT-5.6 Mid | $3/1M | $12/1M |
 | Claude Sonnet 4 | $3/1M | $15/1M |
-| DeepSeek V4 | $0.14/1M | $0.28/1M |
+| **DeepSeek V4** | **$0.14/1M** | **$0.28/1M** |
 
-## 2. Coding Benchmark
+Roughly one-twentieth the input price of GPT, one-fortieth the output price. On high-volume calls, that gap shows up directly on your bill.
 
-#### Task:
+## Can It Actually Write Code?
 
-Write an LRU Cache in Python. DeepSeek V4 nailed it on the first try:
+Cheap doesn't help if the code is bad — you just pay in fix-up time instead.
 
-## 3. Using the API
+I gave it a classic algorithm problem: write an LRU Cache in Python.
 
-### 4. Why Is DeepSeek So Cheap?
-- Self-developed MoE architecture
-- Highly efficient inference optimization
-- The team is focused on AGI and isn't in a hurry to monetize
+```python
+from collections import OrderedDict
 
-### 5. Recommended Use Cases
-- Everyday coding assistance
-- Code completion
+class LRUCache:
+    def __init__(self, capacity: int):
+        self.cache = OrderedDict()
+        self.capacity = capacity
+
+    def get(self, key: int) -> int:
+        if key not in self.cache:
+            return -1
+        self.cache.move_to_end(key)
+        return self.cache[key]
+
+    def put(self, key: int, value: int) -> None:
+        if key in self.cache:
+            self.cache.move_to_end(key)
+        self.cache[key] = value
+        if len(self.cache) > self.capacity:
+            self.cache.popitem(last=False)
+```
+
+Nailed it on the first try, with a clean `OrderedDict` implementation.
+
+But let me be straight with you: one algorithm problem doesn't prove it "beats GPT-5.6." All it shows is that routine coding tasks are well within reach. Complex architecture work or long-context reasoning needs testing on your own real projects before you draw conclusions.
+
+## How Do You Wire Up the API?
+
+DeepSeek's API follows the OpenAI format, so the switch is small — just swap the `base_url` and `api_key`:
+
+```python
+from openai import OpenAI
+
+client = OpenAI(
+    api_key="sk-your-deepseek-key",
+    base_url="https://api.deepseek.com/v1"
+)
+
+response = client.chat.completions.create(
+    model="deepseek-chat",
+    messages=[{"role": "user", "content": "Write an LRU Cache in Python"}],
+    temperature=0.7
+)
+print(response.choices[0].message.content)
+```
+
+Code you already wrote against the OpenAI SDK mostly runs as-is. That's a big part of why it's easy to try.
+
+## Why Is It So Cheap?
+
+- Self-developed MoE architecture — only part of the model activates per inference
+- Aggressive inference optimization
+- The team is focused on AGI, not monetizing the API yet
+
+## Which Jobs Should You Hand It?
+
+- Everyday coding assistance and completion
 - Code review
 - Learning to code
 - Batch code generation
 
-### 6. Things to Watch Out For
+In short: high-volume, low-complexity tasks are where it shines.
+
+## What to Know Before You Switch
+
 - Possible rate limiting during peak hours
-- Long-context performance is slightly weaker than GPT
-- Exceptionally strong at Chinese
-- Recommended for use with Cursor / Cline
+- Long-context performance is a bit weaker than GPT's
+- Exceptionally strong at Chinese — great for Chinese comments and requirements
+- Pairs well with Cursor / Cline to stretch the cost even further
+
+## Resources
+
+- DeepSeek: https://www.deepseek.com/
+- API docs: https://api-docs.deepseek.com/
+- OpenAI Python SDK: https://github.com/openai/openai-python
