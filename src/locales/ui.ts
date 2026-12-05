@@ -27,6 +27,12 @@ const zh = {
   // Card
   card_reading_time: "约 {min} 分钟",
 
+  // Pagination
+  pagination_prev: "上一页",
+  pagination_next: "下一页",
+  pagination_label: "分页导航",
+  pagination_page_title: "第 {page} 页",
+
   // Related posts
   related_title: "📚 相关阅读",
   toc_title: "本文目录",
@@ -104,6 +110,12 @@ const en = {
 
   // Card
   card_reading_time: "{min} min read",
+
+  // Pagination
+  pagination_prev: "Previous",
+  pagination_next: "Next",
+  pagination_label: "Pagination",
+  pagination_page_title: "Page {page}",
 
   // Related posts
   related_title: "📚 Related Posts",
