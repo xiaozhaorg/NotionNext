@@ -12,7 +12,7 @@ coverAlt: "Two developers at a laptop, one pointing at the screen"
 
 In the [Claude Code hands-on guide](/en/article/claude-code-tutorial/)), I mentioned that budget-sensitive developers who require on-prem data can choose Cline. This post covers it in depth.
 
-## What Is Cline?
+## What Exactly Is Cline?
 
 Cline is the most famous **open-source AI coding agent** in the VS Code / Cursor ecosystem, positioned almost identically to Claude Code: you describe the goal, and it autonomously reads code, modifies files, and runs terminal commands — with every action subject to your approval.
 
@@ -22,20 +22,20 @@ The three biggest differences from Claude Code:
 - **Model freedom**: no lock-in to Anthropic — any OpenAI-compatible endpoint works
 - **Data control**: wherever you point the model, your code goes there — that's the key to keeping data on-prem
 
-## Why It's Worth Using?
+## Why Is It Worth Using?
 
 1. **Near-zero cost**: free with a local model, or pennies per conversation with a domestic API
 2. **Data stays in-country**: code never touches overseas services — ideal for enterprises, government, finance, and other sensitive environments
 3. **Fully transparent permissions**: every file change and command execution asks for your confirmation — no rogue actions
 4. **Ecosystem compatibility**: MCP protocol and OpenAI-compatible APIs are both standard interfaces with lots of play value
 
-## Installation
+## How Do You Install It?
 
 Open VS Code (or Cursor), search for `Cline` in the extensions marketplace, and install the one with the most installs. A Cline icon will appear in the sidebar.
 
 The first thing after installation isn't writing code — it's **deciding which model to connect**, because that determines where your data goes.
 
-## Model Configuration: Three "On-Prem" Options
+## How Do You Configure Models for Data Privacy?
 
 ### Option A: Ollama local model (fully offline)
 
@@ -65,7 +65,7 @@ In Cline, pick `OpenAI Compatible` as the provider and fill in the Base URL and 
 
 If you have overseas network access and a credit card, use the `Anthropic` official endpoint directly — the strongest models (Claude series), for those chasing the ceiling. Data leaving the country is your call.
 
-## Core Usage: Plan / Act Dual Modes
+## How Do Plan and Act Modes Work?
 
 Next to Cline's command input there's a mode switch:
 
@@ -74,11 +74,11 @@ Next to Cline's command input there's a mode switch:
 
 A practical rhythm: **talk it through in Plan first, then switch to Act to execute**. Split big changes into several smaller Act runs — far more stable than letting it work in one go.
 
-## MCP Integration
+## How Do You Integrate MCP?
 
 Cline natively supports MCP (Model Context Protocol); configuration lives in `MCP Servers` under settings. You can attach filesystem, database, browser, code-search, and other capabilities — usage matches Claude Code's MCP. For related practice, see my [Codebase Memory MCP walkthrough](/en/article/codebase-memory-mcp/)).
 
-## Cline vs Claude Code
+## How Does Cline Compare to Claude Code?
 
 | Dimension | Cline | Claude Code |
 |---|---|---|
@@ -91,7 +91,7 @@ Cline natively supports MCP (Model Context Protocol); configuration lives in `MC
 
 In one sentence: **choose Cline to save money and keep data safe; choose Claude Code for maximum capability when going overseas doesn't matter.**
 
-## Common Pitfalls
+## What Are the Common Pitfalls?
 
 1. **Don't push local models into big refactors**: 14B-class models are fine for small file edits; cross-module refactors still need a strong cloud model
 2. **Context blows up**: after long conversations Cline gets "dumber" — start a new session and write key conclusions into your request

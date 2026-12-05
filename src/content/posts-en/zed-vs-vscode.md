@@ -20,7 +20,7 @@ Built by the original Atom team and rewritten in Rust, Zed is all about raw spee
 
 This article is a deep, hands-on review of Zed's features, looking at whether it can really replace VS Code.
 
-## 1. Core Features
+## 1. What Are the Core Features?
 
 ### Extreme Performance
 
@@ -50,7 +50,7 @@ Its theme system is based on CSS, so customization is flexible.
 
 The overall look sits somewhere between VS Code and Sublime Text — both attractive and practical.
 
-## 2. Comparison with VS Code
+## 2. How Does It Compare to VS Code?
 
 ### Advantages
 - **Startup speed:** Zed under 1 second vs VS Code's 2-3 seconds
@@ -65,7 +65,7 @@ The overall look sits somewhere between VS Code and Sublime Text — both attrac
 - **Remote development:** SSH remote editing is relatively weak
 - **macOS only** (Windows and Linux versions are in development)
 
-## 3. Real-World Usage
+## 3. How Is It in Real Use?
 
 In everyday development, Zed's editing experience is very smooth.
 

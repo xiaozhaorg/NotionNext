@@ -10,13 +10,13 @@ coverAlt: "Overhead view of a programmer writing code at a dual-monitor desk"
 zhSlug: "github-copilot-free"
 ---
 
-## Introduction
+Ten dollars a month for Copilot hurts when you're an individual developer.
 
-GitHub Copilot is the AI coding assistant jointly built by Microsoft and OpenAI. Since its launch in 2021, it has become one of the most familiar AI tools among developers. In 2026, GitHub rolled out a free tier for Copilot, letting many more developers try AI-assisted programming at zero cost.
+In 2026 GitHub launched a free tier. How much do you actually get, is it enough to write code, and how does it differ from paid?
 
-This article takes a deep look at the free tier's features, limitations, and real-world experience, so you can decide whether it's worth upgrading to the paid plan.
+Here's the free tier's real limits — so you can decide whether to keep paying.
 
-## Free Tier Features at a Glance
+## What Can the Free Tier Actually Do?
 
 The free tier of Copilot offers the following core features:
 
@@ -60,7 +60,7 @@ Copilot is a great helper for learning new frameworks.
 
 For example, when learning React 19's new features, typing a comment like "use React 19's use hook to fetch data" generates code examples that follow the latest conventions — more efficient than digging through the documentation.
 
-## Comparison with Other AI Coding Tools
+## How Does It Compare to Other AI Tools?
 
 Compared with Codeium (completely free) and Cursor ($20/month), the free Copilot tier's biggest advantage is its deep integration with the GitHub ecosystem.
 
@@ -92,14 +92,7 @@ If you're a professional developer or team lead, the paid plan's unlimited compl
 
 ## Related Articles
 
-[Scoring Big! Shawn AI's free LLM API relay — register and get 7,000 credits instantly (with integration tutorial)![image](https://xiaozha.org/images/shawn-ai-free-api-cover.jpg?t=3aec55d5-e9ea-81c8-929b-f8a61e29177f)](/article/shawn-ai-free-api/)
-
-[Claude Code Hands-On Guide: How to Use the AI Coding Agent in Your Terminal? (2026 China Edition)![image](https://xiaozha.org/images/claude-code-tutorial-cover.jpg?t=3adc55d5-e9ea-813d-a1bd-ef7ad19790cc)](/article/claude-code-tutorial/)
-
-[NextChat Deployment Guide: Deploy Your Own AI Assistant on Vercel in One Click, Supporting 16+ Models Including DeepSeek![image](https://xiaozha.org/images/nextchat-deploy-guide-cover.jpg?t=3a9c55d5-e9ea-81e1-86b5-f70a820365a8)](/article/nextchat-deploy-guide/)
-
-[Zed Editor Review: Claimed to Be the Fastest Code Editor — How Powerful Is It Really?![image](https://xiaozha.org/images/zed-vs-vscode-cover.jpg?t=3a9c55d5-e9ea-8179-b3b3-c654b8779007)](/article/zed-vs-vscode/)
-
-[The Complete Guide to the Windows Package Manager winget: Say Goodbye to Manual Downloads and Installs![image](https://xiaozha.org/images/winget-windows-tools-cover.jpg?t=3a9c55d5-e9ea-8125-9a64-e68f8868196e)](/article/winget-windows-tools/)
-
-[Essential VS Code Extensions for 2026: 20 Tools That Will Double Your Productivity![image](https://xiaozha.org/images/vscode-extensions-2026-cover.jpg?t=3a9c55d5-e9ea-816d-a569-f20405ad6185)](/article/vscode-extensions-2026/)
+- [Claude Code: the AI coding agent in your terminal](/article/claude-code-tutorial/)
+- [NextChat: deploy your own AI assistant in one click](/article/nextchat-deploy-guide/)
+- [Zed editor: how fast is it really?](/article/zed-vs-vscode/)
+- [Essential VS Code extensions for 2026](/article/vscode-extensions-2026/)

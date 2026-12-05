@@ -64,7 +64,7 @@ I built a simple to-do list app — from creating the project to deploying it li
 
 Once deployed, MonkeyCode gives you a shareable URL — I could send it straight to friends to check out the result.
 
-## The Benefits of Cloud Development
+## What Are the Benefits of Cloud Development?
 
 After using MonkeyCode for a while, I discovered several huge advantages to cloud development:
 

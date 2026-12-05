@@ -10,7 +10,7 @@ coverAlt: "Color-highlighted program source code in a dark-themed code editor"
 zhSlug: "atomcode-intro"
 ---
 
-## A Hidden Gem
+## How Did I Find This Tool?
 
 As a developer who spends a lot of time tinkering in the terminal, I've long been on the lookout for an AI coding tool that works from the command line.
 
@@ -38,7 +38,7 @@ On first launch, AtomCode walks you through a three-step setup:
 
 The whole process is smooth — no hand-editing of config files required.
 
-## Core Features
+## What Are the Core Features?
 
 ### An AI Assistant in Your Terminal
 
@@ -114,7 +114,7 @@ Even though AtomCode is primarily a terminal tool, it also offers VS Code and Je
 - Diff preview: every change is shown as a native IDE diff, and only written to disk after you confirm
 - Session management: time-grouped session history with search, rename, and delete
 
-## AtomCode vs. Claude Code
+## How Does AtomCode Compare to Claude Code?
 
 A lot of people compare AtomCode with Claude Code.
 
@@ -145,7 +145,7 @@ That means:
 - **Community-driven:** anyone can contribute code or add features
 - **Customizable:** you can modify the source code to fit your own needs
 
-## Who Is AtomCode For?
+## Who Is It For?
 
 1. **Terminal enthusiasts**
    - Love working from the command line

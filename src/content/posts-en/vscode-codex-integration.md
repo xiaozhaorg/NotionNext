@@ -10,13 +10,11 @@ coverAlt: "Close-up of a glowing AI chip and circuit board, symbolizing the comp
 zhSlug: "vscode-codex-integration"
 ---
 
-![image](/images/remote/1655720828018-edd2daec9349.webp)
+Copilot only completes a single line — change something spanning several files and you still open and paste each one yourself?
 
-AI coding assistants have grown from "novelty toys" into genuine productivity tools. One of the most exciting combinations of 2026 is the deep integration of VS Code with OpenAI Codex.
+Want to say one sentence in VS Code and have the AI understand the whole project and edit multiple files on its own?
 
-Compared with traditional Copilot, the new Codex integration supports whole-repository context understanding, multi-file collaborative editing, and natural-language task execution — it's practically a brand-new species of pair programmer.
-
-In this post, I'll walk you through how to put it to work.
+The deep **VS Code + OpenAI Codex** integration does exactly that: whole-repo context, multi-file collaboration, natural-language tasks. This walkthrough sets it up from install and auth to real use — plus cost, and how it stacks up against similar tools.
 
 ## Why VS Code + Codex?
 
@@ -28,7 +26,7 @@ There are plenty of AI coding tools on the market (this blog has previously revi
 - **Multi-model support:** Beyond OpenAI's own models, you can also connect Claude, Gemini, and others.
 - **Generous free tier:** OpenAI accounts come with a monthly free allowance that's more than enough for individual developers.
 
-## Prerequisites
+## What Do You Need First?
 
 ### 1. Install VS Code
 Make sure you're on version 1.95 or later — older versions may not support the latest Codex extension API.
@@ -46,7 +44,7 @@ The OpenAI API can't be reached directly from mainland China, so you'll need to 
 
 You can set `http.proxy` in VS Code settings, or simply use a system-wide proxy.
 
-## Installing the Codex Extension
+## How Do You Install the Extension?
 
 ### Method 1: Search the marketplace (recommended)
 - Open VS Code.
@@ -57,7 +55,7 @@ You can set `http.proxy` in VS Code settings, or simply use a system-wide proxy.
 ### Method 2: Install via the command line
 Once installed, a Codex icon will appear in the left activity bar. Press `Ctrl+Shift+P` and type `Codex` to see all the available commands.
 
-## Configuring Authentication
+## How Do You Configure Auth?
 
 ### 1. API Key
 Press `Ctrl+Shift+P`, run `Codex: Sign In`, choose **API Key**, and paste your OpenAI API Key:
@@ -79,7 +77,7 @@ The main models available as of July 2026:
 
 For daily use, `gpt-5-codex` offers the best value for money.
 
-## Core Use Cases in Practice
+## How Do You Use It in Practice?
 
 ### Use case 1: Smart code completion
 While you're typing, Codex gives real-time completion suggestions based on the surrounding context.
@@ -117,7 +115,7 @@ Press `Ctrl+I` in the VS Code terminal and describe what you want to do:
 
 Codex will generate the corresponding shell command and execute it automatically after you confirm.
 
-## 5 Tips to Get More Out of It
+## What Are 5 Tips to Get More Out of It?
 
 ### Tip 1: Write a good `.codexignore`
 Similar to `.gitignore`, this lets Codex skip files it doesn't need to analyze (such as `node_modules`, `dist`, and `*.lock`), noticeably improving response speed and accuracy.
@@ -136,7 +134,7 @@ Don't ask it to do too much at once — executing in phases yields better result
 ### Tip 5: Configure keyboard shortcuts
 Open `keybindings.json` to customize your most-used commands.
 
-## Cost Control Advice
+## How Do You Control Costs?
 Codex bills against the OpenAI API by token, so careless usage can rack up real costs:
 
 - **Set a monthly budget cap:** Set a `Monthly spending limit` in the OpenAI dashboard.
@@ -145,7 +143,7 @@ Codex bills against the OpenAI API by token, so careless usage can rack up real 
 - **Monitor your usage:** Track token consumption in real time on the OpenAI Dashboard.
 - **Consider a ChatGPT Plus subscription instead of the API:** For heavy users, the Plus plan is more cost-effective.
 
-## Comparison with Similar Tools
+## How Does It Compare to Similar Tools?
 
 | Tool | Strengths | Weaknesses |
 |---|---|---|

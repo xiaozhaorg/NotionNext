@@ -15,15 +15,11 @@ coverAlt: "开发者双手放在笔记本键盘上编写代码的特写"
 enSlug: "claude-code-tutorial"
 ---
 
-⚡ 本文专门为国内开发者打造。
+听说 Claude Code 编程很强，兴冲冲想去试——结果卡在第一步：要海外账号、要订阅、还要魔法上网。国内就想用个 AI 编程工具，怎么这么难？
 
-除了常规的安装使用教程，重点详解如何通过 CC Switch、阿里云百炼、QuickRouter 等方案，无需魔法、无需海外账号也能爽用 Claude Code。
+这篇专为国内开发者写：除了常规安装使用，重点讲怎么用 CC Switch、阿里云百炼、QuickRouter 这些方案，不用魔法、不用海外账号，也能把 Claude Code 跑起来。
 
-2026 年，AI 编程工具已从「代码补全」进化到「自主执行」阶段。
-
-在 Cursor、Trae IDE 等 GUI 工具之外，Anthropic 推出的 Claude Code 走了一条完全不同的路：它放弃图形界面，回归终端原生，用命令行的方式重塑了「人机协作编程」的范式。
-
-但它在国内能用吗？怎么用？本文会给你一套完整答案。
+Claude Code 走的是终端原生的路子——没有图形界面，在命令行里描述任务，它自己读代码、改文件、跑命令。它到底强在哪、国内怎么接、实战怎么用，一次讲透。
 
 ## 一、Claude Code 是什么？
 
@@ -39,7 +35,7 @@ Claude Code 是 Anthropic 官方推出的命令行 AI 编程代理（Agent）。
 
 > 一句话理解：Claude Code 不是 IDE 插件，而是一个能独立干活的「AI 工程师」。你描述目标，它自主完成读代码、改文件、跑测试的全流程。
 
-## 二、Claude Code vs Cursor vs Cline：选型逻辑
+## 二、和 Cursor、Cline 比该怎么选？
 
 2026 年 AI 编程工具三足鼎立，三者代表了完全不同的技术哲学：
 
@@ -57,7 +53,7 @@ Claude Code 是 Anthropic 官方推出的命令行 AI 编程代理（Agent）。
 - 日常编码、喜欢图形界面 → **选 Cursor**
 - 预算敏感、要求数据不出境 → **选 Cline**（可本地化部署）
 
-## 三、安装 Claude Code（国内镜像加速）
+## 三、国内怎么安装（镜像加速）？
 
 Claude Code 依赖 Node.js 18+ 运行环境。Windows 用户建议同时安装 Git for Windows。
 
@@ -204,7 +200,7 @@ export ANTHROPIC_MODEL="deepseek-chat"
 | 阿里云百炼 | 中 | 订阅制/团队抵扣 | 团队、企业、需要稳定 SLA |
 | 环境变量直连 | 低 | 按 API 用量 | 快速验证、不想装工具 |
 
-## 五、CLAUDE.md：项目的「记忆文件」
+## 五、CLAUDE.md 是什么，怎么用？
 
 `CLAUDE.md` 是 Claude Code 的项目级配置文件，用来设定你和 AI 的协作规则。
 
@@ -236,7 +232,7 @@ export ANTHROPIC_MODEL="deepseek-chat"
 
 > 💡 CLAUDE.md 是新手最容易忽略的文件。第一天就写好它，能省掉后续无数麻烦——AI 会自动遵守你设定的规则，不再需要每次提醒。
 
-## 六、5 个实战场景演示
+## 六、实战能干什么？5 个场景
 
 ### 场景 1：接手新项目快速理解
 
@@ -297,7 +293,7 @@ Claude Code 内置大量 `/` 开头的斜杠命令，掌握这些能大幅提升
 | `/status` | 查看模型、Base URL、API Key 配置 |
 | `/memory` | 编辑项目记忆文件 |
 
-## 八、进阶技巧与避坑指南
+## 八、有哪些进阶技巧和坑？
 
 ### 8.1 国内启用 Web Search
 

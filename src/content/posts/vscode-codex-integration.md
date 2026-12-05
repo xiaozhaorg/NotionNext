@@ -13,9 +13,11 @@ coverAlt: "发光的 AI 芯片与电路板特写，象征大模型算力"
 enSlug: "vscode-codex-integration"
 ---
 
-AI 编程助手已经从「尝鲜玩具」进化为「生产力工具」。2026 年最值得关注的组合之一，就是 **VS Code + OpenAI Codex** 的深度集成。
+Copilot 只会补全单行，改个跨文件的需求还得自己一个个打开贴？
 
-相比传统的 Copilot，新的 Codex 集成支持整库上下文理解、多文件协同编辑、自然语言任务驱动，堪称「结对编程新物种」。今天就手把手教你把它用起来。
+想在 VS Code 里直接说一句话，让 AI 理解整个项目、自己动手改多个文件？
+
+**VS Code + OpenAI Codex** 的深度集成就是干这个的——整库上下文、多文件协同、自然语言驱动任务。这篇手把手把它配起来，从安装、认证到实战用法，顺带说清成本和它跟同类工具的差别。
 
 ## 一、为什么是 VS Code + Codex？
 
@@ -27,7 +29,7 @@ AI 编程助手已经从「尝鲜玩具」进化为「生产力工具」。2026 
 - **多模型支持**：除了 OpenAI 自家模型，还支持接入 Claude、Gemini 等
 - **免费额度慷慨**：OpenAI 账号每月有免费调用额度，个人开发足够用
 
-## 二、前置准备
+## 二、要先准备什么？
 
 ### 1. 安装 VS Code
 
@@ -44,7 +46,7 @@ Codex 集成需要一个 OpenAI 账号（API Key 或 ChatGPT Plus 订阅均可�
 
 OpenAI API 国内无法直连，需要配置代理。可以在 VS Code 设置中配置 `http.proxy`，或者用系统全局代理。
 
-## 三、安装 Codex 扩展
+## 三、扩展怎么装？
 
 ### 方式一：扩展市场搜索（推荐）
 
@@ -61,7 +63,7 @@ code --install-extension openai.codex
 
 安装完成后，左侧活动栏会出现 Codex 图标，按 `Ctrl+Shift+P` 输入 `Codex` 可以看到所有可用命令。
 
-## 四、配置认证
+## 四、认证怎么配？
 
 ### 1. API Key 方式
 
@@ -93,7 +95,7 @@ code --install-extension openai.codex
 
 日常推荐 `gpt-5-codex`，性价比最高。
 
-## 五、核心用法实战
+## 五、实际怎么用？
 
 ### 用法 1：智能代码补全
 
@@ -170,7 +172,7 @@ dist/
 ]
 ```
 
-## 七、成本控制建议
+## 七、怎么控制成本？
 
 Codex 调用 OpenAI API 是按 token 计费的，使用不当可能产生不少费用：
 
@@ -180,7 +182,7 @@ Codex 调用 OpenAI API 是按 token 计费的，使用不当可能产生不少�
 - **监控使用量**：在 OpenAI Dashboard 实时查看 token 消耗
 - **用 ChatGPT Plus 订阅替代 API**：重度用户 Plus 订阅更划算
 
-## 八、与同类工具对比
+## 八、和同类工具比怎么样？
 
 | 工具 | 优势 | 劣势 |
 |------|------|------|
@@ -191,7 +193,7 @@ Codex 调用 OpenAI API 是按 token 计费的，使用不当可能产生不少�
 
 如果你已经在用 VS Code，Codex 集成是最低切换成本的 AI 编程升级方案。
 
-## 九、常见问题
+## 九、常见问题怎么解？
 
 ### Q1：报错 `401 Unauthorized`？
 

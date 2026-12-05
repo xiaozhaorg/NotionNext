@@ -36,7 +36,7 @@ Gemini CLI runs two quota systems:
 
 For individual use, Google sign-in is the right default. 1,000/day sounds generous until you realize one agent task routinely burns a dozen-plus requests (read files, plan, edit, run tests, read the failure, fix again). It suits **interactive development**, not unattended batch jobs running in the background.
 
-## Install: one command
+## How Do You Install It?
 
 You need Node.js 20+. Check:
 
@@ -66,7 +66,7 @@ gemini
 
 First run asks for a theme color, then authentication. A browser opens the Google sign-in page; credentials cache locally so you only do it once.
 
-## Three auth modes, by scenario
+## How Do You Pick an Auth Mode?
 
 `/auth` switches between them at any time:
 
@@ -87,7 +87,7 @@ echo 'export GEMINI_API_KEY="your-key"' >> ~/.bashrc
 
 **One security note**: an API key is ownership of your quota. Never commit it. Use a `.env` file with `.gitignore`, not hardcoded values.
 
-## Core interactions: three to memorize
+## What Are the Three Core Interactions?
 
 Inside `gemini`, the interaction model resembles Claude Code, with a few of its own conventions:
 
@@ -141,7 +141,7 @@ A practical project-level GEMINI.md:
 
 Have the AI draft the first version: inside `gemini`, say "read this project and generate a GEMINI.md for it" — it scans the code and fills in the structure, then you hand-edit.
 
-## Two modes: the line for safe automation
+## How Do the Two Modes Differ?
 
 This is Gemini CLI's most practical feature, and the one most people miss:
 
@@ -158,7 +158,7 @@ gemini --sandbox --yolo
 
 For daily development: leave both off (confirm each step). Turn on sandbox for bulk refactors. Consider yolo only for unattended runs — and always on a clean git branch first.
 
-## MCP: extending tool capability
+## How Do You Extend It with MCP?
 
 Gemini CLI supports MCP, configured in `~/.gemini/settings.json`:
 
@@ -182,7 +182,7 @@ Gemini CLI supports MCP, configured in `~/.gemini/settings.json`:
 
 Restart `gemini` and the tools appear. For the full MCP workflow and server list, see this site's [MCP ecosystem and practice](/en/article/mcp-ecosystem/).
 
-## Real differences from Claude Code
+## How Does It Really Differ from Claude Code?
 
 The internet is full of "Gemini CLI vs Claude Code" posts that all conclude "it depends." Here is the specific version:
 
@@ -199,7 +199,7 @@ The internet is full of "Gemini CLI vs Claude Code" posts that all conclude "it 
 
 The 1M context is a genuine advantage: hand it a mid-sized repo plus docs and it really does read all of it. Google Search grounding is unique too — ask about a library's breaking change from last month and it searches before answering instead of guessing.
 
-## Tips for stretching the quota
+## How Do You Stretch the Quota?
 
 1,000/day goes fast if you are careless:
 

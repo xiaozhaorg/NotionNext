@@ -10,11 +10,10 @@ coverAlt: "Color-highlighted program source code in a dark-themed code editor"
 zhSlug: "trae-ide-review"
 ---
 
-![image](/images/remote/1620712943543-bcc4688e7485.webp)
 
 Trae is an AI-native IDE launched by ByteDance in 2025, and this article is my deep, hands-on look at it.
 
-## 1. Trae's Core Modes
+## 1. What Core Modes Does Trae Have?
 
 #### Chat Mode
 
@@ -28,7 +27,7 @@ From a requirement to working code, fully automatic.
 
 Select a piece of code, press `Cmd I`, and edit it using natural language.
 
-## 2. Testing Builder Mode
+## 2. How Good Is Builder Mode in Practice?
 
 #### The Task
 
@@ -46,7 +45,7 @@ Trae then automatically:
 
 The whole thing took 3 minutes, with zero hand-written code.
 
-## 3. Trae vs. Cursor
+## 3. How Does Trae Compare to Cursor?
 
 | Dimension | Trae | Cursor |
 | --- | --- | --- |
@@ -56,7 +55,7 @@ The whole thing took 3 minutes, with zero hand-written code.
 | Plugin ecosystem | Basic | Fully VS Code-compatible |
 | Performance | Excellent | Excellent |
 
-## 4. Strengths
+## 4. Where Does It Excel?
 
 - Completely free (for now)
 - Best Chinese-language understanding
@@ -64,14 +63,14 @@ The whole thing took 3 minutes, with zero hand-written code.
 - Fast access from within China
 - Choice of AI models
 
-## 5. Limitations
+## 5. Where Does It Fall Short?
 
 - Plugin ecosystem still maturing
 - Large-project support needs optimization
 - Occasional bugs
 - Internationalization still needs work
 
-## 6. Who Should Use It
+## 6. Who Should Use It?
 
 - Developers whose native language is Chinese
 - Rapid prototyping
@@ -79,7 +78,7 @@ The whole thing took 3 minutes, with zero hand-written code.
 - Small projects
 - Users who don't want to spend money
 
-## 7. Download
+## 7. Where to Download?
 
 Official website:
 

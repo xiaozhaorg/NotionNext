@@ -10,7 +10,6 @@ coverAlt: "A MacBook with headphones and a music player interface beside it"
 zhSlug: "vscode-extensions-2026"
 ---
 
-![image](/images/remote/1516116216624-53e697fedbea.webp)
 
 The real power of VS Code comes from its rich extension ecosystem.
 

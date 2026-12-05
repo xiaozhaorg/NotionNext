@@ -37,7 +37,7 @@ Gemini CLI 的免费额度分两套体系：
 
 对个人使用，直接 Google 账号登录就行。1000 次/天听起来多，但 agent 干一个任务经常要烧掉十几次请求（读文件、想方案、改代码、跑测试、看报错再改），所以它适合**交互式开发**，不适合挂后台跑无人值守的批量任务。
 
-## 安装：一条命令的事
+## 怎么安装？
 
 前提是 Node.js 20+。检查：
 
@@ -67,7 +67,7 @@ gemini
 
 首次启动会走两步：选个主题颜色，然后认证。浏览器会跳转到 Google 登录页，授权完凭据缓存在本地，以后不用重复登。
 
-## 三种认证方式，按场景选
+## 三种认证方式怎么选？
 
 `/auth` 命令可以随时切换：
 
@@ -88,7 +88,7 @@ echo 'export GEMINI_API_KEY="你的key"' >> ~/.bashrc
 
 **一个安全提醒**：API Key 等同于你的额度所有权，别提交进 git。用 `.env` 文件加 `.gitignore`，别直接硬编码在代码里。
 
-## 核心用法：三个必须记住的交互
+## 核心用法是哪三个交互？
 
 进了 `gemini` 之后，交互逻辑和 Claude Code 很像，但有几个自己的语法：
 
@@ -142,7 +142,7 @@ Gemini CLI 用 `GEMINI.md` 存项目指令，类似 Claude Code 的 `CLAUDE.md`�
 
 让 AI 自己写第一版：`gemini` 里直接说"读一下这个项目，帮我生成一份 GEMINI.md"，它会扫代码结构填内容，你再手工改。
 
-## 两个模式：安全自动化的分水岭
+## 两个模式差在哪？
 
 这是 Gemini CLI 最实用的设计，很多人不知道：
 
@@ -159,7 +159,7 @@ gemini --sandbox --yolo
 
 日常开发建议：默认两个都不开（每步确认），批量重构开 sandbox，跑无人任务才考虑 yolo——而且务必先在 git 干净的分支上试。
 
-## 接 MCP：工具能力扩展
+## 怎么接 MCP 扩展能力？
 
 Gemini CLI 支持 MCP，配置在 `~/.gemini/settings.json`：
 
@@ -183,7 +183,7 @@ Gemini CLI 支持 MCP，配置在 `~/.gemini/settings.json`：
 
 配完重启 `gemini`，工具列表里就能看到。MCP 的完整玩法和 server 清单见本站的 [MCP 生态与实战](/article/mcp-ecosystem/)，这里不展开。
 
-## 和 Claude Code 的真实差异
+## 和 Claude Code 到底差在哪？
 
 网上大量"Gemini CLI vs Claude Code"的对比文章，结论基本都是"看需求"。说点具体的：
 
@@ -200,7 +200,7 @@ Gemini CLI 支持 MCP，配置在 `~/.gemini/settings.json`：
 
 100 万上下文是真实优势——把一个中型仓库连文档一起丢给它，它真能全读进去。Google Search grounding 也是独一份：问它某个库上个月的 breaking change，它搜完再答，不会瞎编。
 
-## 配额省着用的几个技巧
+## 怎么把配额省着用？
 
 1000 次/天经不住乱烧：
 

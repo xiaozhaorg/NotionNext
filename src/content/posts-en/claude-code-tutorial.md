@@ -10,23 +10,11 @@ coverAlt: "Close-up of a developer's hands typing code on a laptop keyboard"
 zhSlug: "claude-code-tutorial"
 ---
 
-⚡
+Heard Claude Code is great at coding, went to try it — and hit a wall at step one: overseas account, paid subscription, plus a VPN. Want an AI coding tool in mainland China, why does it have to be this hard?
 
-This guide was written specifically for developers in mainland China.
+This guide is written for developers in mainland China. Beyond the usual install and usage walkthrough, it focuses on running Claude Code with CC Switch, Alibaba Cloud Bailian, and QuickRouter — no VPN, no overseas account needed.
 
-Beyond the usual installation and usage walkthrough, it focuses on how to use Claude Code smoothly — no circumvention tools, no overseas accounts — through solutions like CC Switch, Alibaba Cloud Bailian, and QuickRouter.
-
-In 2026, AI coding tools have evolved from "autocomplete" to "autonomous execution."
-
-Beyond GUI tools like Cursor and Trae IDE, Anthropic's Claude Code has gone a completely different route:
-
-It abandons the graphical interface, returns to the terminal, and reshapes the paradigm of human-AI pair programming through the command line.
-
-But does it work in China?
-
-How do you use it?
-
-This article gives you the complete answer.
+Claude Code takes the terminal-native route: no graphical UI, you describe a task on the command line, and it reads your code, edits files, and runs commands itself. What makes it strong, how to connect it from China, and how to use it in practice — all in one place.
 
 ## 1. What Is Claude Code?
 
@@ -46,7 +34,7 @@ Core features:
 
 You describe the goal, and it autonomously completes the whole flow of reading code, modifying files, and running tests.
 
-## 2. Claude Code vs Cursor vs Cline: How to Choose
+## 2. Versus Cursor and Cline: Which to Pick?
 
 In 2026, AI coding tools form a three-way standoff, and each represents a fundamentally different philosophy:
 
@@ -64,7 +52,7 @@ Recommendations:
 - If you do everyday coding and prefer a GUI, choose **Cursor**.
 - If you're budget-sensitive and need your data to stay onshore, choose **Cline** (it supports local deployment).
 
-## 3. Installing Claude Code (China Mirror Acceleration)
+## 3. How to Install in China (Mirror Acceleration)?
 
 Claude Code requires a Node.js 18+ runtime.
 
@@ -80,7 +68,7 @@ Windows users can install Node.js in one command with winget, macOS users can us
 
 This is the first step — and the most commonly skipped one. Verify the installation afterward.
 
-## 4. Using Claude Code in China (Key Section) 🎯
+## 4. How to Use Claude Code in China (Key Section)
 
 Claude Code calls the official Anthropic API by default, and a direct connection from mainland China will fail.
 
@@ -151,7 +139,7 @@ It's perfect for "let's just get it running and see" situations.
 | Alibaba Cloud Bailian | Medium | Subscription / team token plan | Teams and enterprises that need stable SLAs |
 | Environment variables | Low | Pay per API usage | Quick verification; no extra tools wanted |
 
-## 5. CLAUDE.md: Your Project's "Memory File"
+## 5. What Is CLAUDE.md and How Do You Use It?
 
 CLAUDE.md is Claude Code's project-level config file, used to define the collaboration rules between you and the AI.
 
@@ -165,7 +153,7 @@ Recommended template:
 > 💡 CLAUDE.md is the file beginners overlook the most.
 > Write it on day one and you'll save yourself endless trouble later — the AI will automatically follow your rules, no need to remind it every time.
 
-## 6. Five Real-World Scenarios
+## 6. What Can It Do? Five Real Scenarios
 
 ### Scenario 1: Quickly Understanding a New Project
 
@@ -205,7 +193,7 @@ Claude Code ships with a large number of slash commands that start with `/`. Mas
 | `/status` | View model, Base URL, and API Key configuration |
 | `/memory` | Edit the project memory file |
 
-## 8. Advanced Tips and Pitfalls to Avoid
+## 8. What Advanced Tips and Pitfalls Are There?
 
 ### 8.1 Enabling Web Search in China
 
