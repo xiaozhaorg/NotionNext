@@ -21,7 +21,7 @@ GitHub 有个学生福利包，JetBrains、DigitalOcean、免费域名、Copilot
 
 这篇讲怎么申请、哪些权益最值得领、以及注意事项。
 
-## 申请条件
+## 申请要什么条件？
 
 - **在校学生**（高中、大学、研究生都行，部分职业技术学校也可）
 - **有学校邮箱**（`.edu` 或学校域名邮箱）——没有也能申请，用学信网证明
@@ -29,7 +29,7 @@ GitHub 有个学生福利包，JetBrains、DigitalOcean、免费域名、Copilot
 
 **关键**：GitHub 账号要先注册好，且**填真实姓名**（和证明材料一致）。
 
-## 申请流程
+## 怎么申请？
 
 1. 访问 [education.github.com/pack](https://education.github.com/pack)
 2. 点 **Get the Pack**
@@ -56,7 +56,7 @@ GitHub 有个学生福利包，JetBrains、DigitalOcean、免费域名、Copilot
 - 部分学校邮箱是 `学号@school.edu.cn` 格式，能直接用
 - 界面是英文的，但材料中文没问题
 
-## 必薅权益清单
+## 哪些权益最值得薅？
 
 按价值排序，这些是最值得领的：
 
@@ -120,7 +120,7 @@ GitHub 有个学生福利包，JetBrains、DigitalOcean、免费域名、Copilot
 
 完整列表在 education.github.com/pack，会随时间变动，以官网为准。
 
-## 注意事项
+## 有哪些注意事项？
 
 ### 1. 毕业后权益会失效
 
@@ -158,7 +158,7 @@ DigitalOcean、Azure 这类云服务要绑卡（防滥用），但**学生权益
 - 头像、简介填一下
 - 开启 2FA（安全习惯从学生时代养成）
 
-## 推荐组合
+## 推荐怎么组合用？
 
 按目标配几套：
 
@@ -200,7 +200,7 @@ JetBrains + Copilot + DigitalOcean + Namecheap + Figma
 
 五个权益，覆盖写代码、部署、设计，全免费。
 
-## 申请被拒怎么办
+## 申请被拒了怎么办？
 
 常见原因和对策：
 

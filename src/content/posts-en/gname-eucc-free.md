@@ -10,7 +10,6 @@ coverAlt: "Conceptual illustration of domain name resolution and global internet
 zhSlug: "gname-eucc-free"
 ---
 
-![image](https://xiaozha.org/images/gname-eucc-free-cover.jpg?t=3a9c55d5-e9ea-810c-9b43-d177c14fe495)
 
 Freebie alert! 🎁
 
@@ -20,7 +19,7 @@ Gname is running a free eu.cc domain registration event, and regular users can r
 
 `eu.cc` is essentially a second-level domain based on the `.cc` top-level domain, offered by the registrar Gname. It isn't an ICANN-approved top-level domain, but in practice it behaves just like one: it fully supports DNS records, and registration, renewal, and transfer all work the same way as on a regular TLD. For most use cases — testing, personal sites, or hobby projects — it's perfectly serviceable, and the fact that it's free to register makes it very appealing.
 
-## Registration Steps
+## How Do You Register?
 
 ### Step 1: Visit the Gname Official Website
 
@@ -42,7 +41,7 @@ Enter the domain prefix you want in the search box. When the results come back, 
 
 Once the registration succeeds, head to **My Domains (我的域名)** and manage your new domain. You can configure DNS records here directly, or take the domain to another DNS provider. If you want to make the most of it, you can also point the domain's nameservers to Cloudflare (more on that below) and enjoy free CDN and HTTPS afterward.
 
-## Important Notes
+## What Should You Know First?
 
 ### Quota Limits
 
@@ -56,7 +55,7 @@ According to the registry's requirements, so-called premium domains — such as 
 
 The good news is that renewals are free too — but with a few conditions. You can only submit a free renewal within **90 days before the domain expires**, and it must be done through the **Free Renewal (免费续费)** section of the activity page; renewing from your normal domain list or via auto-renewal won't get you the free price. Premium domains are also excluded from free renewal.
 
-## Usage Suggestions
+## How Do You Use It Afterward?
 
 ### Pair It with Cloudflare
 

@@ -10,9 +10,9 @@ coverAlt: "Email settings interface showing custom domain configuration"
 zhSlug: "domain-email-system"
 ---
 
-Got a domain name? Beyond building websites, you can set up a professional email system.
+Need to close a deal but a Gmail address undersells you? Want `hello@yourdomain.com` — but assume it means buying a server and configuring a mail stack?
 
-An address like `hello@yourname.com` looks far more credible than a generic email.
+Your existing domain is enough. This guide covers two ways to set up domain email — Cloudflare Email Routing and OquMail — how to pick, how to configure, how to manage aliases, and how to fight spam.
 
 ## Why Custom Domain Email?
 
@@ -21,7 +21,7 @@ An address like `hello@yourname.com` looks far more credible than a generic emai
 - **Privacy**: Use aliases for different services, protect your main email
 - **Portable**: Change providers without changing your email address
 
-## Solution Options
+## Which Solution Should You Pick?
 
 | Solution | Cost | Difficulty | Best For |
 |----------|------|------------|----------|
@@ -72,7 +72,7 @@ For more complete email functionality:
 4. Create email accounts
 5. Start using
 
-## Alias Management Tips
+## How Do You Manage Aliases?
 
 The real power of domain email is unlimited aliases:
 
@@ -88,14 +88,14 @@ The real power of domain email is unlimited aliases:
 
 If an alias gets spammed, just disable it — your main email stays clean.
 
-## Anti-Spam Tips
+## How Do You Fight Spam?
 
 1. **Don't publish your main email**: Use aliases externally
 2. **Enable forwarding filters**: Cloudflare supports rule-based filtering
 3. **Check regularly**: Monitor which aliases are being abused
 4. **Use disposable aliases**: One-time registration with temp addresses
 
-## Security Recommendations
+## How Do You Stay Secure?
 
 1. **Enable two-factor auth**: Mandatory for all accounts
 2. **Change passwords regularly**: At least every three months

@@ -10,7 +10,6 @@ coverAlt: "Racks of neatly arranged server cabinets and network cables in a data
 zhSlug: "idm-activation-tutorial-2026"
 ---
 
-![image](/images/idm-activation-tutorial-2026-real.jpg)
 
 Internet Download Manager (IDM) is a powerful download accelerator that supports multi-threaded downloads, video sniffing, and site grabber features.
 
@@ -18,7 +17,7 @@ This article explains how to activate IDM using an open-source script. Every ste
 
 > **Disclaimer:** This tutorial is provided for technical learning and research only. Please do not use it for commercial purposes. Users who can afford it are encouraged to purchase the official version to support the developer.
 
-## Preparation
+## What Do You Need First?
 
 ### 1. Download the Official Version
 
@@ -32,7 +31,7 @@ If you previously used other cracked patches or activation tools, fully uninstal
 
 This step is very important and helps avoid activation failures or software conflicts.
 
-## Detailed Activation Steps
+## How Do You Activate It, Step by Step?
 
 ### Step 1: Run PowerShell as Administrator
 
@@ -56,7 +55,7 @@ Once the script runs, it shows a menu with the following options:
 
 Type the number that matches your needs (usually `1`) and press Enter to confirm. The script completes the activation automatically — no extra work needed.
 
-## Verifying the Activation Result
+## How Do You Verify It Worked?
 
 ### 1. Restart IDM
 

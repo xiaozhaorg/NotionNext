@@ -14,7 +14,7 @@ Want to start a WordPress blog but dreading the server setup process?
 
 Good news: free virtual hosting exists. TinkerHost lets you run WordPress without buying anything.
 
-## Why WordPress?
+## Why WordPress Over a Static Site?
 
 - **Easy to use**: Visual admin panel, no coding required
 - **Rich ecosystem**: Thousands of themes and plugins
@@ -22,7 +22,7 @@ Good news: free virtual hosting exists. TinkerHost lets you run WordPress withou
 - **Active community**: Easy to find solutions
 - **Portable**: Migrate to another host anytime
 
-## Recommended Free Host: TinkerHost
+## Which Free Hosts Are Available?
 
 - **PHP support**: Full WordPress compatibility
 - **MySQL databases**: Free, sufficient for blogs
@@ -32,7 +32,7 @@ Good news: free virtual hosting exists. TinkerHost lets you run WordPress withou
 
 **Sign up**: https://tinkerhost.net/
 
-## Setup Steps
+## How Do You Set It Up?
 
 ### Step 1: Register Account
 
@@ -86,14 +86,14 @@ https://yourdomain/post-title/
 
 Go to Appearance → Themes, install a clean free theme.
 
-## Binding Your Domain
+## How Do You Bind Your Domain?
 
 1. Add DNS records in your domain management
 2. A record pointing to TinkerHost's IP
 3. Bind domain in TinkerHost panel
 4. Wait for DNS propagation
 
-## Important Notes
+## What Are the Limits?
 
 1. **Stability**: Free hosts have occasional downtime — backup regularly
 2. **Speed**: Shared hosting has limits — compress images before upload

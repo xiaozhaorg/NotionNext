@@ -18,7 +18,7 @@ enSlug: "idm-activation-tutorial-2026"
 
 > ⚠️ **免责声明：** 本教程仅供技术学习和研究使用，请勿用于商业目的。建议有条件的用户购买正版软件以支持开发者。
 
-## 🔧 准备工作
+## 动手前要准备什么？
 
 ### 1. 下载官方版本
 
@@ -30,7 +30,7 @@ enSlug: "idm-activation-tutorial-2026"
 
 如果您之前使用过其他破解补丁或激活工具，请先完全卸载 IDM，并清除相关注册表项和文件，确保系统环境干净。这一步非常重要，可以避免激活失败或软件冲突。
 
-## 🚀 激活步骤详解
+## 激活具体怎么操作？
 
 ### Step 1：以管理员权限运行 PowerShell
 
@@ -60,7 +60,7 @@ Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
 
 根据您的需求输入对应的数字（通常选择 `1`），然后按 Enter 确认。脚本会自动完成激活过程，无需额外操作。
 
-## ✅ 验证激活结果
+## 怎么确认激活成功了？
 
 ### 1. 重启 IDM
 
@@ -77,7 +77,7 @@ Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
 
 尝试下载一个大文件，确认多线程加速、断点续传等功能正常工作。也可以测试浏览器集成、视频嗅探等高级功能。
 
-## 🛡️ 常见问题解答
+## 常见问题怎么解？
 
 ### Q1：激活后 IDM 提示「假序列号」怎么办？
 

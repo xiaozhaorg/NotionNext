@@ -10,17 +10,16 @@ coverAlt: "Close-up of chips and data cables densely packed on a green circuit b
 zhSlug: "github-student-pack"
 ---
 
-![image](/images/remote/1518770660439-4636190af475.webp)
 
 The GitHub Student Developer Pack is one of the best perks available to students. Dozens of paid services become completely free with it — the combined value easily tops $1,000. Here's a complete guide to getting the pack, covering who qualifies, how to apply, and which benefits are actually worth grabbing.
 
-## 1. Application Requirements
+## 1. What Are the Requirements?
 
 - You must be a currently enrolled student.
 - You need a school email address (a `.edu` address or one tied to your student ID).
 - You'll need to upload your student ID or proof of enrollment.
 
-## 2. Application Process
+## 2. How Do You Apply?
 
 - Visit https://education.github.com/pack
 - Click **"Get the Pack"**
@@ -29,7 +28,7 @@ The GitHub Student Developer Pack is one of the best perks available to students
 - Upload your proof documents
 - Wait for the review (usually 1-3 days)
 
-## 3. The Best Freebies Worth Grabbing
+## 3. Which Freebies Are Worth Grabbing?
 
 ### Cloud Services
 
@@ -59,14 +58,14 @@ The GitHub Student Developer Pack is one of the best perks available to students
 - **Canva** — free on the premium plan
 - **Icons8** — icon assets
 
-## 4. Things to Keep in Mind
+## 4. What Should You Watch Out For?
 
 - You'll lose some benefits after you graduate.
 - Each service can only be claimed once.
 - Some perks require a credit card for verification.
 - Use your school email when signing up.
 
-## 5. Recommended Combinations
+## 5. Which Ones Work Best Together?
 
 - **JetBrains + GitHub Copilot** (programming)
 - **DigitalOcean + Namecheap** (building a website)
