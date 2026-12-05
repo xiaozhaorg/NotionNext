@@ -12,13 +12,13 @@ coverAlt: "A humanoid robot sitting on a bench using a tablet"
 
 In the previous post about [Cline in practice](/en/article/cline-tutorial/)), I mentioned MCP integration. This post takes a full tour of the MCP ecosystem — it's now the single most important way to extend AI coding tools.
 
-## What Is MCP?
+## What Exactly Is MCP?
 
 MCP (Model Context Protocol) was open-sourced by Anthropic at the end of 2024. At its core, it's a standard "tool calling" interface for AI: capabilities like the filesystem, databases, browsers, and code repositories are packaged into uniform servers, and the AI invokes them through the protocol — like plugging peripherals into your assistant.
 
 In 2025 the protocol moved under the Linux Foundation, and OpenAI, Google, and others announced support. **MCP has become a de facto industry standard**, not a vendor lock-in.
 
-## Client Support
+## Which Clients Support It?
 
 | Client | MCP Support | Configuration |
 |---|---|---|
@@ -30,7 +30,7 @@ In 2025 the protocol moved under the Linux Foundation, and OpenAI, Google, and o
 
 Basically every mainstream AI coding tool supports it in 2026; the differences are just in configuration UX.
 
-## MCP Servers Worth Installing
+## Which Servers Are Worth Installing?
 
 ### Core capabilities (officially maintained, most stable)
 
@@ -67,7 +67,7 @@ The MCP server ecosystem is already thriving. A few entry points:
 
 On the client side, there are generally two ways to configure: a graphical panel (Cline, Cursor) or a JSON config file (Claude Code's `~/.claude.json`). Either way, you're telling the client "how to start this MCP and what arguments to pass".
 
-## Practical Scenarios
+## How Do You Use It in Practice?
 
 1. **Stop guessing APIs**: with Context7, the AI checks the latest docs while writing third-party code — no more hallucinated method names
 2. **Direct data queries**: with a Postgres MCP, just say "look at this table's schema and write me a paginated query"
@@ -83,7 +83,7 @@ Every MCP server is a grant of permission, so be careful:
 - **Beware of prompt injection**: web content and code comments can hide malicious instructions — don't let the AI blindly execute external input
 - **Manual confirmation for sensitive actions**: keep the client's approval toggle on for DB writes and git pushes
 
-## What's Next?
+## Where Is It Headed?
 
 MCP is moving from "for AI coding tools" to "for all AI applications": browsers, operating systems, and office software are all integrating it. Expect:
 

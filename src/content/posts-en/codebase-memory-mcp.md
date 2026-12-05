@@ -10,10 +10,6 @@ coverAlt: "MacBook screen showing a programming editor with code"
 zhSlug: "codebase-memory-mcp"
 ---
 
-![image](/images/remote/1498050108023-c5249f4df085.webp)
-
-## Introduction
-
 If you've ever written code with an AI coding assistant, you've probably hit the same frustration: it doesn't understand your project's overall architecture. The code it produces is inconsistent in style, it calls functions that don't exist, and sometimes it reinvents the wheel entirely.
 
 You end up pasting context over and over — telling it which framework the project uses, what utility functions already exist, where a particular module lives...
@@ -30,7 +26,7 @@ Within four weeks of launch it racked up 7,400+ stars, gained 2,308 stars in a s
 
 ---
 
-## What Is codebase-memory-mcp?
+## What Exactly Is It?
 
 **Core positioning:** codebase-memory-mcp is a high-performance code intelligence MCP server with a very direct approach:
 
@@ -69,7 +65,7 @@ AI assistants that currently support MCP include:
 
 ---
 
-## Core Features
+## What Are the Core Features?
 
 ### 1. Millisecond-Level Indexing Speed
 
@@ -114,7 +110,7 @@ All indexing and querying happen on your local machine; your code is never uploa
 
 ---
 
-## Installation and Usage
+## How Do You Install and Use It?
 
 ### System Requirements
 
@@ -144,7 +140,7 @@ Using Claude Desktop as an example, here are the configuration steps:
 
 ---
 
-## Real-World Usage Scenarios
+## How Is It in Real Use?
 
 Let's look at what codebase-memory-mcp can actually do for you in practice.
 
@@ -185,7 +181,7 @@ AI identifies all the dependencies and call sites, making your refactoring much 
 
 ---
 
-## Comparison With Similar Tools
+## How Does It Compare?
 
 | Feature | codebase-memory-mcp | GitHub Copilot | Plain full-text search |
 | --- | --- | --- | --- |
@@ -219,7 +215,7 @@ AI identifies all the dependencies and call sites, making your refactoring much 
 
 ---
 
-## Caveats and Limitations
+## What Are the Caveats and Limits?
 
 **Current limitations:**
 
