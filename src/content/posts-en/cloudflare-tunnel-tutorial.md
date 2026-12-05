@@ -10,17 +10,15 @@ coverAlt: "Data center server rack with blinking network LEDs"
 zhSlug: "cloudflare-tunnel-tutorial"
 ---
 
-![image](/images/remote/1558494949-ef010cbdcc31.webp)
+You're running a local LLM or NextChat at home. You want to use it from your phone while you're out. How?
 
-In 2026, more and more developers are running large language models, AI coding assistants, and tools like NextChat on their own machines. But a question quickly follows:
+Buy a public IP — your ISP may not even offer one. Use frp or ngrok — you pay, or you maintain your own server.
 
-**How do you let the outside world reach services running on your local machine?**
+Is there a free option that doesn't make you jump through hoops?
 
-The traditional answers are either buy a public IP address or pay for frp / ngrok. Both cost money and require maintenance.
+This walkthrough uses Cloudflare Tunnel: a one-command temporary demo, a stable setup that serves multiple services, and exposing your local LLM API to the public internet. All in one place.
 
-This post walks through a completely free solution: **Cloudflare Tunnel**.
-
-## Why Cloudflare Tunnel?
+## Why Pick This Over frp or ngrok?
 
 Cloudflare Tunnel (formerly Argo Tunnel) is a free tunneling service from Cloudflare. The idea is elegant:
 
@@ -85,7 +83,7 @@ sudo apt-get update && sudo apt-get install cloudflared -y
 cloudflared --version
 ```
 
-## Quick Tunnel — A Temporary URL in One Command
+## Just Need a Quick Demo? One Command, Temporary URL
 
 If you just need to show a local project to a coworker and don't want to set up a domain, use Quick Tunnel. One command does it:
 
@@ -97,7 +95,7 @@ The terminal will print a temporary URL that looks something like `https://rando
 
 > ⚠️ **Note**: Quick Tunnel is temporary. The URL stops working the moment the client closes, and the domain is randomly assigned each time. For long-term use, configure a named tunnel as described below.
 
-## Named Tunnel Setup — For Long-Term Use
+## Want It Stable Long-Term? Set Up a Named Tunnel
 
 ### 1. Log in to Cloudflare
 
@@ -178,7 +176,7 @@ cloudflared service install
 
 The service is registered as `Cloudflared` and you can manage its startup type in `services.msc`.
 
-## Real Example — Expose a Local Ollama LLM API
+## Real Example: Expose a Local LLM API to the Internet
 
 Here's a real-world scenario: expose your local Ollama LLM API to the internet so you can call it from your phone while you're out.
 
@@ -222,7 +220,7 @@ curl https://llm.example.com/api/tags
 
 That's it. You can now call your home-hosted LLM from anywhere in the world.
 
-## Security Hardening
+## Once It's Public, How Do You Keep It Safe?
 
 Once a service is on the public internet, security has to keep up:
 
@@ -231,7 +229,7 @@ Once a service is on the public internet, security has to keep up:
 - **Enable rate limiting** — In the Cloudflare dashboard, configure WAF rules to prevent abuse of your endpoints.
 - **Review logs regularly** — Use `cloudflared tunnel list` and the Cloudflare dashboard audit log to monitor access.
 
-## Troubleshooting
+## 502 Errors or DNS Not Resolving? How to Troubleshoot
 
 ### Q1: 502 Bad Gateway
 

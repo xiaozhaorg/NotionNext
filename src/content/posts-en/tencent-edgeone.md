@@ -1,92 +1,85 @@
 ---
-title: "Tencent EdgeOne Hands-On: A Free Domestic CDN That's a Solid Cloudflare Alternative"
+title: "Tencent EdgeOne Hands-On: Free Domestic CDN, the Best Cloudflare Alternative"
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: "Tencent Cloud EdgeOne offers free CDN acceleration within mainland China. This article walks through signup, configuration, and real-world results to help you fix slow access for domestic visitors."
+description: "Put your site on Cloudflare but it's still slow in mainland China? Tencent EdgeOne offers quality domestic CDN nodes and a free tier — a Cloudflare alternative built for Chinese visitors. What it does, how to set it up, and whether the free plan is enough."
 author: "Xiaozha"
-tags: ["Cloudflare", "Tutorial", "Free Tools"]
+tags: ["Cloudflare", "CDN", "Free Tools"]
 draft: false
 ogImage: "/images/tencent-edgeone-en-real.webp"
-coverAlt: "Abstract illustration of a CDN content delivery network above the clouds"
+coverAlt: "Data center server rack with blinking network LEDs"
 zhSlug: "tencent-edgeone"
 ---
 
-For domestic websites, CDN acceleration is essential for improving access speed.
+Put your site on Cloudflare, but friends back home still see it load at a crawl?
 
-Cloudflare is powerful, but its nodes in mainland China are limited, and some visitors end up with less-than-ideal speeds.
+Cloudflare has nodes all over the world, but the route into mainland China has always been its weak spot.
 
-Tencent Cloud EdgeOne, Tencent's edge acceleration service, offers high-quality CDN nodes within China and comes with a free tier — making it a solid Cloudflare alternative for domestic sites.
+Here's an option built to patch exactly that gap: Tencent EdgeOne. It has quality domestic nodes, a free tier, and bundles DDoS and WAF protection in. What it does, how to set it up, and whether the free plan is enough — all in one place.
 
-This article shares my hands-on experience with EdgeOne.
+## What Can EdgeOne Actually Do
 
-## What Is EdgeOne?
+It's not just a CDN. It packages CDN, DDoS protection, WAF, and edge computing into one platform. The bits that matter most for a personal site:
 
-Tencent Cloud EdgeOne is an all-in-one edge security and acceleration platform that integrates CDN, DDoS protection, WAF (Web Application Firewall), and edge computing.
+- **Domestic acceleration** — all three Chinese carriers plus major overseas regions
+- **DDoS protection** — 2 Gbps even on the free plan
+- **WAF** — blocks SQL injection, XSS, and CC attacks
+- **HTTPS certificates** — free SSL, auto-renewing
+- **Edge functions** — run JavaScript at the edge
+- **Live stats** — traffic, bandwidth, and request counts
 
-Compared with traditional CDN, EdgeOne offers more comprehensive security features, making it a good fit for websites that care about security.
+## How Do You Set It Up
 
-### Core Features
+Four steps:
 
-- **Global acceleration:** Covers all three major domestic ISPs as well as key regions overseas
-- **DDoS protection:** The free tier includes 2 Gbps of DDoS protection
-- **WAF protection:** Blocks SQL injection, XSS, and CC attacks
-- **HTTPS certificates:** Free SSL certificates with automatic renewal
-- **Edge functions:** Run JavaScript code at edge nodes
-- **Real-time analytics:** Detailed statistics on traffic, bandwidth, and request counts
+**1. Activate** — search `EdgeOne` in the Tencent Cloud console and activate it. New accounts get a free trial allowance.
 
-## Configuration Steps
+**2. Add your site** — enter your domain; it scans your existing DNS records automatically. Choose NS or CNAME onboarding.
 
-### 1. Enable the Service
+**3. Set cache rules** — long cache for static assets (images, CSS, JS), short cache for HTML.
 
-Log in to the Tencent Cloud console, search for "EdgeOne", and click to enable it.
+**4. Enable HTTPS** — request a free SSL cert in one click; it deploys automatically. Forced redirects and HSTS are supported.
 
-New users get a free trial quota.
+## Is It Actually Faster in China
 
-### 2. Add Your Site
+Use a tool like Pingdom or GTmetrix to test the same site before and after, watching two numbers in particular: load speed and Time to First Byte (TTFB).
 
-Enter your domain and EdgeOne automatically scans your existing DNS records.
+What I saw: visitors in mainland China opened the site noticeably faster, with TTFB dropping from the several-hundred-millisecond range to around two hundred.
 
-Both NS-based and CNAME-based setup are supported.
+That said, speed-test numbers depend heavily on the site, the line, and the time of day — don't copy someone else's figures. Test your own site once; that's the number that counts.
 
-### 3. Configure Caching Rules
+## Versus Cloudflare: Which Should You Pick
 
-### 4. Enable HTTPS
+Short version: **mostly Chinese visitors → EdgeOne; need global reach too → Cloudflare is steadier.**
 
-EdgeOne provides free SSL certificates — request one with a single click and it deploys automatically.
+EdgeOne wins on domestic nodes and access speed. Cloudflare wins on global node count, ecosystem, and feature depth.
 
-It also supports forced HTTPS redirects and HSTS configuration.
+Want both? Route domestic traffic through EdgeOne and international traffic through Cloudflare.
 
-## Performance Testing
+## Is the Free Tier Enough
 
-I tested the same site with Pingdom and GTmetrix, comparing performance before and after enabling EdgeOne:
+The free plan includes, per month:
 
-- **Load speed:** Improved by 40–60% (for visitors in mainland China)
-- **Time to First Byte (TTFB):** Dropped from 800ms to 200ms
-- **Bandwidth savings:** Around 70% (via compression and caching)
+- **10 GB** of traffic
+- **1 million** requests
+- **2 Gbps** DDoS protection
 
-## Comparison with Cloudflare
+Enough for a personal blog or small site. Beyond that it's pay-as-you-go, at reasonable rates.
 
-For domestic sites, EdgeOne outperforms Cloudflare on access speed within mainland China.
+## What to Know Before You Start
 
-However, Cloudflare still wins on global node coverage and feature richness.
+Pros:
 
-If your users are mostly in mainland China, EdgeOne is the better choice; if you also need to serve overseas visitors, consider combining the two (EdgeOne for domestic traffic, Cloudflare for international traffic).
+- Quality domestic nodes, a real speed boost for Chinese visitors
+- CDN plus security in one place, no stitching tools together
+- Free tier is friendly to personal sites
 
-## Free Tier
+Caveats:
 
-The EdgeOne free plan includes:
+- Overages cost money
+- Overseas nodes and ecosystem are thinner than Cloudflare's
+- Requires a Tencent Cloud account, and sites hosted in China need an ICP filing
 
-- 10 GB of traffic per month
-- 1 million requests per month
-- 2 Gbps DDoS protection
+## Resources
 
-For personal blogs and small sites, the free tier is more than enough.
-
-Beyond that, you're billed on a pay-as-you-go basis, and the pricing is fairly reasonable.
-
-## Summary
-
-Tencent Cloud EdgeOne is an excellent choice for accelerating domestic websites: generous free tier, simple configuration, and built-in security protection.
-
-For sites whose primary audience is in mainland China, it's the best Cloudflare alternative.
-
-My advice is to try the free tier first and decide whether to upgrade based on the actual results.
+- Tencent EdgeOne: https://cloud.tencent.com/product/teo
+- Free tier details: https://cloud.tencent.com/document/product/1552

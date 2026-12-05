@@ -16,7 +16,7 @@ The honest answer is: **it depends on your project**. Vercel is the natural home
 
 ---
 
-## What Are Vercel and Cloudflare Pages?
+## What Are Vercel and Cloudflare Pages, and How Do They Differ?
 
 **Vercel** is the company behind the Next.js framework. It offers a full platform for building and deploying web applications: static sites, serverless functions, edge functions, preview deployments, and a rich ecosystem of first-party integrations (KV, Postgres, Blob, Analytics). Its Hobby plan is free forever and is famously generous enough to run a small side project without paying a cent.
 
@@ -33,7 +33,7 @@ The difference is in the details — and those details decide which platform fit
 
 ---
 
-## Deployment Experience: Git Integration, Build Speed, Previews
+## Which Is Smoother to Deploy? Git, Build Speed, Previews
 
 ### Git Integration
 

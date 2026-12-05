@@ -21,7 +21,7 @@ enSlug: "vercel-vs-cloudflare"
 
 这篇按功能逐项拆开——部署体验、性能、价格、函数、数据库、域名——最后给一个明确的决策框架。
 
-## 两者是什么
+## 两者到底是什么，差别在哪？
 
 **Vercel** 是 Next.js 框架背后的公司。它提供完整的 Web 应用构建部署平台：静态站点、Serverless 函数、边缘函数、预览部署，以及一套丰富的一方集成（KV、Postgres、Blob、Analytics）。Hobby 套餐永久免费，慷慨到跑一个小副业项目不用花一分钱。
 
@@ -34,7 +34,7 @@ enSlug: "vercel-vs-cloudflare"
 3. 推送 `main`，平台构建部署，给你一个 `*.vercel.app` 或 `*.pages.dev` 地址
 4. 开 PR，得到带独立 URL 的隔离**预览部署**
 
-## 部署体验
+## 部署体验谁更顺手？
 
 ### Git 集成
 
@@ -167,7 +167,7 @@ Pages Functions 就是 Workers 的简化封装，`functions/` 目录下的文件
 
 **Vercel 的优势**：域名可以在任何注册商，用 Vercel DNS 或外部 DNS 都行，不受生态绑定。
 
-## 决策框架
+## 到底该怎么选？一个决策框架
 
 ### 选 Vercel 如果
 

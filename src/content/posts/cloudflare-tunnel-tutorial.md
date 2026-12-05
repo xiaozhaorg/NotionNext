@@ -14,13 +14,15 @@ coverAlt: "数据中心服务器机架上闪烁的网络指示灯"
 enSlug: "cloudflare-tunnel-tutorial"
 ---
 
-在 AI 工具百花齐放的 2026 年，越来越多开发者会在本地部署大模型、AI 编程助手、NextChat 这类服务。
+本地跑了个大模型、NextChat，手机在外面想用一下，怎么办？
 
-但问题随之而来：**如何让外网访问家里的本地服务？**
+买公网 IP 吧，运营商不一定给；用 frp、ngrok 吧，要么付费要么自己维护一台服务器。
 
-传统方案要么买公网 IP，要么用付费的 frp/ngrok，成本和维护都不小。今天就分享一个完全免费的解决方案——Cloudflare Tunnel。
+有没有完全免费、还不折腾的方案？
 
-## 一、为什么选择 Cloudflare Tunnel？
+这篇手把手带你用 Cloudflare Tunnel 打通——从临时演示一行命令，到长期稳定挂多个服务，再到把本地大模型 API 暴露到公网，一次讲清。
+
+## 一、为什么偏偏选它，不选 frp 或 ngrok？
 
 Cloudflare Tunnel（前身为 Argo Tunnel）是 Cloudflare 提供的免费内网穿透服务。
 
@@ -79,7 +81,7 @@ sudo rpm -i cloudflared-linux-amd64.rpm
 cloudflared version
 ```
 
-## 四、快速体验：Quick Tunnel（临时隧道）
+## 四、只想临时演示一下，有没有一行命令的办法？
 
 如果你只是临时给同事演示一下本地项目，不想配置域名，可以用 Quick Tunnel 一行命令搞定：
 
@@ -91,7 +93,7 @@ cloudflared tunnel --url http://localhost:3000
 
 > ⚠️ **注意**：Quick Tunnel 是临时的，客户端关闭后网址立即失效，域名也是随机分配的。长期使用请按下面的方式配置命名隧道。
 
-## 五、正式配置：命名隧道（长期稳定）
+## 五、要长期稳定用，怎么配一条命名隧道？
 
 ### 1. 登录 Cloudflare
 
@@ -161,7 +163,7 @@ cloudflared service install
 
 服务会注册为 `Cloudflared`，可在 `services.msc` 中管理启动类型。
 
-## 七、实战场景：暴露本地 Ollama 大模型 API
+## 七、实战：怎么把本地大模型 API 暴露到公网？
 
 下面演示一个真实场景——把本地的 Ollama 大模型 API 暴露到公网，方便在外面用手机调用。
 
@@ -202,7 +204,7 @@ curl https://ollama.example.com/api/tags
 
 搞定！现在你在任何地方都能调用家里的本地大模型了。
 
-## 八、安全加固建议
+## 八、暴露到公网后，怎么保证安全？
 
 把服务暴露到公网后，安全一定要跟上：
 
@@ -211,7 +213,7 @@ curl https://ollama.example.com/api/tags
 - **开启速率限制**：在 Cloudflare Dashboard 设置 WAF 规则，防止恶意刷接口
 - **定期检查日志**：通过 `cloudflared tunnel list` 和 Cloudflare 控制台查看访问记录
 
-## 九、常见问题排查
+## 九、访问 502、DNS 不生效，怎么排查？
 
 ### Q1：访问显示 502 Bad Gateway？
 

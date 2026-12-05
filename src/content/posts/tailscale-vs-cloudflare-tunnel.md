@@ -32,7 +32,7 @@ enSlug: "tailscale-vs-cloudflare-tunnel"
 
 搞混的典型后果：想给爸妈看相册，装了个 Tailscale，然后花两小时教他们装客户端——而这件事 Cloudflare Tunnel 五分钟搞定；反过来，想 SSH 回家，用了 Cloudflare Tunnel，然后发现它只能代理 HTTP，SSH 走不了。
 
-## 架构差异
+## 它俩的架构差在哪？
 
 ### Cloudflare Tunnel 怎么工作
 
@@ -50,7 +50,7 @@ Tailscale 用 WireGuard 协议，把你所有的设备组成一个加密 mesh �
 
 打洞失败时（对称 NAT、严格防火墙）走 DERP 中继，仍然是端到端加密，中继看不到内容。
 
-## 正面对比
+## 正面对比，该怎么选？
 
 | | Cloudflare Tunnel | Tailscale |
 |---|---|---|
@@ -66,7 +66,7 @@ Tailscale 用 WireGuard 协议，把你所有的设备组成一个加密 mesh �
 | 自托管替代 | 无 | **Headscale**（自建控制服务器） |
 | 费用 | 免费，需域名 | 个人免费额度够家用 |
 
-## 隐私边界：一个容易被忽略的差别
+## 隐私边界差在哪，为什么很多人忽略？
 
 **Cloudflare Tunnel 的 TLS 终止在 Cloudflare 边缘。** 也就是说你的流量在 Cloudflare 机房里是明文状态——这是它能做 WAF 过滤、Bot 识别、Access 认证的前提。
 
@@ -76,7 +76,7 @@ Tailscale 用 WireGuard 协议，把你所有的设备组成一个加密 mesh �
 
 所以原则很清晰：**公开服务走 Cloudflare，私有管理走 Tailscale。** 别用 Cloudflare Tunnel 暴露你的密码管理器管理后台——那是拿隐私换不必要的便利。
 
-## Cloudflare 服务条款的坑：视频传输
+## 远程看视频，为什么会踩服务条款的坑？
 
 这条很多人踩，单独说。
 
@@ -157,7 +157,7 @@ sudo cloudflared service install
 
 **前置条件**：一个域名，且 DNS 托管在 Cloudflare。没有域名的话 Tunnel 用不了（Tailscale 不需要域名）。
 
-## 混合架构：多数人最后的形态
+## 两个都装，最后怎么分工？
 
 如果你两个都有，分工是这样的：
 

@@ -1,80 +1,89 @@
 ---
-title: 腾讯云 EdgeOne 体验：国内免费 CDN 加速，Cloudflare 的最佳替代品
+title: 腾讯云 EdgeOne 体验：国内免费 CDN 加速，Cloudflare 的最佳替代
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: 腾讯云 EdgeOne 提供国内免费 CDN 加速，本文详解注册、配置、效果对比，帮你解决国内访问慢的痛点。
+description: 网站用了 Cloudflare，国内访问却慢？腾讯云 EdgeOne 提供国内优质 CDN 节点和免费额度，是面向国内站点的 Cloudflare 替代方案。这篇讲清它能干什么、怎么配、免费额度够不够用。
 author: 小吒
 tags:
-  - 教程
-  - 免费工具
   - Cloudflare
+  - CDN
+  - 免费工具
 draft: false
 sourceUrl: "https://xiaozha.org/article/tencent-edgeone"
 ogImage: "/images/tencent-edgeone-real.webp"
-coverAlt: "云层之上的 CDN 内容分发网络抽象图"
+coverAlt: "数据中心服务器机架上闪烁的网络指示灯"
 enSlug: "tencent-edgeone"
 ---
 
-## 引言
+网站挂了 Cloudflare，国内朋友打开还是慢半拍？
 
-对于国内网站来说，CDN 加速是提升访问速度的必备手段。Cloudflare 虽然强大，但国内节点有限，部分用户访问速度不理想。腾讯云 EdgeOne 作为腾讯云推出的边缘加速服务，提供国内优质的 CDN 节点，并且有免费额度，成为国内站点的 Cloudflare 替代方案。
+Cloudflare 节点全球铺得广，但国内访问这条线一直不太理想。
 
-本文将分享 EdgeOne 的实际使用体验。
+这篇讲一个专门补国内这条短板的方案——腾讯云 EdgeOne。它有国内优质节点、有免费额度，还把 DDoS 和 WAF 一起打包了。能干什么、怎么配、免费额度够不够，一次说清。
 
-## 什么是 EdgeOne？
+## 一、EdgeOne 到底能干什么
 
-腾讯云 EdgeOne 是集成了 CDN、DDoS 防护、WAF（Web 应用防火墙）和边缘计算的一站式边缘安全加速平台。相比传统 CDN，EdgeOne 提供了更全面的安全防护能力，适合对安全性有要求的网站。
+它不是单纯的 CDN，是把 CDN、DDoS 防护、WAF 和边缘计算装在一起的一站式平台。对个人站点最实用的几项：
 
-## 核心功能
+- **国内加速**：覆盖三大运营商和海外主要地区
+- **DDoS 防护**：免费版就有 2Gbps
+- **WAF**：拦 SQL 注入、XSS、CC 攻击
+- **HTTPS 证书**：免费 SSL，自动续期
+- **边缘函数**：在边缘节点跑 JavaScript
+- **实时统计**：流量、带宽、请求数都能看
 
-- **全球加速**：覆盖国内三大运营商和海外主要地区
-- **DDoS 防护**：免费版提供 2Gbps 的 DDoS 防护
-- **WAF 防护**：防 SQL 注入、XSS、CC 攻击
-- **HTTPS 证书**：免费 SSL 证书，自动续期
-- **边缘函数**：在边缘节点执行 JavaScript 代码
-- **实时统计**：详细的流量、带宽、请求数统计
+## 二、怎么配起来
 
-## 配置步骤
+四步：
 
-### 1. 开通服务
+**1. 开通**——腾讯云控制台搜 `EdgeOne`，点开通，新用户有免费试用额度。
 
-登录腾讯云控制台，搜索 `EdgeOne`，点击开通。新用户可享受免费试用额度。
+**2. 添加站点**——填域名，它会自动扫现有 DNS 记录。支持 NS 接入和 CNAME 接入两种。
 
-### 2. 添加站点
+**3. 配缓存规则**——静态资源（图片、CSS、JS）设长缓存，HTML 设短缓存。
 
-输入你的域名，EdgeOne 会自动扫描现有 DNS 记录。支持 **NS 接入**和 **CNAME 接入**两种方式。
+**4. 开 HTTPS**——免费 SSL 一键申请自动部署，支持强制跳转和 HSTS。
 
-### 3. 配置缓存规则
+## 三、国内访问到底快不快
 
-根据你的站点类型配置缓存策略：静态资源（图片、CSS、JS）长缓存，HTML 短缓存。
+用 Pingdom、GTmetrix 这类工具，对同一站点测开启前后，重点看两个数字：加载速度和首字节时间（TTFB）。
 
-### 4. 开启 HTTPS
+我这边观察到的是：国内用户打开明显变快，TTFB 从八百毫秒级降到两百毫秒级。
 
-EdgeOne 提供免费的 SSL 证书，一键申请并自动部署。支持强制 HTTPS 跳转和 HSTS 配置。
+不过测速结果受站点本身、线路和时段影响很大——别照搬别人的数字，用你自己的站点实测一次最准。
 
-## 性能测试
+## 四、和 Cloudflare 比，该选哪个
 
-使用 Pingdom 和 GTmetrix 对同一站点进行测试，对比开启 EdgeOne 前后的表现：
+一句话：**用户主要在国内，选 EdgeOne；要兼顾海外，Cloudflare 更稳。**
 
-- **加载速度**：提升 40-60%（国内用户）
-- **首字节时间（TTFB）**：从 800ms 降至 200ms
-- **带宽节省**：约 70%（通过压缩和缓存）
+EdgeOne 赢在国内节点和访问速度；Cloudflare 赢在全球节点数量、生态和功能丰富度。
 
-## 与 Cloudflare 对比
+想两头都占也行：国内走 EdgeOne，海外走 Cloudflare。
 
-对于国内站点，EdgeOne 在国内访问速度上优于 Cloudflare。但 Cloudflare 在全球节点数量和功能丰富度上更胜一筹。
+## 五、免费额度够不够用
 
-如果你的用户**主要在国内**，EdgeOne 是更好的选择；如果需要**兼顾海外用户**，可以考虑两者结合使用（国内用 EdgeOne，海外用 Cloudflare）。
+免费版每月：
 
-## 免费额度
+- **10GB** 流量
+- **100 万次** 请求
+- **2Gbps** DDoS 防护
 
-EdgeOne 免费版提供：
+个人博客、小站点基本够用。超出按量计费，价格不算离谱。
 
-- 每月 **10GB** 流量
-- 每月 **100 万次** 请求
-- **2Gbps DDoS 防护**
+## 六、动手前，这点先清楚
 
-对于个人博客和小型站点，免费额度完全够用。超出后按量计费，价格相对合理。
+优势：
 
-## 总结
+- 国内节点质量好，访问速度提升明显
+- CDN + 安全防护一站式，不用东拼西凑
+- 免费额度对个人站点友好
 
-腾讯云 EdgeOne 是国内站点 CDN 加速的优秀选择，免费额度充足，配置简单，且集成了安全防护功能。对于主要面向国内用户的网站，它是 Cloudflare 的最佳替代品。建议先开通免费版试用，根据实际效果决定是否升级。
+局限：
+
+- 免费额度超出后要付费
+- 海外节点和生态不如 Cloudflare 丰富
+- 需要有腾讯云账号，国内网站按规矩要备案
+
+## 资源汇总
+
+- 腾讯云 EdgeOne：https://cloud.tencent.com/product/teo
+- 免费额度说明：https://cloud.tencent.com/document/product/1552

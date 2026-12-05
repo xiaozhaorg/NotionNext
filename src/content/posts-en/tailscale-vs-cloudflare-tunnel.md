@@ -46,7 +46,7 @@ The **Subnet Router** is the key piece: a Tailscale node that additionally adver
 
 When hole punching fails (symmetric NAT, strict firewalls) traffic falls back to a DERP relay, still end-to-end encrypted, with the relay unable to see contents.
 
-## Head to Head
+## Head to Head: Which Should You Pick?
 
 | | Cloudflare Tunnel | Tailscale |
 |---|---|---|
@@ -62,7 +62,7 @@ When hole punching fails (symmetric NAT, strict firewalls) traffic falls back to
 | Self-hosted alternative | None | **Headscale** (self-hosted control server) |
 | Cost | Free, needs a domain | Generous free tier for home |
 
-## The Privacy Boundary People Miss
+## Where's the Privacy Boundary Most People Miss?
 
 **Cloudflare Tunnel terminates TLS at Cloudflare's edge.** Your traffic exists in plaintext inside Cloudflare facilities — that is what enables WAF filtering, bot detection, and Access authentication.
 
@@ -72,7 +72,7 @@ Technically Cloudflare *can* read your traffic content. For public services that
 
 So the rule is simple: **public services via Cloudflare, private administration via Tailscale.** Do not publish your password manager's admin UI through Cloudflare Tunnel — that trades privacy for convenience you did not need.
 
-## The Cloudflare Terms Gotcha: Video
+## Remote Video: Why Does It Hit a Terms-of-Service Wall?
 
 This one catches a lot of people, so it gets its own section.
 
@@ -153,7 +153,7 @@ sudo cloudflared service install
 
 **Prerequisites**: a domain with DNS hosted on Cloudflare. Without a domain the Tunnel is not usable (Tailscale needs no domain).
 
-## The Hybrid: Where Most People End Up
+## Running Both: How Do People Split the Work?
 
 If you run both, the division of labor looks like this:
 

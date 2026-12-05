@@ -12,11 +12,9 @@ zhSlug: "cloudflare-ip-optimization"
 
 Using Cloudflare but pages still take seconds to open in mainland China? High latency, packet loss, random timeouts?
 
-This guide shows you how to cut that latency with selected IPs — from speed testing and picking IPs to automatic switching.
+The problem isn't your server — it's that Cloudflare assigned your visitors a far-away node by default.
 
-Cloudflare is the world's largest free CDN provider, but visitors from mainland China often run into high latency and packet loss.
-
-As a website administrator, you need a solution that improves the experience for all of your visitors — not something that leaves every user to figure it out on their own.
+This guide lays out a site-owner's fix: speed-test your way to the lowest-latency IPs, then set up DNS so every visitor benefits — instead of making each person hack their own hosts file. From testing and picking IPs to split routing and auto-switching, step by step.
 
 This article shares an acceleration plan built for website administrators:
 
@@ -38,7 +36,7 @@ The core problem: the IP Cloudflare assigns by default isn't necessarily the fas
 
 By manually selecting an optimized IP, you can let visitors connect directly to the Cloudflare node with the lowest latency.
 
-## Comparing the Options
+## Which Optimization Option Is Worth It?
 
 As a website administrator, you need a plan that benefits all of your visitors:
 
@@ -166,7 +164,7 @@ You can also use GitHub Actions to run speed tests and updates on a schedule.
 >
 > It's better to run the script on a domestic server or on your local machine.
 
-## Verifying the Results
+## Did It Actually Work? How to Verify
 
 ### Check DNS Resolution
 
@@ -222,7 +220,7 @@ A: You can use online tools:
 - [Cloudflare Radar](https://radar.cloudflare.com/) - Cloudflare network status
 - [17CE](https://www.17ce.com/) - nationwide multi-node speed testing
 
-## Pitfalls to Avoid
+## Which Pitfalls Trip People Up Most?
 
 | Mistake | Problem | Correct approach |
 | --- | --- | --- |
@@ -232,7 +230,7 @@ A: You can use online tools:
 | Testing too many IPs too often | Triggers Cloudflare rate limiting | Test once a week, 100–200 IPs per run |
 | One shared IP across all three carriers | Some carriers access slowly | Use split-horizon resolution |
 
-## Summary
+## Is This Setup Worth It?
 
 Here's why the optimized IP + DNS resolution approach recommended in this article works:
 
