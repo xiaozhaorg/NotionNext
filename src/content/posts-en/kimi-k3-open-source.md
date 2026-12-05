@@ -10,7 +10,7 @@ coverAlt: "Conceptual illustration of an artificial neural network bathed in a b
 zhSlug: "kimi-k3-open-source"
 ---
 
-## 1. Introduction: A Bombshell in China's LLM Scene
+## 1. What Level Is Kimi K3 Actually At?
 
 On July 16, 2026, on the eve of the 2026 World Artificial Intelligence Conference (WAIC), a bombshell dropped in the domestic large-model community:
 
@@ -22,7 +22,7 @@ Just a few months ago, people were still debating whether "a hundred billion par
 
 Today, let's take a comprehensive look at this model.
 
-## 2. Kimi K3 Core Specs at a Glance
+## 2. How Big Are the Core Specs?
 
 Let's start with a set of jaw-dropping numbers:
 
@@ -44,7 +44,7 @@ What does 2.8 trillion parameters actually mean?
 
 At this scale, competition among open-source models has been yanked straight from the "hundred-billion-parameter" tier into the "trillion-parameter" era.
 
-## 3. Technical Highlights
+## 3. Where Are the Technical Highlights?
 
 ### 3.1 KDA Hybrid Linear Attention
 
@@ -118,7 +118,7 @@ Take Meta's Llama strategy as a reference:
 - Charge for enterprise services, API services, and customized offerings
 - Form a closed loop of "open source for reach + commercial monetization"
 
-## 5. Impact on the Industry
+## 5. What Impact Does It Have?
 
 ### 5.1 Open-Source Models Enter the Trillion-Parameter Era
 
@@ -150,7 +150,7 @@ Granted, a 2.8-trillion-parameter model definitely won't run on a personal compu
 
 For ordinary developers and small-to-medium businesses, the barrier to using top-tier large models keeps getting lower.
 
-## 6. Comparison with Other Open-Source Models
+## 6. How Does It Compare to Other Open Models?
 
 | Model | Parameters | Context | Multimodal | Publisher | Release |
 | --- | --- | --- | --- | --- | --- |
@@ -195,7 +195,7 @@ For organizations with the resources, local deployment is worth considering; for
 
 Visit the [Kimi official website](https://kimi.moonshot.cn) to use Kimi's full range of features online, including the latest K3 model capabilities.
 
-## 8. Questions Worth Watching
+## 8. What Questions Remain?
 
 ### 8.1 How Good Will It Actually Be?
 

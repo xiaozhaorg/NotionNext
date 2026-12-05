@@ -40,7 +40,7 @@ NextChat is an open-source web client for large language models. Instead of a "o
 
 ---
 
-## Core Features
+## What Can It Do?
 
 NextChat is deceptively full-featured. The features you will actually use:
 
@@ -58,7 +58,7 @@ NextChat is deceptively full-featured. The features you will actually use:
 
 ---
 
-## Method 1: One-Click Deploy on Vercel
+## How to Deploy on Vercel in One Click?
 
 This is the fastest path — no server, no Docker, no terminal required.
 
@@ -91,7 +91,7 @@ Vercel assigns you a URL like `https://nextchat-yourname.vercel.app`. Open it, e
 
 ---
 
-## Method 2: Docker Deployment to Your Own Server
+## How to Deploy with Docker on Your Own Server?
 
 Prefer full control? Run NextChat on your own machine or VPS with a single `docker run`:
 
@@ -136,7 +136,7 @@ docker compose up -d
 
 ---
 
-## Environment Variables You Should Know
+## Which Env Vars Should You Know?
 
 Beyond the two basics, these variables give you real control:
 
@@ -160,7 +160,7 @@ OPENAI_MODEL_LIST=-all,+gpt-4o,+gpt-4o-mini,+deepseek-chat,+deepseek-reasoner
 
 ---
 
-## Connecting DeepSeek
+## How Do You Connect DeepSeek?
 
 DeepSeek's API is OpenAI-compatible, which makes it a drop-in replacement. This is the most popular integration because DeepSeek is dramatically cheaper than OpenAI while being excellent at coding and reasoning.
 
@@ -188,7 +188,7 @@ Then, in the chat UI (bottom-right settings):
 
 ---
 
-## Connecting Claude and Gemini
+## How Do You Connect Claude and Gemini?
 
 NextChat treats each provider as a selectable option in the UI, but you can also wire the keys through environment variables.
 
@@ -220,7 +220,7 @@ Once multiple providers are configured, the model dropdown in the top-left lists
 
 ---
 
-## Connecting a Domestic Relay API (SiliconFlow)
+## How Do You Connect a Relay API?
 
 For users who need fast access in China — or simply want cheap, aggregated access to many models — relay services are the answer. **SiliconFlow (硅基流动)** is a popular one: it hosts open models (Qwen, DeepSeek, GLM, Llama) behind an OpenAI-compatible API and offers free starter credits.
 
@@ -241,7 +241,7 @@ The same pattern works with any other OpenAI-compatible relay — shaw-openai-st
 
 ---
 
-## Custom Domain and Cloudflare Proxy
+## How Do You Set a Custom Domain?
 
 Vercel's `*.vercel.app` URL works, but a custom domain looks professional and is more reliable.
 
@@ -266,7 +266,7 @@ Once DNS propagates and the certificate issues, `https://ai.example.com` opens y
 
 ---
 
-## Data Backup: Exporting Your localStorage
+## How Do You Back Up Your Data?
 
 NextChat stores everything — conversations, settings, masks — in your browser's `localStorage`. That means clearing your browser data wipes your history. Back it up.
 
@@ -288,7 +288,7 @@ With either enabled, you can wipe your browser, log back in, and your full histo
 
 ---
 
-## Common Problems and Fixes
+## What Problems Come Up and How to Fix Them?
 
 ### Q1: CORS errors when calling the API
 

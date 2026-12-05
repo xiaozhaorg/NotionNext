@@ -28,7 +28,7 @@ Beyond a complete overhaul of the billing model, it's the first to bring in Zhip
 
 ![image](/images/remote/1677442136019-21780ecad995.webp)
 
-## ¥3.9 Unlimited: From Token Anxiety to Worry-Free Usage
+## How Does ¥3.9 Unlimited Work?
 
 When "raising shrimp" or doing AI-assisted coding, the thing developers dread most is rate limiting and surprise bills from sudden high-concurrency workloads.
 
@@ -48,7 +48,7 @@ For the "Pro" and "Efficient" tiers used by professional developers and heavy en
 
 In simple terms, it balances short sprints and long-term stability: your "lobster" gets explosive burst throughput and concurrency during a coding sprint, while overnight automated jobs can't let costs spiral out of control. Compute allocation becomes smoother and smarter.
 
-## GLM-5.1 Joins: Free Scheduling Across Flagship Models
+## Which Models Can You Use Now?
 
 If the number of requests determines how many times you can "command" your shrimp, then the model determines just how capable the shrimp you raise really is.
 
@@ -78,7 +78,7 @@ With these new models, developers get far more "weapons" to choose from inside a
 
 Reach for the strongest model on complex algorithms, switch to the most efficient one for daily completion — true multi-model free dispatch.
 
-## One More Thing: Skills Give Your Lobster Superpowers
+## What Are Skills and What Do They Do?
 
 Compute and models are just the "feed" for raising shrimp — powerful Skills are the "claws" that give your lobster its soul and superpowers.
 

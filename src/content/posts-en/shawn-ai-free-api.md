@@ -10,13 +10,11 @@ coverAlt: "A conceptual neural network image of artificial intelligence bathed i
 zhSlug: "shawn-ai-free-api"
 ---
 
-🎁 This article recommends a free large model API relay platform I've personally tested and verified—Shawn AI.
+Want to call GPT, Claude, or Gemini from mainland China — but stuck on three things: overseas account and credit card, API bills that climb after a few calls, and unstable network?
 
-You get 5000 credits right on signup, and registering through the invite link in this article earns you another 2000, for a total of 7000 credits. That's enough to call GPT-5.5, Claude Opus 4.7, the full Gemini 3.1 lineup, DeepSeek-V4, and hundreds of other mainstream models.
+Here's a free API relay I've personally tested: Shawn AI. It tackles all three — hundreds of models aggregated, direct access from China, and free credits on signup.
 
-Anyone who plays with AI knows that top-tier models like GPT, Claude, and Gemini come with three pain points when used in mainland China: ① You need an overseas account and a credit card; ② The API pricing is expensive—a few rounds of calls can already cost several dollars; ③ Network access is unstable.
-
-Shawn AI is one solution to all three problems—an API relay platform that aggregates multiple models, with free credits and direct access from mainland China.
+You get 5,000 credits on signup, plus 2,000 more through the invite link in this article — 7,000 total, enough for GPT-5.5, Claude Opus 4.7, the full Gemini 3.1 lineup, DeepSeek-V4, and more. Is it enough, how do you connect it, and what are the catches? All below.
 
 ## What Is Shawn AI?
 
@@ -66,7 +64,7 @@ Log in and check in every day to get a random 1000-3000 credits. Check in consis
 
 During the anniversary event (July 24 - July 28), weekly cards get ¥15 off, monthly cards ¥30 off, and quarterly cards ¥100 off. Only 100 coupons available, first come, first served.
 
-## Supported Model List (Partial)
+## Which Models Are Supported?
 
 Shawn AI has integrated almost every mainstream large model. Here are some commonly used ones:
 
@@ -79,7 +77,7 @@ Shawn AI has integrated almost every mainstream large model. Here are some commo
 
 💡 The exact models available depend on the "Model List" in the console—the platform regularly adds the latest models.
 
-## Hands-On Integration: 3 High-Frequency Use Cases
+## How Do You Integrate It? 3 Real Use Cases
 
 ### Use Case 1: Connecting CherryStudio (Recommended for Beginners)
 
@@ -130,7 +128,7 @@ SillyTavern (`sillytavern.app`) is a killer tool for AI roleplay, but hooking up
 - Click the connection test and load the model list
 - Pick a model (Claude Sonnet 4.5 or Gemini 3 Flash are recommended for the best roleplay results)
 
-## Important Usage Notes (Must Read)
+## What Should You Watch Out For?
 
 ⚠️ Free credits are great, but keep these points in mind to avoid account issues.
 

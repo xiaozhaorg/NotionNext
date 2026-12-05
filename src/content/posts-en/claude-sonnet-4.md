@@ -10,15 +10,15 @@ coverAlt: "Close-up of a glowing AI chip on a circuit board, symbolizing the com
 zhSlug: "claude-sonnet-4"
 ---
 
-![image](/images/remote/1655720828018-edd2daec9349.webp)
+Want an AI that actually writes code, not just autocompletes a line and falls over on a big project?
 
-Anthropic has officially released Claude Sonnet 4, and its coding ability now tops the leaderboard across a wide range of benchmarks.
+**Claude Sonnet 4** is built for coding — it scores 72.7% on SWE-bench Verified, ahead of comparable models.
 
-In this article, we'll take a close look at Sonnet 4's core features, how to use the Claude Code tool, and how it stacks up against mainstream models such as GPT and DeepSeek.
+Here's what it's good at, how to use the Claude Code tool, and how it compares to GPT and DeepSeek.
 
 ---
 
-## Claude Sonnet 4 Core Features
+## Where Does Sonnet 4 Excel?
 
 ### 1. A Breakthrough in Programming Capability
 
@@ -27,7 +27,7 @@ Sonnet 4 scores **72.7%** on the SWE-bench Verified benchmark, beating every com
 Specific improvements include:
 
 - More stable multi-file refactoring
-- A 30% improvement in understanding long codebase context
+- Better understanding of long codebase context
 - Debugging skills approaching the level of a senior engineer
 
 ### 2. Enhanced Reasoning Depth
@@ -38,7 +38,7 @@ It performs especially well on math competitions, logic puzzles, and coding cont
 
 ---
 
-## Claude Code in Detail
+## How Do You Use Claude Code?
 
 Claude Code is Anthropic's command-line AI coding assistant. Its core features include:
 
@@ -49,11 +49,11 @@ Claude Code is Anthropic's command-line AI coding assistant. Its core features i
 
 ---
 
-## API Usage Example
+## How Do You Use the API?
 
 ---
 
-## Model Comparison
+## How Does It Compare?
 
 | Model | Coding Ability | Reasoning Ability | Price (Input/Output) |
 | --- | --- | --- | --- |

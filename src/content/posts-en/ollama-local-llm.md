@@ -35,7 +35,7 @@ The trade-off is hardware: you need a machine with enough RAM (and ideally a GPU
 
 ---
 
-## Installation: Windows, macOS, Linux
+## How Do You Install It?
 
 ### macOS
 
@@ -102,7 +102,7 @@ sudo systemctl restart ollama
 
 ---
 
-## Running Your First Model: `ollama run llama3`
+## How Do You Run Your First Model?
 
 Time to talk to an LLM. The simplest command:
 
@@ -136,7 +136,7 @@ echo "Translate to French: Hello, how are you?" | ollama run llama3
 
 ---
 
-## Available Models: Llama 3, Qwen 3, DeepSeek, Mistral, Phi, Gemma
+## Which Models Can You Run?
 
 Ollama's [model library](https://ollama.com/library) hosts dozens of open-weights models. The most popular as of 2026:
 
@@ -176,7 +176,7 @@ ollama pull qwen3:14b
 
 ---
 
-## Model Management: pull, list, rm, show
+## How Do You Manage Models?
 
 A handful of commands cover everything you'll do day-to-day.
 
@@ -231,7 +231,7 @@ Shows models currently loaded in memory. Models auto-unload after a few minutes 
 
 ---
 
-## REST API: `/api/generate` and `/api/chat`
+## How Do You Use the REST API?
 
 Ollama exposes a REST API on port `11434`. You can call it from any language or HTTP client — perfect for integrating LLMs into your own scripts and apps.
 
@@ -362,7 +362,7 @@ Open `http://localhost:3000`. The first user you create becomes the admin.
 
 ---
 
-## Hardware Requirements: RAM by Model Size
+## What Hardware Do You Need?
 
 The single most important resource for LLM inference is **memory bandwidth**, not compute. A model with `N` billion parameters, quantized to 4 bits, takes roughly `N / 2` GB of memory. To run it at a comfortable speed you want at least **1.2×** that amount free on your machine.
 
@@ -458,7 +458,7 @@ Returns a 768-dim vector. Use it with a vector DB (Chroma, Qdrant, pgvector) to 
 
 ---
 
-## Ollama vs LM Studio vs text-generation-webui vs vLLM
+## How Does Ollama Compare to Other Tools?
 
 | Feature | Ollama | LM Studio | text-generation-webui | vLLM |
 | --- | --- | --- | --- | --- |

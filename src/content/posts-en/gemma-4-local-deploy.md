@@ -16,7 +16,7 @@ Gemma is Google's open-source LLM family built on the Gemini technology stack. R
 
 This article walks you through three mainstream ways to get Gemma 4 running on your own machine.
 
-## Gemma 4 Lineup at a Glance
+## Which Versions Are There, and How Much VRAM?
 
 | Spec | Parameters | Context Length | Min VRAM (FP16) | Min VRAM (4-bit) | Recommended GPU |
 |------|------------|----------------|-----------------|------------------|-----------------|
@@ -157,7 +157,7 @@ for c in r:
     print(c.choices[0].delta.content or "", end="")
 ```
 
-## Performance and Benchmark Results
+## How Does It Perform in Practice?
 
 Test environment: RTX 4090 24GB, Gemma 4 8B with Q4_K_M quantization.
 
@@ -173,7 +173,7 @@ Key takeaways:
 - **Chinese capability**: Better than Llama 3, with natural, fluent output
 - **Hallucination rate**: Well controlled; math accuracy approaches Qwen 2.5 72B's 65%
 
-## Frequently Asked Questions
+## What Are the Common Problems?
 
 ### Q1: Can an 8GB GPU run Gemma 4 8B?
 A: Yes, but you'll need **2-bit quantization** (e.g., `gguf`'s IQ2_XS, or bitsandbytes' `load_in_4bit` with `bnb_4bit_quant_type=nf4`). Expect speed to drop to around 10–15 tok/s.

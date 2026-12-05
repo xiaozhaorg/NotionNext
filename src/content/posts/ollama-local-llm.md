@@ -20,13 +20,13 @@ enSlug: "ollama-local-llm"
 
 这篇覆盖安装、跑通第一个模型、模型管理、API 调用、配 Web UI，以及按自己硬件选型的建议。
 
-## Ollama 是什么
+## Ollama 是什么？
 
 Ollama 是一个本地大模型运行时，把模型下载、量化、推理、API 服务全打包在一起。你不需要懂 GGUF 格式，不需要手动配 CUDA，甚至不需要写一行代码——装好、拉模型、对话。
 
 适合谁：想让数据不出本机的开发者、想白嫖本地算力的人、想给应用接个本地 AI 的人。
 
-## 安装
+## 怎么安装？
 
 ### macOS
 
@@ -77,7 +77,7 @@ sudo systemctl restart ollama
 
 **注意**：`0.0.0.0` 会让同网段任何人都能调用你的模型，公网部署必须加反向代理 + 认证。
 
-## 跑通第一个模型
+## 怎么跑通第一个模型？
 
 ```bash
 ollama run qwen3:8b
@@ -94,7 +94,7 @@ ollama run qwen3:8b
 
 到这里，本地大模型已经跑起来了。整个流程就是一条命令。
 
-## 可选模型
+## 有哪些模型可选？
 
 | 模型 | 定位 | 大小 |
 |---|---|---|
@@ -111,7 +111,7 @@ ollama run qwen3:8b
 
 具体标签看 [ollama.com/library](https://ollama.com/library)，每个模型页都写了推荐参数。
 
-## 模型管理
+## 模型怎么管理？
 
 ```bash
 ollama pull qwen3:8b        # 下载模型
@@ -124,7 +124,7 @@ ollama cp qwen3:8b my-qwen  # 复制一份改配置用
 
 模型默认存在 `~/.ollama/models`，几个模型轻松吃掉几十 GB。空间紧张时把不用的 `rm` 掉，需要再 `pull`。
 
-## REST API
+## REST API 怎么用？
 
 Ollama 起服务的同时就开了 API，默认 `http://localhost:11434`。
 
@@ -234,7 +234,7 @@ docker compose up -d
 
 白送的功能：多用户、对话历史、知识库（RAG）、文档上传问答、模型切换、参数调节。想要团队用或自己用得舒服，装这个。
 
-## 硬件要求：按模型大小选
+## 硬件怎么按模型大小选？
 
 | 模型规模 | 内存/显存 | 体验 |
 |---|---|---|
@@ -253,7 +253,7 @@ docker compose up -d
 
 量化模型（Q4_K_M 之类）是默认选项，已经把显存需求砍到原版的六成左右，画质损失很小。
 
-## 进阶：Modelfile 自定义
+## 怎么用 Modelfile 自定义？
 
 想固定系统提示词、调参数，不用改代码，写个 Modelfile：
 
@@ -293,7 +293,7 @@ ollama pull nomic-embed-text
 
 配合向量数据库就能做文档问答。本地 RAG 的完整链路：嵌入模型 + Chroma/Qdrant + Open WebUI 的知识库功能，不需要写代码。
 
-## Ollama 和其他工具对比
+## 和其他工具比怎么样？
 
 | | Ollama | LM Studio | text-generation-webui | vLLM |
 |---|---|---|---|---|

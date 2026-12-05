@@ -14,23 +14,27 @@ coverAlt: "发光的 AI 芯片与电路板特写，象征大模型算力"
 enSlug: "claude-sonnet-4"
 ---
 
-Anthropic 正式发布 **Claude Sonnet 4**，编码能力登顶各类基准测试榜首。本文带你了解 Sonnet 4 的核心特性、Claude Code 工具使用，以及与 GPT、DeepSeek 等主流模型的对比。
+写代码想找个靠谱的 AI，又怕它只会补全几行、改个大项目就歇菜？
 
-## 一、Claude Sonnet 4 核心特性
+**Claude Sonnet 4** 主打的就是编程——在 SWE-bench Verified 上拿到 72.7%，超过同类模型。
+
+这篇讲清它强在哪、Claude Code 工具怎么用、和 GPT、DeepSeek 比起来该选谁。
+
+## 一、Sonnet 4 强在哪？
 
 ### 1. 编程能力突破
 
 Sonnet 4 在 SWE-bench Verified 基准上达到 **72.7%** 的得分，超越所有同类模型。具体提升：
 
 - 多文件重构更稳定
-- 长代码库上下文理解提升 30%
+- 长代码库上下文理解更强
 - 调试能力接近资深工程师水平
 
 ### 2. 推理深度增强
 
 相比 Sonnet 3.5，Sonnet 4 的复杂推理能力提升明显。在数学竞赛、逻辑谜题、代码竞赛等任务中表现突出。
 
-## 二、Claude Code 工具详解
+## 二、Claude Code 怎么用？
 
 Claude Code 是 Anthropic 推出的命令行 AI 编程助手：
 
@@ -41,7 +45,7 @@ Claude Code 是 Anthropic 推出的命令行 AI 编程助手：
 - **Git 集成**：自动创建 commit 和 PR
 - **测试驱动**：可以自动运行测试验证修改
 
-## 三、API 使用示例
+## 三、API 怎么接？
 
 ```python
 from anthropic import Anthropic
@@ -71,7 +75,7 @@ claude
 > 帮我重构这个 React 组件，用 hooks 替代 class
 ```
 
-## 四、模型对比
+## 四、和其他模型比怎么样？
 
 | 模型 | 编程能力 | 推理能力 | 价格（输入/输出） |
 |------|----------|----------|-------------------|
