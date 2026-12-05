@@ -15,6 +15,10 @@ enSlug: "gname-eucc-free"
 
 ## 什么是 eu.cc 域名？
 
+想给项目配个域名，又不想每年花钱续费？
+
+免费域名靠不靠谱、能不能绑 Cloudflare、能不能做邮箱？这篇讲清 Gname 免费 eu.cc 域名的真实用法，注册只要几分钟。
+
 eu.cc 是 Gname 平台提供的二级域名，虽然不是顶级 `.com` 或 `.cn`，但胜在**完全免费**，而且支持完整的 DNS 解析（CNAME、MX、TXT 等），可以绑定 Cloudflare、做邮箱、搭网站，功能上和付费域名几乎没有区别。
 
 ## 注册步骤

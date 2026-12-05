@@ -200,7 +200,7 @@ AI identifies all the dependencies and call sites, making your refactoring much 
 
 ---
 
-## Who Should Use It
+## Who Should Use It?
 
 **Who benefits most?**
 
@@ -252,6 +252,15 @@ If you use AI coding assistants regularly but always feel like the AI "doesn't r
 
 **Related links:**
 
+- [GitHub Repository](https://github.com/DeusData/codebase-memory-mcp)
+- [MCP Protocol Official Site](https://modelcontextprotocol.io)
+- [Anthropic Claude](https://www.anthropic.com/claude)
+
+---
+
+## Resources
+
+- [GitHub Release page](https://github.com/DeusData/codebase-memory-mcp/releases)
 - [GitHub Repository](https://github.com/DeusData/codebase-memory-mcp)
 - [MCP Protocol Official Site](https://modelcontextprotocol.io)
 - [Anthropic Claude](https://www.anthropic.com/claude)

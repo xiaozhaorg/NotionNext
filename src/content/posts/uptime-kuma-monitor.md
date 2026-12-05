@@ -15,11 +15,15 @@ coverAlt: "整洁办公桌面上的笔记本电脑与工作笔记"
 enSlug: "uptime-kuma-monitor"
 ---
 
+网站挂了，你是靠用户发消息才知道的？
+
+UptimeRobot 免费额度不够用，监控数据还都存在别人那里。这篇讲清怎么用 Uptime Kuma 自建一套监控，免费、好看、数据全在自己手里。
+
 Uptime Kuma 是一款漂亮的自托管监控工具，GitHub 60k+ Stars。功能对标 UptimeRobot，但免费额度无限、界面更好看，而且能自己掌握所有监控数据。
 
 这篇从部署讲到告警、状态页、SSL 监控和安全暴露。
 
-## 为什么不用 UptimeRobot
+## 为什么不用 UptimeRobot？
 
 UptimeRobot 免费版 50 个监控项、5 分钟检查间隔。听起来够用，但：
 
@@ -281,3 +285,10 @@ Uptime Kuma 是自托管里**投入产出比最高**的应用之一：一条 Doc
 建议部署顺序：先装它，再装其他服务。原因很直接——**没有监控的自托管是盲飞**，等服务出问题你才发现，还不如不自己折腾。
 
 配好之后接着看《Cloudflare Tunnel 免费内网穿透》把它安全暴露到公网，或者《Ubuntu Server 初始化配置》把服务器地基打好。
+
+---
+
+## 资源汇总
+
+- [@BotFather](https://t.me/BotFather)
+- [ntfy.sh](https://ntfy.sh)

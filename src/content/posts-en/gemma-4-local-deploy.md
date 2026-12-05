@@ -208,3 +208,11 @@ References:
 - [Gemma official blog](https://developers.googleblog.com/en/gemma/)
 - [Hugging Face Gemma 4 8B model page](https://huggingface.co/google/gemma-4-8b-it)
 - [Ollama Gemma 4 docs](https://ollama.com/library/gemma4)
+
+---
+
+## Resources
+
+- [hf.co/google/gemma-4-8b-it](https://huggingface.co/google/gemma-4-8b-it)
+- [Gemma official blog](https://developers.googleblog.com/en/gemma/)
+- [Ollama Gemma 4 docs](https://ollama.com/library/gemma4)

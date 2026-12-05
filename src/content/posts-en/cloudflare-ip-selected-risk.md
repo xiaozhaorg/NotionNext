@@ -19,7 +19,7 @@ Weeks or months later, the site is slow again — or returns 502. Is the IP bloc
 
 Short answer: **selected IPs do degrade, but slowdowns and 502s aren't always their fault.** Before swapping addresses, work out which segment is failing. Otherwise you can replace ten batches of IPs and still have the same problem.
 
-## Why selected IPs stop working
+## Why selected IPs stop working?
 
 They aren't a leased private line. You're borrowing the Cloudflare Anycast addresses that happen to perform well on your route right now. Since "right now" changes, so does the performance:
 
@@ -45,7 +45,7 @@ The same approach is laid out in [how to fix a slow Cloudflare Tunnel](./cloudfl
 
 A useful rule of thumb: **502 usually means the origin didn't respond; slowness usually means the link is bad.** Don't treat them as the same disease.
 
-## How to auto-switch
+## How to auto-switch?
 
 If you've confirmed genuine IP degradation, swapping a batch manually helps for a while — then stops helping. Automation is the answer.
 
@@ -69,7 +69,7 @@ For many personal sites this is the least maintenance: [Cloudflare Tunnel](./clo
 
 No option is universally best: **pick 1 for maximum speed, 2 for low maintenance, 3 for stability and a hidden origin.**
 
-## Is it worth doing
+## Is it worth doing?
 
 This should be the first question, not the last. The benefit depends on where your visitors are:
 

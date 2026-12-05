@@ -93,7 +93,7 @@ Fast at home, slow outside, or slow on one device only — the problem usually i
 - **Browser cache and extensions:** ad blockers and privacy plugins drop requests. Open an incognito window and compare.
 - **TV boxes and old devices:** Wi-Fi signal, router QoS, or the device itself. Test with a phone on the same network to isolate it quickly.
 
-## When to switch tools
+## When to switch tools?
 
 If you've tried all of the above and it's still slow, and what you actually want is "access everything at home from outside — SSH, databases, admin panels" — Cloudflare Tunnel was never the right tool.
 

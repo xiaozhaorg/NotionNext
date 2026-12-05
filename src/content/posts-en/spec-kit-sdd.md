@@ -117,7 +117,7 @@ You get `go`, `needs-clarification`, or `kill`. Deciding not to build something,
 
 **Can I install community extensions directly?** Spec Kit ships community catalogs, but the maintainers say it plainly: the listings are neither audits nor endorsements — review the source before installing or running anything.
 
-## When to skip it
+## When to skip it?
 
 Spec Kit isn't free — a feature produces a dozen or so documentation files, and that ceremony has a cost. Here's how I draw the line:
 

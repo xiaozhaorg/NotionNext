@@ -106,7 +106,7 @@ You've probably seen the claim that it "saves 93% of tokens" — nearly every Ch
 
 It's probably a rough sense of scale inferred from "read only a list of clickable things, not the whole page source." Fine as a gut feeling, but don't treat it as an official promise — the number you measure on your own pages is the one you can actually use.
 
-## When not to use it
+## When not to use it?
 
 - **Fixed-flow scraping or regression tests you'll run thousands of times**: use Playwright. This tool is for tasks where you need to decide what to click next, not for replacing a hardcoded script.
 - **You just want the page text and won't click anything**: parse the page directly. Starting a browser is overkill.

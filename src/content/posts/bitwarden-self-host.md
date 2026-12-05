@@ -21,7 +21,7 @@ enSlug: "bitwarden-self-host"
 
 这篇从部署讲到迁移，包括怎么把它安全暴露到公网。
 
-## 为什么选 Vaultwarden
+## 为什么选 Vaultwarden？
 
 - **完全免费开源**：没有付费墙，Bitwarden 收费的高级功能（TOTP、附件、紧急访问）这里都有
 - **兼容官方客户端**：iOS、Android、浏览器插件、桌面端全能用，不用换习惯

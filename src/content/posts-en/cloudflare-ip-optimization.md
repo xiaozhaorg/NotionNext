@@ -10,6 +10,10 @@ coverAlt: "Blinking network indicator lights on a data center server rack"
 zhSlug: "cloudflare-ip-optimization"
 ---
 
+Using Cloudflare but pages still take seconds to open in mainland China? High latency, packet loss, random timeouts?
+
+This guide shows you how to cut that latency with selected IPs — from speed testing and picking IPs to automatic switching.
+
 Cloudflare is the world's largest free CDN provider, but visitors from mainland China often run into high latency and packet loss.
 
 As a website administrator, you need a solution that improves the experience for all of your visitors — not something that leaves every user to figure it out on their own.
@@ -18,7 +22,7 @@ This article shares an acceleration plan built for website administrators:
 
 Run a local speed test to find optimized IPs with real-world latency, then configure DNS resolution so every visitor benefits.
 
-## Why You Need Optimized IPs
+## Why You Need Optimized IPs?
 
 Cloudflare uses Anycast technology, which in theory should automatically route users to the nearest node.
 

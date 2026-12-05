@@ -151,7 +151,7 @@ By default Tailscale applies SNAT to traffic through a subnet router. If you man
 
 That flag only works on Linux. Unless you know exactly why you're disabling it, leave it alone.
 
-## When not to bother with a subnet router
+## When not to bother with a subnet router?
 
 If it's just one or two devices and they *can* run Tailscale — say a single home computer — install the client and use its `100.x` address. That's the simplest path: end-to-end encryption, low latency, no IP forwarding to configure.
 

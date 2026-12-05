@@ -46,3 +46,10 @@ If you're tired of Navicat's hefty price tag and DBeaver's bloated experience, g
 It's not only free, lightweight, and cross-platform, but it also supports mainstream databases like MySQL and Redis, and even comes with an AI assistant and cloud-based configuration sync.
 
 DBX open source repository: [https://github.com/t8y2/dbx](https://github.com/t8y2/dbx)
+
+---
+
+## Resources
+
+- [https://dbxio.com/cn](https://dbxio.com/cn)
+- [https://github.com/t8y2/dbx](https://github.com/t8y2/dbx)

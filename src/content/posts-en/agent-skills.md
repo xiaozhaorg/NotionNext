@@ -93,7 +93,7 @@ skills-ref validate ./my-skill
 
 It checks frontmatter validity and naming conventions. Run it before dropping a Skill into a client — it catches most of the "I wrote it but it never triggers" headaches. You can also trigger manually with `/skill-name` to skip semantic matching and check the body flow first, then go back to natural language to see whether the description hits. If it doesn't trigger, fix the description; if it triggers but does the wrong thing, fix the body steps.
 
-## When not to write a Skill
+## When not to write a Skill?
 
 - **One-off tasks**: writing the Skill costs more than just doing it once.
 - **Anything a single prompt explains cleanly**: don't build a folder just to look rigorous.

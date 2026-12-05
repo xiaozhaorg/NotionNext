@@ -15,7 +15,9 @@ coverAlt: "绿色电路板上密布的芯片与数据线特写"
 enSlug: "github-student-pack"
 ---
 
-GitHub Student Developer Pack 是给学生党的福利包：几十个付费开发工具和服务全部免费，官方口径总价值超过 $1000。JetBrains 全家桶、DigitalOcean 额度、免费域名、Copilot——这些单独买都不便宜。
+开发工具一个比一个贵，学生党钱包扛不住？
+
+GitHub 有个学生福利包，JetBrains、DigitalOcean、免费域名、Copilot 全部免费，总价值上千美元。这篇讲清怎么申请、哪些值得先薅。JetBrains 全家桶、DigitalOcean 额度、免费域名、Copilot——这些单独买都不便宜。
 
 这篇讲怎么申请、哪些权益最值得领、以及注意事项。
 

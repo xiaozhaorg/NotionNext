@@ -15,6 +15,10 @@ coverAlt: "蓝色光晕中的人工智能神经网络概念图"
 enSlug: "gemma-4-local-deploy"
 ---
 
+想在自己电脑上跑个大模型，又怕配置不够、显存爆掉？
+
+该下哪个版本、要多少显存、怎么一条命令跑起来——这篇一次讲透 Gemma 4 本地部署，用消费级显卡就能上手。
+
 Gemma 是谷歌基于 Gemini 技术栈开源的大模型系列。2026 年发布的 **Gemma 4** 在代码生成、推理、多语言理解上比上一代提升明显，关键是 **8B 版本在 16GB 显存消费级显卡上就能跑流畅**。
 
 本文用三种主流方式带你把 Gemma 4 跑在本地电脑上。
@@ -210,4 +214,12 @@ Gemma 4 是目前"**开源 + 消费级显卡 + 可商用**"组合里的第一梯
 参考资料：
 - [Gemma 官方博客](https://developers.googleblog.com/en/gemma/)
 - [Hugging Face Gemma 4 8B 模型页](https://huggingface.co/google/gemma-4-8b-it)
+- [Ollama Gemma 4 文档](https://ollama.com/library/gemma4)
+
+---
+
+## 资源汇总
+
+- [hf.co/google/gemma-4-8b-it](https://huggingface.co/google/gemma-4-8b-it)
+- [Gemma 官方博客](https://developers.googleblog.com/en/gemma/)
 - [Ollama Gemma 4 文档](https://ollama.com/library/gemma4)

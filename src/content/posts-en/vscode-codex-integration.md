@@ -183,3 +183,10 @@ If you haven't tried it yet, I strongly suggest spending an afternoon setting it
 Once you get used to it, you'll find there's no going back.
 
 Xiaozha's blog (小吒の博客) will keep sharing deep-dive tips on AI coding tools, including how to build an automated development pipeline with Codex + MCP — stay tuned.
+
+---
+
+## Resources
+
+- [official site](https://code.visualstudio.com/)
+- [platform.openai.com](https://platform.openai.com/api-keys)

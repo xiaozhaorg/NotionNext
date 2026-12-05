@@ -59,7 +59,7 @@ Open the Cloud Mail registration page and choose the domain suffix you like.
 
 Click the "Register" button and wait for the system to create your mailbox.
 
-## How to Use
+## How to Use?
 
 ### Log in to Your Mailbox
 

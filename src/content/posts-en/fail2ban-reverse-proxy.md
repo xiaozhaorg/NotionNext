@@ -18,7 +18,7 @@ Think of Fail2ban as a guard who doesn't watch the people coming through the doo
 
 Our [Ubuntu Server setup guide](/en/article/ubuntu-server-setup) covers the basics. This article answers one question: when your service sits behind a reverse proxy, who should Fail2ban ban, and how do you get that real IP?
 
-## What you can check right now
+## What you can check right now?
 
 Start with this:
 
@@ -123,7 +123,7 @@ Fail2ban inside a container runs `iptables -I ... -j DROP`, but **Docker rewrite
 
 `ignoreself` defaults to `true` — the official man page says it stops you banning your own IP, so `127.0.0.1` gets skipped. Which is awkward: you think you're banning things, but you're banning nothing and the protection does nothing at all. On the other hand, if the proxy is an internal address like a Docker gateway, or you turned `ignoreself` off, banning the proxy locks out every legitimate visitor at once. Also give `ignoreself` / `ignoreip` a look so you don't whitelist your own egress IP or the proxy IP without realizing it.
 
-## When not to bother
+## When not to bother?
 
 - The service isn't behind a reverse proxy: the built-in filters work out of the box and none of this applies to you.
 - It's a static site with no login page: Fail2ban is mostly for brute force, so there's nothing to guard — don't make extra work for yourself.

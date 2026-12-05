@@ -96,7 +96,7 @@ For every "shrimp farmer," this Coding Plan upgrade means your "lobster" doesn't
 
 When cost is no longer a barrier and compute is within reach, every developer can incubate AI-native applications with even greater commercial value.
 
-## How to Subscribe
+## How to Subscribe?
 
 On PC, head to the Xingchen MaaS platform's official website ([https://maas.xfyun.cn/packageSubscription?inviteCode=MAAS-C4669BE4](https://maas.xfyun.cn/modelSquare)) to subscribe to the new Coding Plan.
 

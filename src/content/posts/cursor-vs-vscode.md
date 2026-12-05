@@ -13,7 +13,13 @@ coverAlt: "蓝色光晕中的人工智能神经网络概念图"
 enSlug: "cursor-vs-vscode"
 ---
 
-Cursor 是基于 VS Code 开发的 AI 原生 IDE，号称"AI 编程的未来"。本文深度体验并对比 VS Code + Copilot。
+写代码的时候，你有没有过这种感觉：AI 补全时灵时不灵，改个函数还得自己翻遍整个文件？
+
+Cursor 号称能解决这件事，但真换过去，值不值、顺不顺、会不会踩坑？
+
+这篇讲清：它到底比 VS Code + Copilot 强在哪，什么样的人该换，什么样的人别折腾。
+
+Cursor 是基于 VS Code 开发的 AI 原生 IDE。这篇实测它的 AI 能力，并和 VS Code + Copilot 对比。
 
 ## 一、Cursor 核心特性
 

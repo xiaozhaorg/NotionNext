@@ -87,7 +87,7 @@ These numbers were organized by the project team, using an LLM to judge pairwise
 
 **The default parsing pipeline doesn't show the system's best.** The docs say so directly and recommend enabling MinerU plus image analysis. Another common one for Chinese users: graph entities and relations come out in English — set `SUMMARY_LANGUAGE=Chinese` in `.env` instead of editing prompts.
 
-## When not to use it
+## When not to use it?
 
 - Your knowledge base is mostly single-fact lookups — vector RAG is enough, a graph is pure cost.
 - You just want to chat with a few PDFs — try something simpler first; extraction cost only pays off on cross-document relational questions.

@@ -16,7 +16,7 @@ Raycast is a productivity powerhouse on the Mac — a launcher, a toolbox, and a
 
 This guide walks you through getting the most out of Raycast.
 
-## Why Choose Raycast
+## Why Choose Raycast?
 
 - Blazing-fast launch speed
 - A rich ecosystem of extensions

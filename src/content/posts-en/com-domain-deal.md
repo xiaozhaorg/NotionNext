@@ -10,6 +10,10 @@ coverAlt: "Conceptual illustration of domain name resolution and global internet
 zhSlug: "com-domain-deal"
 ---
 
+Want a `.com` domain without paying full price? Wondering whether a ¥20 first-year deal is legit or a trap?
+
+Here is the exact promo code, how to use it, and what the renewal price looks like — so you know what you are signing up for.
+
 Seeing is believing!
 
 Take a look at the image first:

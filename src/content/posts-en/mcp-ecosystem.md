@@ -12,7 +12,7 @@ coverAlt: "A humanoid robot sitting on a bench using a tablet"
 
 In the previous post about [Cline in practice](/en/article/cline-tutorial/)), I mentioned MCP integration. This post takes a full tour of the MCP ecosystem — it's now the single most important way to extend AI coding tools.
 
-## What Is MCP
+## What Is MCP?
 
 MCP (Model Context Protocol) was open-sourced by Anthropic at the end of 2024. At its core, it's a standard "tool calling" interface for AI: capabilities like the filesystem, databases, browsers, and code repositories are packaged into uniform servers, and the AI invokes them through the protocol — like plugging peripherals into your assistant.
 
@@ -57,7 +57,7 @@ Basically every mainstream AI coding tool supports it in 2026; the differences a
 
 - **Notion / Slack / Todoist**: plug the AI into your collaboration tools for notes, reports, and task creation
 
-## How to Find and Install
+## How to Find and Install?
 
 The MCP server ecosystem is already thriving. A few entry points:
 
@@ -83,7 +83,7 @@ Every MCP server is a grant of permission, so be careful:
 - **Beware of prompt injection**: web content and code comments can hide malicious instructions — don't let the AI blindly execute external input
 - **Manual confirmation for sensitive actions**: keep the client's approval toggle on for DB writes and git pushes
 
-## What's Next
+## What's Next?
 
 MCP is moving from "for AI coding tools" to "for all AI applications": browsers, operating systems, and office software are all integrating it. Expect:
 

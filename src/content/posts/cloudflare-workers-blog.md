@@ -19,7 +19,7 @@ Cloudflare 被网友亲切地称为「赛博活佛」，因为它的 Free 账号
 
 先说明一点：**这篇会带你完整走一遍 Workers 方案，但最后我会告诉你为什么大多数人的博客应该用 Pages 而不是 Workers。** 看完再决定，别急着 `wrangler deploy`。
 
-## 为什么选 Cloudflare Workers
+## 为什么选 Cloudflare Workers？
 
 传统建站通常需要：购买服务器（年费几百到几千）+ 配置环境 + 维护安全。而 Cloudflare Workers 让你跳过所有这些步骤：
 

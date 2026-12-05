@@ -192,3 +192,10 @@ If you want a great-looking, free music player that supports the mainstream plat
 Official version GitHub: `https://github.com/XxHuberrr/Mineradio`
 
 Local version GitHub: `https://github.com/oirge/Mineradio`
+
+---
+
+## Resources
+
+- [github.com — https://github.com/XxHuberrr/Mineradio](https://github.com/XxHuberrr/Mineradio)
+- [github.com — https://github.com/oirge/Mineradio](https://github.com/oirge/Mineradio)

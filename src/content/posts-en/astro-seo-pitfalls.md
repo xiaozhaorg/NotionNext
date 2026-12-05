@@ -263,7 +263,7 @@ Astro 7.4.x raised `engines.node` to 22.23.4 while the machine default was 22.22
 
 The fix was a `scripts/astro.mjs` wrapper: check `process.version`, and if it falls short, respawn through another Node on the machine (`D:\Tools\Node`, v24). Every astro-related npm script goes through it.
 
-## Why sampling always misses
+## Why sampling always misses?
 
 All five pitfalls share one property: **none of them affect page rendering.** Pages open, navigation works, search works, `astro check` is clean, all 259 pages build.
 

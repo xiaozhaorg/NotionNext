@@ -34,7 +34,7 @@ DBX 是什么？DBX 是一款采用 **Rust + Tauri 2** 技术栈开发的跨平�
 - **代码片段**：内置常用 SQL 代码片段，提高开发效率
 - 更多功能持续更新中...
 
-## 如何安装
+## 如何安装？
 
 访问官网：[dbxio.com/cn](https://dbxio.com/cn)，根据自己的操作系统选择对应的安装包下载安装即可。
 
@@ -43,3 +43,10 @@ DBX 是什么？DBX 是一款采用 **Rust + Tauri 2** 技术栈开发的跨平�
 如果你已经厌倦了 Navicat 的高昂费用和 DBeaver 的臃肿体验，不妨试试这款不到 20MB 的开源利器 DBX。它不仅免费、轻量、跨平台，还支持 MySQL、Redis 等主流数据库，更有 AI 助手和云端配置同步功能。
 
 👉 **DBX 开源地址：** [github.com/t8y2/dbx](https://github.com/t8y2/dbx)
+
+---
+
+## 资源汇总
+
+- [dbxio.com/cn](https://dbxio.com/cn)
+- [github.com/t8y2/dbx](https://github.com/t8y2/dbx)

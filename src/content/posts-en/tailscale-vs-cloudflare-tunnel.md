@@ -28,7 +28,7 @@ The first needs **Cloudflare Tunnel**. The second needs **Tailscale**.
 
 The classic mix-up: you want to show parents a photo album, install Tailscale, then spend two hours teaching them to install a client — something Cloudflare Tunnel does in five minutes. Conversely, you want SSH from outside, pick Cloudflare Tunnel, then discover it only proxies HTTP and SSH will not go through.
 
-## How the Architectures Differ
+## How the Architectures Differ?
 
 ### How Cloudflare Tunnel works
 

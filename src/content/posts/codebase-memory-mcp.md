@@ -249,3 +249,12 @@ codebase-memory-mcp 虽然是一个相对新的项目，但它切中了 AI 编�
 - [GitHub 仓库](https://github.com/DeusData/codebase-memory-mcp)
 - [MCP 协议官网](https://modelcontextprotocol.io)
 - [Anthropic Claude](https://www.anthropic.com/claude)
+
+---
+
+## 资源汇总
+
+- [GitHub Release 页面](https://github.com/DeusData/codebase-memory-mcp/releases)
+- [GitHub 仓库](https://github.com/DeusData/codebase-memory-mcp)
+- [MCP 协议官网](https://modelcontextprotocol.io)
+- [Anthropic Claude](https://www.anthropic.com/claude)

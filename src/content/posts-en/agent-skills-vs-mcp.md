@@ -43,7 +43,7 @@ Which answers the reader's question: the Git MCP let the AI read the diff, but "
 
 The one-line version: **MCP is an interface, a Skill is knowledge.**
 
-## Why they're easy to confuse
+## Why they're easy to confuse?
 
 Because the docs themselves call them complementary (the official line is that Skills can complement MCP servers), and they tend to show up together. But complementary doesn't mean identical.
 
@@ -52,7 +52,7 @@ Think of it this way: **MCP puts the tools on the table, the Skill teaches the A
 Without tools, the best manual in the world can't get the job done — the AI knows it should query the database but has no connection to it.
 Without the manual, a full toolbox leads to messy work — the AI can read and write but has no idea about your conventions.
 
-## When one is enough
+## When one is enough?
 
 **MCP alone:**
 You need the capability itself, not a repeatable process. Ask the AI to check last week's orders in the database, screenshot a page, or read a GitHub issue. These are one-off operations — plug in the tool and go. No manual needed.
@@ -60,7 +60,7 @@ You need the capability itself, not a repeatable process. Ask the AI to check la
 **A Skill alone:**
 The work is local, rules-driven, and never touches an external system. A report in a fixed format, a code review checklist, restructuring a class of documents into a consistent shape. Write the steps and templates into `SKILL.md` and the AI follows them.
 
-## When to use both
+## When to use both?
 
 The genuinely useful setups usually combine them. Two examples from my own workflow:
 
@@ -86,7 +86,7 @@ Skills are for flows, rules, and templates — not live data. Write "which codes
 **4. Installing MCPs without checking permissions.**
 An MCP is a real authorization. Scope Filesystem access to the directories you need, never the whole disk, and use a read-only database account when that's enough. Skills deserve the same care: read the scripts inside before installing — they can carry code as well as instructions.
 
-## Which to start with
+## Which to start with?
 
 If you're new to both, here's how I'd approach it:
 

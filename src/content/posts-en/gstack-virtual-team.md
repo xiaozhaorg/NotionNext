@@ -80,7 +80,7 @@ A few defaults you can rely on: telemetry is off by default; the update check is
 
 **Windows users, pay extra attention.** With Windows 11 Smart App Control on, gstack's compiled binaries are refused — Git Bash shows `Permission denied` — because the binaries are built locally and unsigned (official issue #2595). Either run it inside WSL or turn Smart App Control off. Windows also needs Node.js alongside Bun — Bun has a known Playwright pipe-transport bug there. The native `/cso` security audit additionally needs PowerShell 7 and the VS2022 C++ desktop workload; setup finishes cleanly and tells you explicitly which skill is unavailable. macOS and Linux get full support.
 
-## When not to use it
+## When not to use it?
 
 If you only occasionally ask AI for a small tool, this ceremony is overkill — no need for it. If you maintain something that goes to production, `/review` + `/qa` + `/ship` are worth trying on their own, without installing the whole thing.
 

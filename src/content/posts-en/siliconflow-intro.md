@@ -178,3 +178,10 @@ Official website: [Register now](https://cloud.siliconflow.cn/i/QoiMnsJV)
 SiliconCloud console: [Register now](https://cloud.siliconflow.cn/i/QoiMnsJV)
 
 Developer documentation: [https://docs.siliconflow.cn](https://docs.siliconflow.cn)
+
+---
+
+## Resources
+
+- [SiliconCloud official website](https://cloud.siliconflow.cn/i/QoiMnsJV)
+- [https://docs.siliconflow.cn](https://docs.siliconflow.cn)

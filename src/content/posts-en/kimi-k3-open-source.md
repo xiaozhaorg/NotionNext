@@ -242,3 +242,11 @@ Let's look forward to the official release of Kimi K3 on July 27 — and to the 
 - [Moonshot AI Official Website](https://www.moonshot.cn)
 - [Kimi AI Assistant](https://kimi.moonshot.cn)
 - [WAIC 2026](https://www.worldaic.com.cn)
+
+---
+
+## Resources
+
+- [Kimi official website](https://kimi.moonshot.cn)
+- [Moonshot AI Official Website](https://www.moonshot.cn)
+- [WAIC 2026](https://www.worldaic.com.cn)

@@ -187,3 +187,11 @@ print(response.choices[0].message.content)
 - 官网地址：[立即注册](https://cloud.siliconflow.cn/i/QoiMnsJV)
 - SiliconCloud 控制台：[cloud.siliconflow.cn](https://cloud.siliconflow.cn)
 - 开发文档：[docs.siliconflow.cn](https://docs.siliconflow.cn)
+
+---
+
+## 资源汇总
+
+- [SiliconCloud 官网](https://cloud.siliconflow.cn/i/QoiMnsJV)
+- [cloud.siliconflow.cn](https://cloud.siliconflow.cn)
+- [docs.siliconflow.cn](https://docs.siliconflow.cn)

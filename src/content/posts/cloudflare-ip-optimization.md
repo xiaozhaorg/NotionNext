@@ -15,13 +15,17 @@ enSlug: "cloudflare-ip-optimization"
 
 ## 前言
 
+网站用了 Cloudflare，国内打开却要等好几秒？延迟高、还丢包？
+
+这篇讲清怎么用优选 IP 把延迟压下来，从测速、选 IP 到自动切换，一步步配好。
+
 Cloudflare 是全球最大的免费 CDN 服务商，但在中国大陆访问时经常遇到高延迟、丢包的问题。
 
 作为网站管理员，你需要一套方案来优化所有访客的访问体验，而不是让每个用户自己去折腾。
 
 本文分享一套面向网站管理员的加速方案：通过本地测速获取真实延迟的优选 IP，然后配置 DNS 解析让所有访客受益。
 
-## 为什么需要优选 IP
+## 为什么需要优选 IP？
 
 Cloudflare 使用 Anycast 技术，理论上会自动连接最近的节点。但实际情况是：
 
@@ -289,3 +293,15 @@ A：可以使用在线工具：
 - [XIU2/CloudflareSpeedTest](https://github.com/XIU2/CloudflareSpeedTest) — 测速工具
 - [DNSPod 分线路解析](https://docs.dnspod.cn/api/) — API 文档
 - [Cloudflare SSL/TLS 设置](https://developers.cloudflare.com/ssl/) — 官方文档
+
+---
+
+## 资源汇总
+
+- [XIU2/CloudflareSpeedTest](https://github.com/XIU2/CloudflareSpeedTest)
+- [CloudflareSpeedTest_windows_amd64.zip](https://github.com/XIU2/CloudflareSpeedTest/releases)
+- [站长工具](https://ping.chinaz.com/)
+- [Cloudflare Radar](https://radar.cloudflare.com/)
+- [17CE](https://www.17ce.com/)
+- [DNSPod 分线路解析](https://docs.dnspod.cn/api/)
+- [Cloudflare SSL/TLS 设置](https://developers.cloudflare.com/ssl/)

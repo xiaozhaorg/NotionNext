@@ -18,7 +18,7 @@ These are all the same question. People searching for them aren't after a spec c
 
 Short answer: IDM gives you a full-featured 30-day trial. After that, the core features are throttled. Activation scripts can make the numbers look right, but none of them solve "long-term use." If all you want is to download files, several free tools do roughly the same job.
 
-## What the 30-day trial actually gives you
+## What the 30-day trial actually gives you?
 
 The trial is a full trial — multithreaded acceleration, browser sniffing, resume support, video grabbing, all of it. That's why IDM has such a good reputation: during the trial it feels worth every penny.
 
@@ -30,7 +30,7 @@ After 30 days:
 
 Note that **this doesn't make the software unusable**. It degrades into something that downloads files but isn't pleasant to use. That's the source of the whole dilemma: throwing it away feels wasteful, using it feels annoying.
 
-## Why activation scripts keep breaking
+## Why activation scripts keep breaking?
 
 I wrote an [IDM installation and activation guide](./idm-activation-tutorial-2026/) covering the open-source GitHub script. The guide is fine, but its nature needs to be clear:
 
@@ -46,7 +46,7 @@ In short: it turns a one-time payment into permanent maintenance. The money you 
 
 One more thing that's easy to overlook: the script comes from a third-party repo, and you're giving it administrator rights in PowerShell. Community projects vary in quality, so at least read what it does before running it. That's not an accusation — it's just that **if you're choosing a tool in the name of safer downloads, you shouldn't take risks with the tool itself.**
 
-## Is the paid version worth it
+## Is the paid version worth it?
 
 Another common search: "is IDM worth buying", "IDM paid vs free version".
 
@@ -86,7 +86,7 @@ The engine behind the previous three. Pure command line, no interface, but extre
 
 **Quick guide**: IDM feel → NDM; open source plus torrents → FDM; good UI plus protocols → Motrix; scriptable → aria2.
 
-## Which to choose
+## Which to choose?
 
 | Your situation | Recommendation |
 |---|---|

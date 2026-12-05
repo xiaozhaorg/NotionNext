@@ -210,3 +210,10 @@ API Key 失效或余额不足。登录 OpenAI 后台检查 Key 状态和账户�
 VS Code + OpenAI Codex 的深度集成，标志着 AI 编程从「补全工具」正式迈入「结对编程伙伴」时代。它最大的价值不在于写几行代码，而在于接管那些重复、繁琐、跨文件的开发任务，让你专注于架构设计和业务逻辑。
 
 如果你还没试过，强烈建议花一个下午配置体验一下。一旦用顺了，你会发现再也回不去了。
+
+---
+
+## 资源汇总
+
+- [官网](https://code.visualstudio.com/)
+- [platform.openai.com](https://platform.openai.com/api-keys)

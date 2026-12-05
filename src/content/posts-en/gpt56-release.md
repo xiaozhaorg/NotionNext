@@ -59,7 +59,7 @@ For developers, the coding capabilities are the most exciting part of GPT-5.6:
 - New project-level understanding that grasps the structure and dependencies of an entire code repository
 - Multi-file collaborative editing — a single change can propagate correctly across all related files
 
-## How to Choose the Right Model
+## How to Choose the Right Model?
 
 **Individual developers** are best served by GPT-5.6 Mid.
 
@@ -83,7 +83,7 @@ The API integration for GPT-5.6 stays consistent with previous versions, so migr
 | GPT-5.6 Mid | $3 / 1M tokens | $12 / 1M tokens |
 | GPT-5.6 Lite | $0.5 / 1M tokens | $1.5 / 1M tokens |
 
-## How GPT-5.6 Compares with Domestic Chinese Models
+## How GPT-5.6 Compares with Domestic Chinese Models?
 
 Domestic Chinese models also advanced rapidly in 2026. Here's a quick comparison:
 

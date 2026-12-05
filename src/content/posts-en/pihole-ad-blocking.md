@@ -16,7 +16,7 @@ You install an ad blocker on your phone, a browser extension on your laptop, and
 
 This post covers the principle, Pi-hole v6 deployment, and the places where most online tutorials are still stuck on the v5 architecture and will send you into a wall.
 
-## How DNS Ad Blocking Works
+## How DNS Ad Blocking Works?
 
 Every request starts with a **DNS query**: translating a domain like `ads.doubleclick.net` into an IP address.
 
@@ -52,7 +52,7 @@ These are the two mainstream choices. The state of things in 2026:
 
 Honestly the blocking power is nearly identical — both use the same community blocklists. The difference is management style. This post focuses on Pi-hole; AdGuard Home deploys the same way.
 
-## What Changed in Pi-hole v6
+## What Changed in Pi-hole v6?
 
 **If you follow a tutorial written before 2024, you will get stuck.** v6 (February 2025) was an architectural overhaul:
 
@@ -286,7 +286,7 @@ DNS is the network's throat. **If Pi-hole dies, the whole house goes offline.** 
 
 Devices prefer the primary and fail over automatically. Sync lists with [Gravity Sync](https://github.com/vmstan/gravity-sync), which replicates the primary's whitelist and lists to the secondary.
 
-## What It Cannot Block
+## What It Cannot Block?
 
 Set expectations up front:
 

@@ -278,3 +278,10 @@ llms.txt 和 robots.txt 的**识别周期约 2-4 周**——AI 爬虫有自己�
 ---
 
 **相关阅读**：这篇是本站 SEO 系列的延伸，传统搜索优化踩的坑见 [Astro 双语站 SEO 踩坑记](/article/astro-seo-pitfalls/)。想让站本身跑在免费额度上，看 [用 Cloudflare Pages 搭建导航站](/article/cloudflare-navigation-site/)；国内访问加速看 [Cloudflare 国内加速实战](/article/cloudflare-ip-optimization/)。
+
+---
+
+## 资源汇总
+
+- [llmstxt.org](https://llmstxt.org/)
+- [富媒体结果测试工具](https://search.google.com/test/rich-results)

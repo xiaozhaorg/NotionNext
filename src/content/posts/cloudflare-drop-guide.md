@@ -198,3 +198,11 @@ Cloudflare Drop 虽然功能简单，但它切中了一个非常精准的需求�
 - [Cloudflare Drop 官网](https://drop.cloudflare.com)
 - [Cloudflare Pages 文档](https://developers.cloudflare.com/pages/)
 - [Cloudflare 官网](https://www.cloudflare.com/)
+
+---
+
+## 资源汇总
+
+- [Cloudflare Drop 官网](https://drop.cloudflare.com)
+- [Cloudflare Pages 文档](https://developers.cloudflare.com/pages/)
+- [Cloudflare 官网](https://www.cloudflare.com/)

@@ -186,3 +186,11 @@ If you haven't tried it yet, open [drop.cloudflare.com](https://drop.cloudflare.
 - [Cloudflare Drop website](https://drop.cloudflare.com)
 - [Cloudflare Pages documentation](https://developers.cloudflare.com/pages/)
 - [Cloudflare](https://www.cloudflare.com/)
+
+---
+
+## Resources
+
+- [Cloudflare Drop website](https://drop.cloudflare.com)
+- [Cloudflare Pages documentation](https://developers.cloudflare.com/pages/)
+- [Cloudflare](https://www.cloudflare.com/)

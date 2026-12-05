@@ -384,3 +384,10 @@ Uptime Kuma is the best free, self-hosted monitoring tool in 2026. In this guide
 11. **Compare it** with UptimeRobot, StatusCake, and Heartbeat — and know when self-hosting wins.
 
 Your next step is simple: `docker compose up -d`, add your blog, your API, and your home server, and set up Telegram or Ntfy notifications. Then go get some sleep — Uptime Kuma will watch the lights for you. If you found this useful, you might also like our [Docker Compose tutorial](/en/article/docker-compose-tutorial/)) and [Cloudflare Tunnel guide](/en/article/cloudflare-tunnel-tutorial/)). Happy monitoring! 📡
+
+---
+
+## Resources
+
+- [@BotFather](https://t.me/BotFather)
+- [Ntfy](https://ntfy.sh)

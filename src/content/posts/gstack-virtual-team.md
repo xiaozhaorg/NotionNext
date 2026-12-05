@@ -83,7 +83,7 @@ Use /browse from gstack for all web browsing. Never use mcp__claude-in-chrome__*
 
 **Windows 用户得多留个心眼。** Windows 11 开着 Smart App Control 时，gstack 编译出来的二进制会被拒绝启动，Git Bash 里报 `Permission denied`——因为这些二进制在本机编译、没签名（官方 issue #2595）。要么在 WSL 里跑，要么把 Smart App Control 关掉。另外 Windows 上除了 Bun 还得装 Node.js——Bun 在 Windows 有个已知的 Playwright 管道传输 bug。原生的 `/cso`（安全审计）还需要 PowerShell 7 和 VS2022 C++ 桌面开发工作负载，缺了就用不了，不过 setup 会正常完成，并明确告诉你哪个技能不可用。macOS 和 Linux 是完整支持。
 
-## 什么时候别用
+## 什么时候别用？
 
 如果你只是偶尔让 AI 写个小工具，这套仪式感确实过重，没必要。如果你在维护要上线的东西，`/review` + `/qa` + `/ship` 这三步值得单独试试，不用整套上。
 

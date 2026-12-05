@@ -32,7 +32,7 @@ It aggregates hundreds of mainstream large models and provides a unified API end
 - Register with just a QQ mailbox—zero barriers to entry
 - Multiple ways to earn credits: signup bonus, daily check-in, referral rewards, and paid monthly plans
 
-## How to Claim the 7000 Credits (Detailed Tutorial)
+## How to Claim the 7000 Credits (Detailed Tutorial)?
 
 Shawn AI offers four ways to earn credits, and combining them lets you rack up quite a lot.
 

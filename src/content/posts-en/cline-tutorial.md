@@ -12,7 +12,7 @@ coverAlt: "Two developers at a laptop, one pointing at the screen"
 
 In the [Claude Code hands-on guide](/en/article/claude-code-tutorial/)), I mentioned that budget-sensitive developers who require on-prem data can choose Cline. This post covers it in depth.
 
-## What Is Cline
+## What Is Cline?
 
 Cline is the most famous **open-source AI coding agent** in the VS Code / Cursor ecosystem, positioned almost identically to Claude Code: you describe the goal, and it autonomously reads code, modifies files, and runs terminal commands — with every action subject to your approval.
 
@@ -22,7 +22,7 @@ The three biggest differences from Claude Code:
 - **Model freedom**: no lock-in to Anthropic — any OpenAI-compatible endpoint works
 - **Data control**: wherever you point the model, your code goes there — that's the key to keeping data on-prem
 
-## Why It's Worth Using
+## Why It's Worth Using?
 
 1. **Near-zero cost**: free with a local model, or pennies per conversation with a domestic API
 2. **Data stays in-country**: code never touches overseas services — ideal for enterprises, government, finance, and other sensitive environments

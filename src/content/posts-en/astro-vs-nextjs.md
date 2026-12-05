@@ -75,7 +75,7 @@ Its npm download count is more than 10x that of Astro, with a rich supply of thi
 
 ---
 
-## When to Choose Each Framework
+## When to Choose Each Framework?
 
 ### Choose Astro if...
 
@@ -93,7 +93,7 @@ Its npm download count is more than 10x that of Astro, with a rich supply of thi
 
 ---
 
-## What's New in 2026
+## What's New in 2026?
 
 Astro 5.0 introduced Server Islands and improved i18n routing, making dynamic content handling more flexible.
 

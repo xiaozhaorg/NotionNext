@@ -277,3 +277,10 @@ Nor is it a rescue. The underlying logic of AI citation is "your content is more
 ---
 
 **Related reading**: this extends the site's SEO series — see [Astro bilingual site SEO pitfalls](/en/article/astro-seo-pitfalls/) for traditional search optimization. To run the site itself on a free tier, see [building a navigation site on Cloudflare Pages](/en/article/cloudflare-navigation-site/), and for acceleration in China, [Cloudflare China acceleration](/en/article/cloudflare-ip-optimization/).
+
+---
+
+## Resources
+
+- [llmstxt.org](https://llmstxt.org/)
+- [Rich Results Test](https://search.google.com/test/rich-results)

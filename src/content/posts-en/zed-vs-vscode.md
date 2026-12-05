@@ -10,11 +10,13 @@ coverAlt: "Color-highlighted program source code in a dark-themed code editor"
 zhSlug: "zed-vs-vscode"
 ---
 
-Zed is a next-generation code editor released in 2024, built by the original team behind the Atom editor.
+Does VS Code feel sluggish on big projects? Does your fan spin up just opening a repo?
 
-It's written in Rust and is all about extreme performance plus native, real-time multiplayer collaboration.
+Zed is rewritten in Rust and promises raw speed plus native collaboration. How much faster is it really — and is it worth switching?
 
-After nearly two years of iteration, by 2026 Zed has become a rising star that the developer community is paying close attention to.
+Here is my hands-on take.
+
+Built by the original Atom team and rewritten in Rust, Zed is all about raw speed and native collaboration. Here is my hands-on take on whether it can really replace VS Code.
 
 This article is a deep, hands-on review of Zed's features, looking at whether it can really replace VS Code.
 

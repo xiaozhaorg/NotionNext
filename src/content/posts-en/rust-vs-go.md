@@ -86,7 +86,7 @@ For large projects, Rust's type system and module design do a better job of keep
 
 ---
 
-## What's New in 2026
+## What's New in 2026?
 
 Go 1.24 introduces further generics optimizations and toolchain improvements, shaving about 15% off compile times.
 

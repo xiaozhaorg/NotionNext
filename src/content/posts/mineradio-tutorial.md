@@ -147,3 +147,10 @@ GitHub 上还有一个二改版本，没有登录界面，直接导入本地音�
 
 - **官方版本 GitHub**：[github.com/XxHuberrr/Mineradio](https://github.com/XxHuberrr/Mineradio)
 - **本地版本 GitHub**：[github.com/oirge/Mineradio](https://github.com/oirge/Mineradio)
+
+---
+
+## 资源汇总
+
+- [github.com/XxHuberrr/Mineradio](https://github.com/XxHuberrr/Mineradio)
+- [github.com/oirge/Mineradio](https://github.com/oirge/Mineradio)

@@ -15,11 +15,15 @@ coverAlt: "客厅电视屏幕上播放电影的温馨场景"
 enSlug: "jellyfin-media-server"
 ---
 
+受够了 Plex 的功能墙、Emby 的付费解锁？想搭个自己的影音库，又怕转码配置太复杂？
+
+这篇讲清 Jellyfin 怎么用 Docker 搭起来、元数据怎么刮削、硬件转码怎么配，一次搞定全家观影。
+
 Jellyfin 是完全免费开源的媒体服务器，是 Plex 和 Emby 的最佳替代品。没有账号要求、没有功能墙、没有广告，转码和多平台客户端全都有。
 
 这篇从部署讲到硬件转码调优——那是 Jellyfin 体验的分水岭。
 
-## 为什么选 Jellyfin 而不是 Plex
+## 为什么选 Jellyfin 而不是 Plex？
 
 Plex 免费版在 2025 年的涨价和远程播放收费，把大量用户推到了 Jellyfin：
 

@@ -16,7 +16,7 @@ zhSlug: "bitwarden-self-host"
 
 Vaultwarden, self-hosted, is completely free — and your data stays fully under your control.
 
-## Why Choose Vaultwarden
+## Why Choose Vaultwarden?
 
 - Completely free and open source
 - Compatible with Bitwarden clients
