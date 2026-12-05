@@ -32,5 +32,8 @@ Thumbs.db
 # AI 生成封面的中间源图（成品 webp 在 public/images/*-real.webp）
 public/images/_ai/
 
+# browser automation scratch
+.playwright-cli/
+
 # agent workspace (platform-internal memory, not project content)
 .workbuddy/

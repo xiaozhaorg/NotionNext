@@ -698,5 +698,13 @@
   "freebie-radar-en": {
     "headline": "All the Freebies, One Page",
     "subhead": "Refreshed every 30 min · 26 categories"
+  },
+  "tailscale-connected-cant-reach-lan": {
+    "headline": "连上了，却进不去局域网",
+    "subhead": "Tailscale 已连接但访问不了 NAS？一次讲透"
+  },
+  "tailscale-connected-cant-reach-lan-en": {
+    "headline": "Connected, But LAN Is Dead",
+    "subhead": "Why Tailscale can't reach your NAS, and the fix"
   }
 }
