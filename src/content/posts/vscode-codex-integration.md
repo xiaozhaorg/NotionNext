@@ -1,7 +1,7 @@
 ---
-title: ⚡ VS Code + OpenAI Codex 深度集成：开启 AI 结对编程新时代
+title: VS Code 怎么装 Codex？从安装到第一个任务，一次讲清
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: 详细介绍 VS Code 深度集成 OpenAI Codex 的完整流程，从扩展安装到 AI 结对编程实战，包含代码补全、重构建议、自然语言生成代码等核心用法。
+description: 在 VS Code 里用 OpenAI Codex，让 AI 理解整个项目、跨文件改代码。这篇讲清官方扩展怎么装、两种登录方式怎么选、第一个任务怎么跑，以及必须懂的模式和审批机制。
 author: 小吒
 tags:
   - AI
@@ -15,207 +15,107 @@ enSlug: "vscode-codex-integration"
 
 Copilot 只会补全单行，改个跨文件的需求还得自己一个个打开贴？
 
-想在 VS Code 里直接说一句话，让 AI 理解整个项目、自己动手改多个文件？
+想在 VS Code 里说一句话，让 AI 读懂整个项目、自己动手改多个文件？
 
-**VS Code + OpenAI Codex** 的深度集成就是干这个的——整库上下文、多文件协同、自然语言驱动任务。这篇手把手把它配起来，从安装、认证到实战用法，顺带说清成本和它跟同类工具的差别。
+**VS Code + Codex** 就是干这个的。这篇只解决一个问题：怎么把它装起来、跑通第一个任务。顺带说清两个容易踩坑的地方——登录方式和审批机制。
 
-## 一、为什么是 VS Code + Codex？
+## 一、先搞清楚：Codex 是什么？
 
-市面上 AI 编程工具有很多（本博客之前评测过 AtomCode、MonkeyCode、讯飞星辰等），但 Codex 集成方案有几个独特优势：
+Codex 是 OpenAI 的编程智能体，有桌面 App、CLI 和 IDE 扩展几种形态。VS Code 里用的是 **IDE 扩展**，它能读你的项目、改文件、跑命令，然后把改动以 diff 形式给你审。
 
-- **VS Code 原生集成**：不用切换 IDE，扩展市场一键安装
-- **整库上下文理解**：能感知整个项目结构，建议更精准
-- **Agentic 模式**：可以自主完成多步骤任务，比如「重构这个模块的错误处理」
-- **多模型支持**：除了 OpenAI 自家模型，还支持接入 Claude、Gemini 等
-- **免费额度慷慨**：OpenAI 账号每月有免费调用额度，个人开发足够用
+和传统补全工具的核心区别：
 
-## 二、要先准备什么？
+- **整库上下文**：能感知项目结构，不只是当前文件
+- **Agent 模式**：能自主跑多步骤任务，比如"把某个模块的错误处理重构一遍"
+- **改动可审**：每一步变更你都能看到、批准或拒绝
 
-### 1. 安装 VS Code
+## 二、扩展怎么装？
 
-确保使用 **1.95 或以上版本**，旧版本可能不支持最新的 Codex 扩展 API。去 [官网](https://code.visualstudio.com/) 下载最新版即可。
+只装 **OpenAI 官方发布**的那个扩展，避免装到名字相近的第三方插件。
 
-### 2. 准备 OpenAI 账号
+1. 打开 VS Code，按 `Ctrl+Shift+X`（macOS 是 `Cmd+Shift+X`）进入扩展市场
+2. 搜索 `Codex`
+3. 核对发布者是 **OpenAI**，点击安装
+4. 装好后左侧活动栏出现 Codex 入口，点开它
 
-Codex 集成需要一个 OpenAI 账号（API Key 或 ChatGPT Plus 订阅均可）：
+⚠️ 扩展的标识可能随版本调整，别只凭名字判断——**认发布者是 OpenAI 最稳**。入口以 [Codex 官方文档](https://developers.openai.com/codex) 为准。
 
-- **API 方式**：在 [platform.openai.com](https://platform.openai.com/api-keys) 创建 API Key，按调用量付费
-- **Plus 订阅**：ChatGPT Plus 用户可直接登录使用，无需 API Key
-
-### 3. 网络环境
-
-OpenAI API 国内无法直连，需要配置代理。可以在 VS Code 设置中配置 `http.proxy`，或者用系统全局代理。
-
-## 三、扩展怎么装？
-
-### 方式一：扩展市场搜索（推荐）
-
-1. 打开 VS Code
-2. 按 `Ctrl+Shift+X` 打开扩展市场
-3. 搜索 `Codex - OpenAI's coding agent`
-4. 找到发布者为 `openai` 的官方扩展，点击 **Install**
-
-### 方式二：命令行安装
+如果你更习惯终端，也可以装 CLI：
 
 ```bash
-code --install-extension openai.codex
+npm install -g @openai/codex
+codex --version
 ```
 
-安装完成后，左侧活动栏会出现 Codex 图标，按 `Ctrl+Shift+P` 输入 `Codex` 可以看到所有可用命令。
+CLI 和 IDE 扩展会共享登录状态，在一个入口退出，另一个下次可能也要重新登录。
 
-## 四、认证怎么配？
+## 三、两种登录方式怎么选？
 
-### 1. API Key 方式
+Codex 支持两种 OpenAI 登录，选哪个取决于你怎么付费：
 
-按 `Ctrl+Shift+P`，输入 `Codex: Sign In`，选择 API Key，粘贴你的 OpenAI API Key。
+| 方式 | 适合谁 | 计费 |
+|---|---|---|
+| **ChatGPT 账号** | 已有 Plus / Pro / Business / Edu / Enterprise 订阅 | 用订阅内的 Codex 额度 |
+| **API Key** | 团队统一计费、或企业网络走不了账号授权 | 按 [API 用量](https://platform.openai.com/api-keys) 付费 |
 
-或者编辑 `settings.json` 手动配置：
+✅ 大多数人直接用 ChatGPT 账号登录最快：点 `Sign in with ChatGPT`，浏览器完成授权后回到编辑器即可。
 
-```json
-{
-  "codex.apiKey": "sk-your-openai-key",
-  "codex.model": "gpt-5-codex"
-}
-```
+⚠️ 两种凭证不通用：API Key、第三方兼容 API 和 ChatGPT 登录不是一回事。用第三方模型服务要另外配置 Provider 和 Base URL，不要把 Key 写进项目源码。
 
-### 2. ChatGPT 账号登录
+**登录卡住怎么办**：命令面板执行 `Developer: Reload Window`；浏览器授权成功但编辑器还没登录，退出重登一次，检查有没有弹窗拦截。
 
-选择 **Sign in with ChatGPT**，浏览器会跳转到 OpenAI 授权页面，登录后自动回调 VS Code 完成绑定。
+## 四、跑通第一个任务
 
-### 3. 模型选择建议
+按这个顺序来，别一上来就丢大任务：
 
-2026 年 7 月可用的主要模型：
+**步骤 A：打开完整项目文件夹** → 别只开单个文件，Codex 需要项目上下文
 
-| 模型 | 适用场景 | 速度 | 成本 |
-|------|----------|------|------|
-| `gpt-5-codex` | 代码生成、重构、调试 | 中等 | 中 |
-| `gpt-5.6` | 复杂推理、架构设计 | 慢 | 高 |
-| `gpt-5-mini` | 简单补全、快速回答 | 快 | 低 |
-| `o4-codex` | 多步骤 Agent 任务 | 慢 | 高 |
+↓
 
-日常推荐 `gpt-5-codex`，性价比最高。
+**步骤 B：先问，不改** → 打开 Codex 面板，输入"帮我分析一下这个项目的结构"或"登录功能在哪实现的"。先确认它能读懂你的项目
 
-## 五、实际怎么用？
+↓
 
-### 用法 1：智能代码补全
+**步骤 C：给一个明确的小任务** → 比如"检查当前选中的分页代码：第一页正常、第二页重复，先找出排序和分页条件，说明原因，再做最小范围修复"
 
-写代码时，Codex 会根据上下文实时给出补全建议。按 `Tab` 接受，`Esc` 拒绝。更强大的功能是**多行补全**——它能根据函数签名和注释，一次性生成整个函数体。
+↓
 
-### 用法 2：自然语言生成代码
+**步骤 D：看 diff、看验证** → 改动会以 diff 展示，写清楚哪些验证成功、哪些没跑。**别把一句"已完成"当成测试全过**
 
-按 `Ctrl+I` 唤出 Inline Chat，用自然语言描述需求。Codex 会直接在编辑器中给出 diff，按 `Tab` 接受修改。
+↓
 
-### 用法 3：Agent 模式（最强能力）
+**步骤 E：确认保留还是回退** → 任务前后各做一次 Git checkpoint，出问题能直接退回去
 
-点击左侧 Codex 图标打开面板，切换到 Agent 模式，可以下达复杂任务。比如：
+## 五、必须懂的三件事：模式、沙箱、审批
 
-> 「把 src/api/ 目录下所有的 fetch 调用改成 axios，并补上 TypeScript 类型」
+Codex 好不好用，关键在把它变得可控：
 
-Codex 会：
+- **模式**：`Chat` 只讨论规划、不动文件；`Agent`（默认）在工作目录内读改写、跑命令；`Agent (Full Access)` 权限更大，慎用
+- **沙箱**：命令在隔离环境里执行，降低误操作影响
+- **审批**：访问工作区外的路径或网络通常需要你确认。**它列出要改的文件时，逐个 review 再批准**
 
-- 扫描整个 `src/api/` 目录
-- 分析现有代码和后端 schema
-- 逐文件修改并应用类型
-- 运行 `tsc` 验证类型
-- 提交修改 diff 供你 review
+⚠️ 如果 Agent 改了不该改的文件，先别急着重来——看它的文件列表，在工作区设置里限制访问范围。
 
-这种多步骤、跨文件的自主任务能力，是它区别于传统补全工具的核心。
-
-### 用法 4：代码审查与重构
-
-选中一段代码，右键选择 **Codex: Review Code**，它会从以下维度给出建议：
-
-- 潜在 bug 和边界情况
-- 性能优化点
-- 代码风格改进
-- 安全漏洞检查
-
-### 用法 5：终端命令生成
-
-在 VS Code 终端中按 `Ctrl+I`，描述你想做的事情。Codex 会生成对应的 shell 命令，确认后自动执行。
-
-## 六、提升效果的 5 个技巧
-
-### 技巧 1：写好 `.codexignore`
-
-类似 `.gitignore`，让 Codex 忽略不需要分析的文件（如 `node_modules`、`dist`、`*.lock`），能显著提升响应速度和准确度。
-
-```
-node_modules/
-dist/
-*.lock
-.env
-```
-
-### 技巧 2：用 `CODEX.md` 提供项目上下文
-
-在项目根目录创建 `CODEX.md`，描述项目架构、技术栈、编码规范。Codex 在每次对话时会自动读取这个文件，建议会更贴合项目实际。
-
-### 技巧 3：善用 `@` 引用
-
-在对话中用 `@` 引用具体文件、符号或选区，让 Codex 更精准地定位上下文。
-
-### 技巧 4：分阶段下达复杂任务
-
-不要一次让它做太多，分阶段执行效果更好。比如先让它「扫描项目结构」，再让它「重构某个模块」。
-
-### 技巧 5：配置快捷键
-
-打开 `keybindings.json`，自定义常用命令：
-
-```json
-[
-  {
-    "key": "cmd+shift+c",
-    "command": "codex.startAgent"
-  }
-]
-```
-
-## 七、怎么控制成本？
-
-Codex 调用 OpenAI API 是按 token 计费的，使用不当可能产生不少费用：
-
-- **设置月度预算上限**：在 OpenAI 后台设置 `Monthly spending limit`
-- **优先用 `gpt-5-mini`**：处理简单任务，复杂任务再用 `gpt-5-codex`
-- **关闭不必要的自动调用**：在设置中关掉 `codex.autoSuggest`，改为手动触发
-- **监控使用量**：在 OpenAI Dashboard 实时查看 token 消耗
-- **用 ChatGPT Plus 订阅替代 API**：重度用户 Plus 订阅更划算
-
-## 八、和同类工具比怎么样？
+## 六、和同类工具比怎么样？
 
 | 工具 | 优势 | 劣势 |
-|------|------|------|
-| **VS Code + Codex** | 原生集成、Agent 能力强 | 国内需代理 |
-| GitHub Copilot | 生态成熟、稳定 | Agent 能力弱 |
-| Cursor | 多模型支持好 | 需切换 IDE、订阅贵 |
-| AtomCode | 终端友好 | 不支持图形界面 |
+|---|---|---|
+| **VS Code + Codex** | 不换编辑器、Agent 能力强、改动可审 | 国内登录需网络条件 |
+| GitHub Copilot | 生态成熟、稳定 | Agent 能力相对弱 |
+| Cursor | 多模型支持好 | 要换编辑器、订阅贵 |
 
-如果你已经在用 VS Code，Codex 集成是最低切换成本的 AI 编程升级方案。
+如果你已经在用 VS Code，Codex 扩展的切换成本最低。
 
-## 九、常见问题怎么解？
+## 总结
 
-### Q1：报错 `401 Unauthorized`？
+Codex 的价值不在写几行代码，而在**接管跨文件、多步骤的繁琐任务，把改动交给你审**。装官方扩展 → 选一种登录 → 先问后改 → 看 diff 确认，这套流程跑通就够了。
 
-API Key 失效或余额不足。登录 OpenAI 后台检查 Key 状态和账户余额。
+模型选哪个、快捷键怎么设，以你当前版本的面板和 [官方文档](https://developers.openai.com/codex) 为准——这些细节更新很快，记具体命令不如看实时文档。
 
-### Q2：响应特别慢？
-
-可能是代理不稳定，或者选择了 `o4-codex` 这种慢模型。切换到 `gpt-5-mini` 试试。
-
-### Q3：Agent 模式修改了不该改的文件？
-
-在执行任务前，Codex 会显示将要修改的文件列表，仔细 review 后再批准执行。也可以在工作区设置中限制 Codex 的访问范围。
-
-## 十、总结
-
-VS Code + OpenAI Codex 的深度集成，标志着 AI 编程从「补全工具」正式迈入「结对编程伙伴」时代。它最大的价值不在于写几行代码，而在于接管那些重复、繁琐、跨文件的开发任务，让你专注于架构设计和业务逻辑。
-
-如果你还没试过，强烈建议花一个下午配置体验一下。一旦用顺了，你会发现再也回不去了。
-
----
+你在用 Codex 跑什么任务？评论区聊聊。
 
 ## 资源汇总
 
-- [官网](https://code.visualstudio.com/)
-- [platform.openai.com](https://platform.openai.com/api-keys)
+- [Codex 官方文档](https://developers.openai.com/codex)
+- [VS Code 官网](https://code.visualstudio.com/)
+- [OpenAI API Keys](https://platform.openai.com/api-keys)

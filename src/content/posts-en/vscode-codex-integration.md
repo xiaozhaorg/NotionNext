@@ -1,9 +1,9 @@
 ---
-title: "⚡ VS Code + OpenAI Codex Deep Integration: Ushering in a New Era of AI Pair Programming"
+title: "How to Install Codex in VS Code: From Setup to Your First Task"
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: "A complete walkthrough of deeply integrating OpenAI Codex into VS Code, from installing the extension to hands-on AI pair programming, covering code completion, refactoring suggestions, and generating code from natural language."
+description: "Use OpenAI Codex inside VS Code to let AI read your whole project and edit across files. This guide covers installing the official extension, choosing a sign-in method, running your first task, and the mode/approval mechanics you need to know."
 author: "Xiaozha"
-tags: ["AI", "AI Coding", "Development Tools", "Tutorial"]
+tags: ["AI", "Tutorial"]
 draft: false
 ogImage: "/images/vscode-codex-integration-en-real.webp"
 coverAlt: "Close-up of a glowing AI chip and circuit board, symbolizing the computing power behind large language models"
@@ -12,179 +12,107 @@ zhSlug: "vscode-codex-integration"
 
 Copilot only completes a single line — change something spanning several files and you still open and paste each one yourself?
 
-Want to say one sentence in VS Code and have the AI understand the whole project and edit multiple files on its own?
+Want to say one sentence in VS Code and have the AI read the whole project and edit multiple files on its own?
 
-The deep **VS Code + OpenAI Codex** integration does exactly that: whole-repo context, multi-file collaboration, natural-language tasks. This walkthrough sets it up from install and auth to real use — plus cost, and how it stacks up against similar tools.
+**VS Code + Codex** does exactly that. This guide answers one question: how do you install it and run your first task? It also covers two easy-to-miss details — sign-in methods and approval mechanics.
 
-## Why VS Code + Codex?
+## 1. First, What Is Codex?
 
-There are plenty of AI coding tools on the market (this blog has previously reviewed AtomCode, MonkeyCode, iFlytek Spark, and others), but the Codex integration offers several unique advantages:
+Codex is OpenAI's coding agent, available as a desktop app, a CLI, and an IDE extension. In VS Code you use the **IDE extension**: it reads your project, edits files, runs commands, and presents changes as a diff for you to review.
 
-- **Native VS Code integration:** No need to switch IDEs — install it from the extension marketplace with one click.
-- **Whole-repository context:** It can sense the entire project structure, so its suggestions are far more accurate.
-- **Agentic mode:** It can autonomously complete multi-step tasks, such as "refactor the error handling in this module."
-- **Multi-model support:** Beyond OpenAI's own models, you can also connect Claude, Gemini, and others.
-- **Generous free tier:** OpenAI accounts come with a monthly free allowance that's more than enough for individual developers.
+The core difference from a traditional completion tool:
 
-## What Do You Need First?
+- **Whole-repo context:** it senses the project structure, not just the open file
+- **Agent mode:** it can run multi-step tasks on its own, like "refactor this module's error handling"
+- **Reviewable changes:** you see every change and can approve or reject it
 
-### 1. Install VS Code
-Make sure you're on version 1.95 or later — older versions may not support the latest Codex extension API.
+## 2. How to Install the Extension
 
-Just grab the latest build from the [official site](https://code.visualstudio.com/).
+Install **only the extension published by OpenAI** — avoid similarly named third-party plugins.
 
-### 2. Set up an OpenAI account
-The Codex integration requires an OpenAI account (either an API Key or a ChatGPT Plus subscription):
+1. Open VS Code and press `Ctrl+Shift+X` (`Cmd+Shift+X` on macOS) for Extensions
+2. Search for `Codex`
+3. Check the publisher is **OpenAI**, then click Install
+4. Once installed, a Codex entry appears in the left activity bar — open it
 
-- **API Key:** Create one at [platform.openai.com](https://platform.openai.com/api-keys) and pay per usage.
-- **Plus subscription:** ChatGPT Plus users can sign in and use it directly — no API Key needed.
+⚠️ The extension's identifier can change between versions, so don't judge by name alone — **verify the publisher is OpenAI**. The current entry point is in the [official Codex docs](https://developers.openai.com/codex).
 
-### 3. Network setup
-The OpenAI API can't be reached directly from mainland China, so you'll need to configure a proxy.
+If you prefer the terminal, you can install the CLI too:
 
-You can set `http.proxy` in VS Code settings, or simply use a system-wide proxy.
+```bash
+npm install -g @openai/codex
+codex --version
+```
 
-## How Do You Install the Extension?
+The CLI and IDE extension share sign-in state — signing out of one may require signing in again in the other.
 
-### Method 1: Search the marketplace (recommended)
-- Open VS Code.
-- Press `Ctrl+Shift+X` to open the Extensions view.
-- Search for `Codex - OpenAI's coding agent`.
-- Find the official extension published by `openai` and click **Install**.
+## 3. Which Sign-In Method Should You Use?
 
-### Method 2: Install via the command line
-Once installed, a Codex icon will appear in the left activity bar. Press `Ctrl+Shift+P` and type `Codex` to see all the available commands.
+Codex supports two OpenAI sign-in methods. Which one you pick depends on how you pay:
 
-## How Do You Configure Auth?
+| Method | Good for | Billing |
+| --- | --- | --- |
+| **ChatGPT account** | Existing Plus / Pro / Business / Edu / Enterprise subscribers | Uses the Codex allowance in your plan |
+| **API Key** | Teams with centralized billing, or corporate networks that block account auth | Pay per [API usage](https://platform.openai.com/api-keys) |
 
-### 1. API Key
-Press `Ctrl+Shift+P`, run `Codex: Sign In`, choose **API Key**, and paste your OpenAI API Key:
+✅ Most people should just sign in with ChatGPT: click `Sign in with ChatGPT`, complete authorization in the browser, and return to the editor.
 
-Alternatively, edit `settings.json` to configure it manually.
+⚠️ The credentials aren't interchangeable: an API Key, a third-party compatible API, and ChatGPT sign-in are different things. Using a third-party model provider needs its own Provider and Base URL setup — don't paste your Key into project source.
 
-### 2. Sign in with ChatGPT
-Choose **Sign in with ChatGPT**; the browser will open OpenAI's authorization page. After you sign in, it automatically redirects back to VS Code to complete the binding.
+**Sign-in stuck?** Run `Developer: Reload Window` from the command palette. If browser auth succeeded but the editor still shows signed out, sign out and back in once, and check for blocked pop-ups.
 
-### 3. Model recommendations
-The main models available as of July 2026:
+## 4. Run Your First Task
 
-| Model | Best for | Speed | Cost |
-|---|---|---|---|
-| `gpt-5-codex` | Code generation, refactoring, debugging | Medium | Medium |
-| `gpt-5.6` | Complex reasoning, architecture design | Slow | High |
-| `gpt-5-mini` | Simple completion, quick answers | Fast | Low |
-| `o4-codex` | Multi-step Agent tasks | Slow | High |
+Follow this order — don't throw a big task at it immediately:
 
-For daily use, `gpt-5-codex` offers the best value for money.
+**Step A: Open the full project folder** — not a single file. Codex needs project context.
 
-## How Do You Use It in Practice?
+↓
 
-### Use case 1: Smart code completion
-While you're typing, Codex gives real-time completion suggestions based on the surrounding context.
+**Step B: Ask first, don't edit** — open the Codex panel and type "analyze this project's structure" or "where is login implemented." Confirm it can read your project first.
 
-Press `Tab` to accept, `Esc` to reject.
+↓
 
-Even more powerful is multi-line completion — it can generate an entire function body from the function signature and comments in one go.
+**Step C: Give one clear, small task** — e.g. "check the selected pagination code: page 1 works, page 2 has duplicates. Find the sort and pagination conditions, explain the cause, then make the smallest fix."
 
-### Use case 2: Generate code from natural language
-Press `Ctrl+I` to bring up Inline Chat and describe what you need in plain language:
+↓
 
-Codex will show the diff right in the editor; press `Tab` to accept the changes.
+**Step D: Review the diff and the verification** — changes appear as a diff. Check which verifications passed and which didn't run. **Don't treat "done" as "all tests passed."**
 
-### Use case 3: Agent mode (the most powerful feature)
-Click the Codex icon on the left to open the panel, switch to Agent mode, and hand it complex tasks:
+↓
 
-Codex will:
-- Scan the entire `src/api/` directory.
-- Analyze the existing code and the backend schema.
-- Modify files one by one and apply types.
-- Run `tsc` to verify the types.
-- Present the resulting diff for you to review.
+**Step E: Keep or revert** — make a Git checkpoint before and after the task so you can roll back if needed.
 
-This multi-step, cross-file autonomous capability is what sets it apart from traditional completion tools.
+## 5. Three Things You Must Understand: Modes, Sandbox, Approval
 
-### Use case 4: Code review and refactoring
-Select a block of code, right-click, and choose **Codex: Review Code**. It will offer suggestions across these dimensions:
-- Potential bugs and edge cases
-- Performance optimization opportunities
-- Code style improvements
-- Security vulnerability checks
+Whether Codex works well for you comes down to keeping it controllable:
 
-### Use case 5: Terminal command generation
-Press `Ctrl+I` in the VS Code terminal and describe what you want to do:
+- **Modes:** `Chat` discusses and plans without touching files; `Agent` (default) reads, edits, and runs commands within the working directory; `Agent (Full Access)` has broader permissions — use with care
+- **Sandbox:** commands run in an isolated environment, limiting the blast radius of mistakes
+- **Approval:** access outside the workspace or to the network usually needs your confirmation. **When it lists the files it will modify, review each one before approving**
 
-Codex will generate the corresponding shell command and execute it automatically after you confirm.
+⚠️ If Agent changed a file it shouldn't have, don't start over in a panic — check its file list and restrict the access scope in workspace settings.
 
-## What Are 5 Tips to Get More Out of It?
-
-### Tip 1: Write a good `.codexignore`
-Similar to `.gitignore`, this lets Codex skip files it doesn't need to analyze (such as `node_modules`, `dist`, and `*.lock`), noticeably improving response speed and accuracy.
-
-### Tip 2: Use `CODEX.md` to provide project context
-Create a `CODEX.md` at the project root describing the project architecture, tech stack, and coding conventions:
-
-Codex reads this file automatically at the start of every conversation, so its suggestions align more closely with your project's reality.
-
-### Tip 3: Make good use of `@` references
-In a conversation, use `@` to reference specific files, symbols, or selections.
-
-### Tip 4: Break complex tasks into stages
-Don't ask it to do too much at once — executing in phases yields better results.
-
-### Tip 5: Configure keyboard shortcuts
-Open `keybindings.json` to customize your most-used commands.
-
-## How Do You Control Costs?
-Codex bills against the OpenAI API by token, so careless usage can rack up real costs:
-
-- **Set a monthly budget cap:** Set a `Monthly spending limit` in the OpenAI dashboard.
-- **Prefer `gpt-5-mini` for simple tasks**, and reserve `gpt-5-codex` for complex ones.
-- **Turn off unnecessary auto-invocations:** Disable `codex.autoSuggest` in settings and trigger it manually instead.
-- **Monitor your usage:** Track token consumption in real time on the OpenAI Dashboard.
-- **Consider a ChatGPT Plus subscription instead of the API:** For heavy users, the Plus plan is more cost-effective.
-
-## How Does It Compare to Similar Tools?
+## 6. How Does It Compare?
 
 | Tool | Strengths | Weaknesses |
-|---|---|---|
-| **VS Code + Codex** | Native integration, strong Agent capabilities | Requires a proxy in mainland China |
-| GitHub Copilot | Mature ecosystem, stable | Weak Agent capabilities |
-| Cursor | Great multi-model support | Requires switching IDEs, pricey subscription |
-| AtomCode | Terminal-friendly | No GUI support |
+| --- | --- | --- |
+| **VS Code + Codex** | No IDE switch, strong Agent, reviewable changes | Sign-in needs network access in mainland China |
+| GitHub Copilot | Mature, stable | Weaker Agent capability |
+| Cursor | Good multi-model support | Requires switching IDEs, pricey subscription |
 
-If you're already using VS Code, the Codex integration is the AI coding upgrade with the lowest switching cost.
+If you already use VS Code, the Codex extension has the lowest switching cost.
 
-## FAQ
+## Summary
 
-### Q1: Getting a `401 Unauthorized` error?
-Your API Key is invalid or your balance is insufficient.
+Codex's value isn't writing a few lines of code — it's **taking over cross-file, multi-step grunt work and handing the changes back for you to review**. Install the official extension → pick a sign-in method → ask before editing → review the diff. That's the whole workflow.
 
-Sign in to the OpenAI dashboard to check the key's status and your account balance.
+Which model to use or how to map shortcuts changes fast — trust the panel in your current version and the [official docs](https://developers.openai.com/codex) rather than memorizing specific commands.
 
-### Q2: Responses are extremely slow?
-Your proxy may be unstable, or you may have picked a slow model like `o4-codex`.
-
-Try switching to `gpt-5-mini`.
-
-### Q3: Agent mode modified files it shouldn't have?
-Before executing a task, Codex shows the list of files it's about to modify — review it carefully before approving.
-
-You can also restrict Codex's access scope in your workspace settings.
-
-## Conclusion
-The deep integration of VS Code and OpenAI Codex marks the moment AI programming officially moves from being a "completion tool" to a genuine "pair programming partner."
-
-Its greatest value isn't in writing a few lines of code, but in taking over the repetitive, tedious, cross-file tasks so you can focus on architecture design and business logic.
-
-If you haven't tried it yet, I strongly suggest spending an afternoon setting it up and experiencing it for yourself.
-
-Once you get used to it, you'll find there's no going back.
-
-Xiaozha's blog (小吒の博客) will keep sharing deep-dive tips on AI coding tools, including how to build an automated development pipeline with Codex + MCP — stay tuned.
-
----
+What tasks are you running through Codex? Share in the comments.
 
 ## Resources
 
-- [official site](https://code.visualstudio.com/)
-- [platform.openai.com](https://platform.openai.com/api-keys)
+- [Official Codex docs](https://developers.openai.com/codex)
+- [VS Code website](https://code.visualstudio.com/)
+- [OpenAI API Keys](https://platform.openai.com/api-keys)
