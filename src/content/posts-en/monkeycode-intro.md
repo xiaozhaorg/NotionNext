@@ -1,7 +1,7 @@
 ---
-title: "I Built a Whole Project with MonkeyCode — and the Experience Was Unreal"
+title: "What Is MonkeyCode? A Browser-Based Cloud Dev Environment — and Who It's For"
 pubDatetime: "2026-07-06T00:00:00.000Z"
-description: "Code right in your browser and let AI build the entire project — MonkeyCode has completely redefined how I develop."
+description: "MonkeyCode is an open-source enterprise AI development platform from Chaitin — a browser-based cloud dev environment with private deployment and Chinese models. Here's what it does and how it differs from Cursor."
 author: "Xiaozha"
 tags: ["AI", "AI Coding", "Development Tools"]
 draft: false
@@ -10,124 +10,75 @@ coverAlt: "Abstract AI concept art in blue-purple gradient lighting"
 zhSlug: "monkeycode-intro"
 ---
 
-Last week, I had a spur-of-the-moment idea for a small personal project — but I really didn't want to deal with setting up a local dev environment. Node.js versions, dependency conflicts, port collisions... just thinking about it gave me a headache.
+Want to validate an idea, but the local environment gets in the way first — Node versions, dependency conflicts, port collisions? The setup eats your momentum before you write a line.
 
-That's when I heard about MonkeyCode, a cloud development tool that claims you can "write code right in your browser."
+**MonkeyCode** moves the environment to the cloud: open a browser and you have a ready-configured dev environment. Compiling, testing, and previewing all run on a server; nothing needs installing locally.
 
-I signed up just to give it a try — and that one try ended up completely changing how I think about dev tools.
+This guide answers one question: **what is it, and how does it differ from tools like Cursor?**
 
-## No Setup, Ready in Seconds
+## 1. What Is MonkeyCode?
 
-The moment I opened MonkeyCode, I was a little surprised. The interface is clean and uncluttered: a file tree on the left, a code editor in the center, and a terminal plus preview window on the right.
+An **open-source enterprise AI development platform** from Chaitin. Its core idea is to move the whole "requirements → development → review" chain into a browser-based cloud environment.
 
-The best part? The entire environment was already configured.
+Verifiable facts:
 
-- Node.js? Installed.
-- npm / yarn / pnpm? All available.
-- Templates for common frameworks? One click.
-- Dev server? Starts automatically.
+- **Open source**: core code on [GitHub](https://github.com/chaitin/MonkeyCode), under AGPL-3.0
+- **Cloud environment**: each task runs on a real server; compiling, testing, and previewing happen in the cloud
+- **Built-in models**: GLM, Kimi, MiniMax, Qwen, DeepSeek and others, switchable by task
+- **Private deployment**: can run standalone inside a corporate network, with data staying local
 
-All I had to do was click "New Project," pick a template, and a few seconds later I was writing code.
+## 2. How Is It Different from Cursor or Claude Code?
 
-It felt like walking into an office that's already been set up for you — desk, chair, everything in place, just waiting for you to sit down and get to work.
+These aren't the same category of tool. The difference is the **unit of work**:
 
-## An AI Assistant That Actually Writes Code
+| Dimension | MonkeyCode | Cursor / Claude Code |
+| --- | --- | --- |
+| Entry point | Browser / mobile | Local IDE / CLI |
+| Environment | Isolated cloud | Local machine |
+| Unit of work | Team-level tasks | Individual coding sessions |
+| Private deployment | ✅ | ❌ |
+| Open source | ✅ (AGPL-3.0) | ❌ |
+| Chinese models | ✅ built in | Requires your own setup |
 
-MonkeyCode's AI assistant is the most powerful one I've ever used.
+Put simply: **Cursor is an IDE for individuals writing code; MonkeyCode is a platform for teams running — and reviewing — development tasks with private deployment.** They're complementary, not either/or.
 
-At first I only asked it to generate simple code snippets — a form component, an API call function.
+## 3. The Specific Pain Points It Solves
 
-But I soon realized its capabilities go far beyond that:
+- **No environment setup**: register in a browser and create your first task — no client install, no Node/Python version juggling
+- **Consistent environments**: the team shares one cloud environment, so "it works on my machine" stops happening
+- **Mobile support**: deep iOS / Android support — hand a task to the agent on your commute
+- **Full-loop workflow**: from requirement breakdown and specs to code generation and PR review — not just "write code"
 
-**Scenario 1: Generating a complete page**
+One caveat: the cloud version currently has a free tier, but **quota and eligibility are launch-phase terms, not a permanent free promise**. Check the official site for the current policy.
 
-In under a minute, a complete page was generated — polished styling, perfectly responsive design.
+## 4. Who Should Use It?
 
-**Scenario 2: Debugging code**
+✅ **Good fit**:
 
-When I hit a bug, I just selected the code and asked the AI. Not only did it pinpoint the problem, it gave me the fixed code to go with it.
+- Dev teams that need collaboration and code review
+- Enterprises with data-privacy needs requiring in-network private deployment
+- Individual developers who want to skip local setup and prototype quickly
 
-**Scenario 3: Refactoring code**
+⚠️ **Not a great fit**: if you just want a slick personal coding IDE — Cursor or Claude Code are more direct.
 
-The AI analyzes the code structure, suggests optimizations, and hands back a refactored version.
+## 5. How to Get Started?
 
-## Deploy a Full Project in 10 Minutes
+Two paths:
 
-The most shocking part was the deployment speed.
+**Online**: visit [monkeycode-ai.com](https://monkeycode-ai.com/), register, and create your first task.
 
-I built a simple to-do list app — from creating the project to deploying it live, the whole thing took under 10 minutes.
+**Private deployment**: follow the docs in the [GitHub repo](https://github.com/chaitin/MonkeyCode). Minimum for the console: 2C/4G/40G; recommended host for dev environments: 8C/16G/100G.
 
-- **Create project (1 min):** Pick the Vue template and the project structure is generated automatically
-- **Write code (5 min):** AI helps generate the main components and logic
-- **Run tests (2 min):** Run test commands in the built-in terminal
-- **One-click deploy (1 min):** Click the deploy button and it builds and goes live automatically
-
-Once deployed, MonkeyCode gives you a shareable URL — I could send it straight to friends to check out the result.
-
-## What Are the Benefits of Cloud Development?
-
-After using MonkeyCode for a while, I discovered several huge advantages to cloud development:
-
-1. **Develop anywhere, anytime** — Whether it's the desktop at the office, a laptop at home, or a tablet on the road, as long as there's a browser you can keep coding. Your code lives in the cloud and will never be lost.
-
-2. **Consistent environments** — No more "it works on my machine" problems. Every developer uses the same environment with identical dependency versions.
-
-3. **Elastic resources** — Need more computing power? Just upgrade the virtual machine configuration. No need to buy new hardware.
-
-4. **Team collaboration** — Multiple people can edit the same project simultaneously with real-time sync, as convenient as Google Docs.
-
-## A Few Pleasant Surprises
-
-Beyond the core features, MonkeyCode has some details that genuinely surprised me:
-
-- **Keyboard shortcuts:** Supports most VS Code shortcuts, so the learning curve is nearly zero
-- **Theme switching:** Multiple built-in themes, including dark mode to save your eyes
-- **Plugin system:** Supports installing a wide range of plugins to extend functionality
-- **Code snippets:** Built-in common snippets to speed up development
-- **Version control:** Integrated Git for easy version management
-
-## Who Should Use MonkeyCode?
-
-I think MonkeyCode is especially well suited to:
-
-1. **Developers**
-   - Quickly validate ideas and build prototypes
-   - Skip the environment-configuration headaches
-   - Boost overall development efficiency
-
-2. **Students**
-   - Learn programming without setting up complex environments
-   - Practice anytime, without being tied to a specific device
-   - Easy onboarding that lowers the barrier to learning
-
-3. **Bloggers / tutorial authors**
-   - Demonstrate code in action and create tutorials
-   - Share a project with one click so readers can try it directly
-   - Keep example code always runnable
-
-4. **Founders / indie developers**
-   - Spin up an MVP fast to validate a product concept
-   - Cut infrastructure costs
-   - Focus on the product itself instead of environment setup
-
-## A Few Small Suggestions
-
-MonkeyCode is already very powerful, but I still have a few suggestions:
-
-- **More templates:** The current template library is limited — it would be great to see templates for more frameworks and scenarios
-- **Better mobile experience:** It works on tablets, but mobile adaptation still has room for improvement
-- **Code review support:** AI-assisted code review would help developers write better code
+⚠️ Factor in ops cost: first-task time goes from minutes to days or weeks, and you'll need to configure a database, object storage, and other dependencies. Individuals and small teams should start with the online version.
 
 ## Summary
 
-MonkeyCode is a dev tool that genuinely impressed me.
+MonkeyCode's value isn't "AI writes code for you" — plenty of tools do that. It's that it **moves the environment, models, requirement management, and code review into a single cloud workflow — open source and privately deployable.** Team scenarios and data-sensitive scenarios are where it really belongs.
 
-It not only solves the pain point of environment configuration, but also dramatically improves development efficiency with AI assistance.
+Do you value a smooth local IDE or cloud-based collaboration more? Tell me in the comments.
 
-If you're tired of fighting with environment setup, or you want to experience the magic of AI-assisted programming, I strongly recommend giving MonkeyCode a try.
+## Resources
 
-MonkeyCode official site: [https://monkeycode-ai.com/](https://monkeycode-ai.com/?ic=019f071f-eb85-7351-b410-3084056207f8)
-
-Right now you can also earn free credits by sharing your experience — up to 100,000 points, which is equivalent to using top-tier models many times over, completely free.
-
-If you're interested, go give it a spin!
+- [MonkeyCode website (online)](https://monkeycode-ai.com/)
+- [GitHub repository](https://github.com/chaitin/MonkeyCode)
+- [Documentation](https://monkeycode.docs.baizhi.cloud/)

@@ -1,7 +1,7 @@
 ---
-title: "GPT-5.6 Officially Released: What Makes OpenAI's New Model So Powerful?"
+title: "GPT-5.6: Sol, Terra, or Luna? How to Pick the Right Tier"
 pubDatetime: "2026-07-20T00:00:00.000Z"
-description: "OpenAI released the GPT-5.6 family of models in July 2026. This in-depth review covers the new features, capability gains, ideal use cases, and how to pick the right model."
+description: "GPT-5.6 isn't one model but three tiers — Sol, Terra, and Luna. Here's what each is for, the official benchmark numbers, API pricing, and how to choose."
 author: "Xiaozha"
 tags: ["AI", "LLM"]
 draft: false
@@ -10,95 +10,78 @@ coverAlt: "Conceptual image of an AI neural network glowing in blue light"
 zhSlug: "gpt56-release"
 ---
 
-GPT-5.6 is out, and the version numbers are dizzying: Flagship, Mid, Mini — which one do you actually pick?
+GPT-5.6 is out — and it isn't one model. It's three: Sol, Terra, and Luna.
 
-Already on GPT-5 — is upgrading worth it? How do you wire up the API, did pricing change, and is it still better than the Chinese models?
+The names are confusing, and the prices differ. Should you switch from the model you're using now? How do you wire up the API? Which tier actually fits you?
 
-This guide clears it up. GPT-5.6 isn't one model but a whole family, tiered by use case. By the end you'll know which to use and how to connect it.
+This guide answers one question: how to pick the right tier.
 
-## What Models Are in the GPT-5.6 Family?
+## 1. How Many Models Are in GPT-5.6?
 
-GPT-5.6 is not a single model — it's a complete model family designed in tiers to serve different use cases:
+One family, three tiers, split by task difficulty:
 
 | Model | Positioning | Best for |
 | --- | --- | --- |
-| GPT-5.6 Flagship | Flagship | Complex reasoning, scientific analysis, long-document processing |
-| GPT-5.6 Mid | Mid-tier | Everyday conversation, content creation, business writing |
-| GPT-5.6 Lite | Lightweight | Fast responses, real-time interaction, mobile devices |
+| Sol | Flagship | Complex coding, scientific analysis, cybersecurity |
+| Terra | Balanced | Everyday chat, content creation — benchmarked against GPT-5.5 |
+| Luna | Value | High-frequency simple tasks, cost-sensitive use cases |
 
-The core design philosophy is simple: the Flagship handles the heavy lifting, the Mid covers daily tasks, and the Lite takes care of the quick jobs.
+In short: **Sol for heavy work, Terra for daily work, Luna for cheap and fast work.**
 
-## How Much Did Capabilities Improve?
+## 2. Where Do They Differ?
 
-### 1. Significantly Stronger Reasoning
+OpenAI published several official benchmarks. For Sol:
 
-GPT-5.6 Flagship excels at mathematical reasoning, logical analysis, and scientific problem solving.
+- Agents' Last Exam (long-horizon professional workflows across 55 domains): 53.6, which OpenAI says leads Claude Fable 5 by 13.1 points
+- Terminal-Bench 2.1 coding test: 88.8% in standard mode, 91.9% in Ultra mode
 
-Compared with the previous generation, accuracy on complex multi-step reasoning has improved by about 18%, with notably more stable performance in scenarios that require chain-of-thought (CoT) reasoning.
+These are the vendor's own numbers — your mileage will vary. **The reliable way to judge fit is to run your own tasks through each tier** rather than trust a scoreboard.
 
-### 2. Expanded Context Window
+Sol also adds two reasoning modes: Max thinks for longer, while Ultra spins up multiple sub-agents to work in parallel on complex tasks. You won't need either day to day — save them for the hard jobs.
 
-GPT-5.6 unifies the context window at 256K tokens across the entire family. That means you can feed an entire book into the model for analysis in a single pass, or use it to review a very large codebase in one go.
+## 3. What Do They Cost?
 
-### 3. Deep Multimodal Integration
+Official launch pricing (per 1M tokens, input / output):
 
-It's not just text anymore. GPT-5.6 natively supports:
-
-- **Image understanding:** upload images for detailed analysis and Q&A
-- **Audio processing:** more natural voice conversations, with real-time multilingual translation
-- **Video frame analysis:** understands video content frame by frame, generating summaries and annotations
-
-### 4. Upgraded Code Generation
-
-For developers, the coding capabilities are the most exciting part of GPT-5.6:
-
-- Supports 40+ programming languages, including emerging languages like Rust and Zig
-- Code completion accuracy improved to 92% (based on the HumanEval benchmark)
-- New project-level understanding that grasps the structure and dependencies of an entire code repository
-- Multi-file collaborative editing — a single change can propagate correctly across all related files
-
-## How to Choose the Right Model?
-
-**Individual developers** are best served by GPT-5.6 Mid.
-
-It strikes a good balance between code generation, documentation writing, and everyday Q&A, with fast response times and moderate API costs.
-
-**Enterprise users** — companies that need to handle complex business logic and data analysis will find GPT-5.6 Flagship the better choice.
-
-It can handle longer, more complex task chains and reduce the need for human intervention.
-
-**Mobile applications** — GPT-5.6 Lite is designed for low-latency scenarios, with time-to-first-token under 200ms. It's a great fit for chatbots, real-time translation, and similar use cases.
-
-## How Do You Wire Up the API?
-
-The API integration for GPT-5.6 stays consistent with previous versions, so migration costs are low:
-
-### Pricing Reference
-
-| Model | Input price | Output price |
+| Model | Input | Output |
 | --- | --- | --- |
-| GPT-5.6 Flagship | $15 / 1M tokens | $45 / 1M tokens |
-| GPT-5.6 Mid | $3 / 1M tokens | $12 / 1M tokens |
-| GPT-5.6 Lite | $0.5 / 1M tokens | $1.5 / 1M tokens |
+| Sol | $5 | $30 |
+| Terra | $2.5 | $15 |
+| Luna | $1 | $6 |
 
-## How GPT-5.6 Compares with Domestic Chinese Models?
+✅ Prices change — check the [official OpenAI pricing page](https://openai.com/api/pricing/) for current rates.
 
-Domestic Chinese models also advanced rapidly in 2026. Here's a quick comparison:
+Worth noting: OpenAI says Terra matches the previous-generation GPT-5.5 on general performance at half the price. It's the tier most worth trying first.
 
-- **DeepSeek V4:** coding ability close to GPT-5.6 Mid at just 1/10 of the price
-- **GLM-5.1:** excellent Chinese-language understanding, well suited to business scenarios in China
-- **Qwen 3:** mature open-source ecosystem with local deployment support
+## 4. How to Choose?
 
-> If your budget is limited, you can start with domestic models like DeepSeek or GLM — they're more than enough for most everyday tasks.
+- Complex coding, long reasoning chains, research → **Sol**
+- Daily writing, chat, no need to pay for unused capability → **Terra**
+- High-volume calls, tight budget, simple tasks → **Luna**
+
+Start in the middle tier and step up only if you need to. Don't reach for the flagship by default — most tasks won't use its extra capability.
+
+## 5. Should You Switch from a Chinese Model?
+
+Domestic models kept pace in 2026 — DeepSeek, GLM, and Qwen are all available via API.
+
+- Tight budget, mostly Chinese-language tasks → try a domestic model first
+- Complex coding and long reasoning chains → then look at Sol / Terra
+
+Capability and pricing shift fast across all vendors. Check official sites rather than relying on an old comparison chart.
+
+## 6. How Do You Wire Up the API?
+
+Integration is consistent with earlier versions, so migration is low-effort. See the [OpenAI API docs](https://platform.openai.com/docs) for parameters and examples.
 
 ## Summary
 
-The release of GPT-5.6 marks another major leap forward in reasoning depth and multimodal integration for large language models.
+Sol handles heavy work, Terra handles daily work, Luna handles cheap and fast work. Start in the middle and step up if needed — that's more useful than chasing "the strongest model."
 
-For individual developers and businesses alike:
+Which tier are you using? Share your real-world experience in the comments.
 
-- Chasing maximum capability → GPT-5.6 Flagship
-- Balancing performance and cost → GPT-5.6 Mid or a domestic model
-- Needing low latency → GPT-5.6 Lite
+## Resources
 
-AI technology moves fast, and choosing the right tool matters more than chasing the latest release. Base your decision on your actual needs and budget.
+- [OpenAI](https://openai.com)
+- [Official pricing](https://openai.com/api/pricing/)
+- [API documentation](https://platform.openai.com/docs)
