@@ -714,5 +714,13 @@
   "docker-running-but-cant-access-en": {
     "headline": "Running, But Not Reachable",
     "subhead": "Why Docker ports won't open, and where to look"
+  },
+  "bilibili-trending-for-topics": {
+    "headline": "B站热搜能当选题灵感吗",
+    "subhead": "实测3个接口 只有1个能用"
+  },
+  "bilibili-trending-for-topics-en": {
+    "headline": "Can Bilibili Trends Seed Ideas",
+    "subhead": "3 Endpoints Tested, Only 1 Works"
   }
 }
