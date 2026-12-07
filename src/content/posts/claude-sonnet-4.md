@@ -16,23 +16,25 @@ enSlug: "claude-sonnet-4"
 
 写代码想找个靠谱的 AI，又怕它只会补全几行、改个大项目就歇菜？
 
-**Claude Sonnet 4** 主打的就是编程——在 SWE-bench Verified 上拿到 72.7%，超过同类模型。
+**Claude Sonnet 4** 主打的就是编程。它在 SWE-bench Verified 这类软件工程基准上一直排在前列——具体分数各家发布时会更新，以 [Anthropic 官方页面](https://www.anthropic.com/claude/sonnet)为准，别记文章里的某个数字。
 
 这篇讲清它强在哪、Claude Code 工具怎么用、和 GPT、DeepSeek 比起来该选谁。
 
 ## 一、Sonnet 4 强在哪？
 
-### 1. 编程能力突破
+### 1. 编程能力
 
-Sonnet 4 在 SWE-bench Verified 基准上达到 **72.7%** 的得分，超越所有同类模型。具体提升：
+它真正的优势在工程实践里能感觉到：
 
-- 多文件重构更稳定
-- 长代码库上下文理解更强
-- 调试能力接近资深工程师水平
+- 多文件重构更稳，跨文件改一处不容易带崩别处
+- 长代码库上下文理解更好
+- 调试时能顺着报错追到根因，不只是改表面
+
+这些是趋势性判断，不是跑分结论。到底适不适合你，拿自己项目里一段真实任务跑一遍最准。
 
 ### 2. 推理深度增强
 
-相比 Sonnet 3.5，Sonnet 4 的复杂推理能力提升明显。在数学竞赛、逻辑谜题、代码竞赛等任务中表现突出。
+相比前代，复杂推理提升明显，数学、逻辑、代码竞赛这类任务表现突出。
 
 ## 二、Claude Code 怎么用？
 
@@ -77,12 +79,19 @@ claude
 
 ## 四、和其他模型比怎么样？
 
-| 模型 | 编程能力 | 推理能力 | 价格（输入/输出） |
-|------|----------|----------|-------------------|
-| **Claude Sonnet 4** | **9.5/10** | **9.5/10** | $3/$15 per 1M |
-| GPT-5.6 | 9.0/10 | 9.0/10 | $3/$12 per 1M |
-| DeepSeek V4 | 8.8/10 | 8.5/10 | $0.14/$0.28 per 1M |
+说分工：
+
+- **Claude Sonnet 4**：跨文件重构、架构理解、代码审查是强项，配合 Claude Code 用最顺
+- **GPT 系**：生态和工具链成熟，常见编程任务稳定
+- **DeepSeek 系**：价格低得多，常规编码任务能顶用，复杂架构设计要自己验
+
+价格每季度都在变，去各家官网定价页看实时数字：[Anthropic](https://www.anthropic.com/pricing)、[OpenAI](https://openai.com/api/pricing/)、[DeepSeek](https://api-docs.deepseek.com/quick_start/pricing)。
 
 ## 五、总结
 
-Claude Sonnet 4 是当前编程能力最强的大模型之一，配合 Claude Code 工具可以显著提升开发效率。如果你的项目对代码质量要求高，强烈建议尝试。
+Claude Sonnet 4 是当下编程能力第一梯队的模型，配合 Claude Code 能显著提升开发效率。如果你的项目对代码质量要求高，值得花几分钟拿真实任务试一试——数据和结论都别照搬别人的。
+
+**资源汇总**
+- Claude：https://claude.ai/
+- Claude Code 安装：https://docs.anthropic.com/en/docs/claude-code
+- API 定价：https://www.anthropic.com/pricing

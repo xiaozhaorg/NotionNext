@@ -10,15 +10,11 @@ coverAlt: "Color-highlighted program source code in a dark-themed code editor"
 zhSlug: "atomcode-intro"
 ---
 
-## How Did I Find This Tool?
+## What Problem Does It Solve?
 
-As a developer who spends a lot of time tinkering in the terminal, I've long been on the lookout for an AI coding tool that works from the command line.
+Most AI coding tools are IDE plugins or web apps — very few run natively in the terminal.
 
-There's no shortage of IDE plugins and web apps out there, but very few run natively in the terminal.
-
-Then, recently, I discovered AtomCode — an open-source AI coding agent built with Rust. It runs right in your terminal and can connect to any OpenAI-compatible LLM.
-
-Honestly, it feels like the tool was made for someone exactly like me!
+**AtomCode** is an open-source AI coding agent built with Rust. It runs in your terminal and connects to any OpenAI-compatible LLM. If you live on the command line, it's worth a look.
 
 ## Installation
 
@@ -116,23 +112,12 @@ Even though AtomCode is primarily a terminal tool, it also offers VS Code and Je
 
 ## How Does AtomCode Compare to Claude Code?
 
-A lot of people compare AtomCode with Claude Code.
+The two have similar positioning — both are terminal-based AI coding agents. The real difference is strategy:
 
-According to the official benchmarks:
+- **AtomCode:** small steps + self-verification — each action is independently reversible, context stays fine-grained, and it's easier to step in mid-task. The trade-off is more steps.
+- **Claude Code:** leans toward running a task through in one shot — fewer steps, faster, but less room to intervene mid-way.
 
-| Task Type | AtomCode | Claude Code |
-| --- | --- | --- |
-| Simple edits | 3 steps | 3 steps |
-| Module refactoring | 7 steps | 6 steps |
-| Starting a dev server | 4 steps | 4 steps |
-| Bug fixes | 5 steps | 5 steps |
-| Complex tasks | 13 steps | 10 steps |
-
-On complex tasks, AtomCode takes roughly 30% more steps than Claude Code.
-
-That's not because it's less capable — it's because AtomCode favors a "small steps + self-verification" strategy: every action is independently reversible, the context stays more fine-grained, and it's easier to step in mid-task.
-
-If you value safety and controllability, AtomCode is the better pick; if you're after raw speed and one-shot completion, Claude Code might suit you more.
+How much faster isn't something that can be measured uniformly — it falls apart on a different task. Choose based on what matters to you: for control and reversibility, AtomCode fits; for speed on a clearly-scoped task, Claude Code is more convenient. To really decide, run the same task through each.
 
 ## Open Source, Community-Driven
 
@@ -177,12 +162,11 @@ That means:
 
 ## Summary
 
-AtomCode is a tool that genuinely surprised me.
+AtomCode fills the gap of a missing AI coding assistant in the terminal. Multi-model support, code graph tools, and open-source licensing are real selling points.
 
-It doesn't just fill the gap of a missing AI coding assistant for the terminal — through features like multi-model support and code graph tools, it delivers an experience that rivals commercial products.
+If you live in the terminal, or want an open-source AI coding tool you can control yourself, it's worth trying — installation is one command, so the cost of testing it is low.
 
-If you're a terminal enthusiast, or you're looking for a free, open-source AI coding tool, I'd strongly recommend giving AtomCode a try.
-
-AtomCode official website: [https://atomcode.atomgit.com/](https://atomcode.atomgit.com/invite/K37T22RU)
-
-Go give it a spin — I'm confident you'll grow to love this terminal-native AI coding agent!
+**Resources**
+- AtomCode website: https://atomcode.atomgit.com/
+- GitHub repo: https://github.com/atomcode-ai/atomcode
+- Install script: https://atomcode.atomgit.com/install.sh

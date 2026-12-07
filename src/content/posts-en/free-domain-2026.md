@@ -12,13 +12,9 @@ zhSlug: "free-domain-2026"
 
 Want to launch a blog but the renewal price puts you off? Wondering whether free domains are usable at all — or if they vanish after a few months?
 
-Here is a list of free domains that still work in 2026, with signup steps and how to park them on Cloudflare.
+This guide collects the common free-domain channels, with signup links and how to park them on Cloudflare.
 
-For individual developers and students, buying domains adds up quickly. The good news is that free domains are still available in 2026.
-
-For individual developers and students, buying domains adds up quickly. The good news is that free domains are still available in 2026.
-
-Here's a curated list of verified free domain resources to get you started at zero cost.
+**One caveat:** free-domain policies and availability change fast. What's open today may not be tomorrow. Every entry below links to its official page — check there whether it's still open before you invest time. That's more reliable than me claiming "verified working" here.
 
 ## Can Free Domains Actually Work?
 
@@ -27,7 +23,7 @@ Short answer: **yes, with caveats**.
 Free domains typically fall into these categories:
 - Second-level domains (yourname.example.com)
 - Specific TLDs offered free by registrars
-- Open-source projects providing domain福利
+- Perks provided by open-source projects
 
 These work fine for personal blogs, test environments, and project showcases. For serious commercial sites, go with a paid domain.
 
@@ -35,14 +31,13 @@ These work fine for personal blogs, test environments, and project showcases. Fo
 
 ### 1. eu.cc Domain
 
-One of the most stable free domains available:
+A common free second-level domain channel:
 
 - **TLD**: .eu.cc
-- **Limit**: 3 free domains per account
-- **Feature**: Supports Cloudflare DNS hosting
-- **Validity**: Requires manual renewal, typically yearly
+- **Feature**: you can point NS at Cloudflare
+- **Validity**: usually needs periodic manual renewal
 
-**Registration URL**: https://www.gname.com/tld-eu-cc.html
+**Registration URL**: https://www.gname.com/tld-eu-cc.html (free quota and limits depend on the current promotion — check the official site)
 
 **How to register**:
 1. Visit GNAME and create an account
@@ -65,14 +60,15 @@ An open-source project offering multiple free services:
 
 ### 3. Stackryze Domains
 
-Developer-focused free domain project:
+A developer-focused free domain project:
 
-- **Free quantity**: Up to 4 domains
-- **Use case**: Personal projects, test environments
-- **Feature**: Simple registration process
+- **Use case**: personal projects, test environments
+- **Feature**: fairly simple registration
 
 **Registration URL**: https://domain.stackryze.com
 **GitHub**: https://github.com/stackryze/FreeDomains
+
+(Free quantity and review rules change — check the project page for current terms.)
 
 ### 4. Other Options
 
@@ -82,7 +78,9 @@ Developer-focused free domain project:
 
 ## Post-Registration: Cloudflare Hosting Tutorial
 
-After getting your free domain, use Cloudflare for DNS hosting:
+Once you have a domain, do a quick availability check before configuring anything: after changing NS, run `dig yourdomain NS` to confirm it points at Cloudflare, then open it over HTTPS to confirm a certificate is issued. Only invest time in building the site once both pass.
+
+Use Cloudflare for DNS hosting:
 
 ### Step 1: Register Cloudflare
 

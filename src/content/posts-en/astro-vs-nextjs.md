@@ -26,11 +26,11 @@ Astro's core philosophy is "ship less JavaScript."
 
 By default, Astro pages ship zero client-side JavaScript — every component is rendered to plain HTML at build time. JavaScript is only loaded on demand, via the Islands Architecture, when a page actually needs interactivity.
 
-The result is blazing-fast initial loads, with Lighthouse scores that usually come in near-perfect.
+No JS to download before first paint means a shorter load path — that's an architectural fact, not a benchmark stunt. See the [Astro docs](https://docs.astro.build/en/concepts/islands/).
 
 ### Next.js: Full-Stack React
 
-Next.js is the full-stack framework for React, offering a range of rendering modes including SSR (server-side rendering), SSG (static site generation), and ISR (incremental static regeneration). In 2026, Next.js 15 brings deep integration with Server Components and React 19, making full-stack development more efficient than ever.
+Next.js is the full-stack framework for React, offering a range of rendering modes including SSR (server-side rendering), SSG (static site generation), and ISR (incremental static regeneration). Recent releases bring deep integration with Server Components and React 19, making full-stack development more efficient. See the [Next.js docs](https://nextjs.org/docs).
 
 Compared with Astro, Next.js is better suited to complex applications that need rich interactivity and dynamic data.
 
@@ -38,12 +38,17 @@ Compared with Astro, Next.js is better suited to complex applications that need 
 
 ## Which Is Faster?
 
-In performance tests on purely static content sites, Astro comes out clearly ahead:
+First, a caveat: **there is no universal benchmark**. FCP, TTI, and Lighthouse numbers depend on your page content, images, fonts, hosting route, and test environment. Millisecond figures from someone else's article don't transfer to your site. When I migrated this blog, a full audit caught exactly this "copy someone else's numbers" trap — see [Astro Bilingual SEO Pitfalls](./astro-seo-pitfalls/).
 
-- **First Contentful Paint (FCP):** Astro 0.8s vs Next.js 1.2s
-- **Time to Interactive (TTI):** Astro 0.9s vs Next.js 2.1s
-- **JavaScript bundle size:** Astro 0KB (by default) vs Next.js 85KB+
-- **Lighthouse performance score:** Astro 98+ vs Next.js 85-90
+What you can rely on are architecture-level differences, which don't depend on test conditions:
+
+| Dimension | Astro | Next.js |
+|-----------|-------|---------|
+| Default client JS | Zero (components rendered to HTML at build time) | React runtime ships with the page |
+| Interactive JS | Islands, loaded on demand | Hydrated per component / route |
+| First-paint path | Serves HTML directly | Depends on rendering mode |
+
+To decide which is faster, run both on your own pages with PageSpeed Insights or Lighthouse — more reliable than any comparison table.
 
 That said, for scenarios that require heavy client-side interactivity — think dashboards or admin panels — Next.js's React ecosystem and state management give it the edge.
 
@@ -69,9 +74,9 @@ That said, for scenarios that require heavy client-side interactivity — think 
 
 ## Which Ecosystem Is Richer?
 
-Next.js clearly has the more mature ecosystem.
+Next.js sits on top of React, so its ecosystem and third-party libraries are more mature, with more components and tutorials you can reuse directly. Astro's strength is the content layer — content collections, Markdown/MDX — but for complex forms or real-time data sync, ready-made solutions are thinner and you'll likely wire them up yourself.
 
-Its npm download count is more than 10x that of Astro, with a rich supply of third-party libraries and tutorials. Astro is growing quickly, but solutions for some advanced features — such as complex form handling or real-time data sync — are still being fleshed out.
+The trade-off: pick Next.js for ecosystem reuse, Astro for a light content-first architecture.
 
 ---
 
@@ -95,11 +100,11 @@ Its npm download count is more than 10x that of Astro, with a rich supply of thi
 
 ## What's New in 2026?
 
-Astro 5.0 introduced Server Islands and improved i18n routing, making dynamic content handling more flexible.
+Astro introduced Server Islands and improved i18n routing, making dynamic content handling more flexible.
 
-Next.js 15, meanwhile, focuses on React 19 integration and the stable Turbopack release, with build speeds improved by more than 50%.
+Next.js, meanwhile, focuses on React 19 integration and Turbopack, with the build toolchain steadily evolving. Check each project's official changelog for exact version numbers and features — this area moves fast, and hardcoded year-and-version figures go stale quickly.
 
-Both frameworks are evolving toward a "static + dynamic" hybrid model, and the gap between them is narrowing.
+Both frameworks are evolving toward a "static + dynamic" hybrid model, and the gap between them is narrowing. When choosing, ignore version numbers and look at your own project: is it mostly content, or mostly interaction?
 
 ---
 

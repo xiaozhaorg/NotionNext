@@ -10,11 +10,9 @@ coverAlt: "A close-up of a glowing AI chip on a circuit board, symbolizing the c
 zhSlug: "chatgpt-vs-claude-vs-gemini"
 ---
 
-GPT-5.6, Claude Sonnet 4, Gemini 2.5 — all three claim to be the newest and best. Which one should you actually subscribe to?
+All three flagships claim to be the best, and none of them is cheap. Whether the subscription is worth it depends on what you mainly use it for.
 
-Worried about picking the wrong one for coding? Want an all-rounder without wasting money on the wrong bet? I get it.
-
-Here's a straight comparison across five dimensions: coding, reasoning, writing, multimodal, and value.
+Worried about picking the wrong one for coding? Want an all-rounder without wasting money? This guide skips the benchmark numbers and looks at the trade-offs across five dimensions: coding, reasoning, writing, multimodal, and price. Model versions and pricing change constantly — the official links at the end let you verify before you pay.
 
 **Bottom line up front:** there's no single "best" — only the best fit for your use case. Coding → Claude; all-rounder → GPT-5.6; best value → Gemini.
 
@@ -26,15 +24,28 @@ It doesn't just generate correct code—it also understands complex business log
 
 GPT-5.6 follows closely, delivering consistent performance on everyday coding tasks.
 
-Gemini 2.5 has an edge when it comes to generating long code (it supports a 2 million token context window), but its code quality is slightly behind the others.
+Gemini's strength is its huge context window — you can load an entire codebase in one go and ask questions about it — but code quality isn't always the most stable. Window sizes change constantly, so check the official specs.
+
+Here's where each one is strong:
+
+| Dimension | Stronger pick | Why |
+|-----------|---------------|-----|
+| Cross-file refactors, architecture | Claude | Steady grasp of overall structure; Claude Code is built on this |
+| Everyday coding tasks, tooling | GPT | Mature ecosystem, more third-party integrations |
+| Reading very long codebases | Gemini | Large context window |
+| Agent / tool use | GPT, Claude | Both are shipping their own coding agents |
+
+The real test is running a piece of your own code through each one — more reliable than any ranking table.
 
 ## Who Wins on Reasoning?
 
-On mathematical reasoning and logic puzzles, GPT-5.6 and Claude 4 each have their strengths.
+On math and logic, every vendor claims its own model is stronger in the release notes. Those "competition scores" update fast and use different test sets and methods, so copying them around means little. What actually holds up is the division of labor:
 
-GPT-5.6 scores higher on math competition problems such as AIME, while Claude 4 is more stable on everyday tasks that demand multi-step reasoning, like financial analysis and project management.
+- **Pure math and competition problems:** GPT models tend to be steady
+- **Everyday multi-step reasoning** (financial analysis, plan evaluation): Claude's output is more predictable
+- **Science questions:** Gemini has an edge from Google's academic data
 
-Gemini 2.5 excels at scientific reasoning in fields like physics and chemistry, thanks to Google's accumulated academic data.
+For math, use GPT; for "analyze this quarter's data and give me business advice," Claude is more reliable. Verify with your own prompts in the end.
 
 ## Who Wins at Creative Writing?
 
@@ -44,7 +55,7 @@ Its prose feels more natural and emotionally richer, and the output reads more l
 
 GPT-5.6's writing is more structured, making it a good fit for business copy and technical documentation.
 
-Gemini 2.5 has an advantage in multilingual writing, supporting high-quality translation and creation in 100+ languages.
+Gemini 2.5 has an advantage in multilingual writing and translation.
 
 ## How Do They Differ on Multimodal?
 
@@ -56,15 +67,15 @@ All three models support image input, but each has a different focus:
 
 ### Value for Money
 
-Looking at pricing (per million tokens):
+LLM API prices drop almost every quarter — a number written today is stale in three months. Check the live pricing pages:
 
-- **GPT-5.6:** $2.5 input / $10 output (OpenAI official API)
-- **Claude 4:** $3 input / $15 output (Anthropic official API)
-- **Gemini 2.5:** $1.25 input / $5 output (Google official API)
+- [OpenAI pricing](https://openai.com/api/pricing/)
+- [Anthropic pricing](https://www.anthropic.com/pricing)
+- [Google Gemini pricing](https://ai.google.dev/gemini-api/docs/pricing)
 
-Gemini 2.5 offers the best value for money, although access may be limited from within mainland China.
+When comparing, watch two things: **input and output are billed separately**, so don't look at input alone; then run your own call volume through the official calculator to estimate a monthly bill.
 
-GPT-5.6 and Claude 4 are similarly priced, so the choice comes down to your use case.
+A rule that tends to hold: Gemini models are usually more aggressive on price, so everyday chat and simple tasks are often cheaper there. When GPT and Claude are close in price, choose by use case rather than by a few cents.
 
 ## So Which One Should You Choose?
 
@@ -75,7 +86,7 @@ GPT-5.6 and Claude 4 are similarly priced, so the choice comes down to your use 
 
 ### Choose Claude if you:
 - Have coding and code review as your primary needs
-- Need to process long documents (Claude supports a 200k token context window)
+- Need to process long documents (large context window — check the official specs for the current size)
 - Care about AI safety and controllability
 
 ### Choose Gemini if you:
@@ -107,6 +118,12 @@ For developers, the Claude + GPT-5.6 combination covers nearly all needs.
 - **Author:** [Xiaozha Blog](/about)
 - **Link:** [https://xiaozha.org/article/chatgpt-vs-claude-vs-gemini](https://xiaozha.org/article/chatgpt-vs-claude-vs-gemini)
 - **License:** This article is licensed under CC BY-NC-SA 4.0. Please credit the original source when reposting.
+
+**Resources**
+- ChatGPT: https://chatgpt.com/ ｜ Pricing: https://openai.com/api/pricing/
+- Claude: https://claude.ai/ ｜ Pricing: https://www.anthropic.com/pricing
+- Gemini: https://gemini.google.com/ ｜ Pricing: https://ai.google.dev/gemini-api/docs/pricing
+- Local deployment (free, data stays on your machine): [Ollama guide](/article/ollama-local-llm/)
 
 ## Related Articles
 

@@ -11,7 +11,7 @@ zhSlug: "trae-ide-review"
 ---
 
 
-Trae is an AI-native IDE launched by ByteDance in 2025, and this article is my deep, hands-on look at it.
+Trae is an AI-native IDE from ByteDance. This guide covers its core modes, a demo-scale hands-on run, and the verifiable differences from Cursor. Features and quotas change fast — check the official site for exact figures.
 
 ## 1. What Core Modes Does Trae Have?
 
@@ -43,25 +43,29 @@ Trae then automatically:
 - Ran and tested the app
 - Gave me a preview link
 
-The whole thing took 3 minutes, with zero hand-written code.
+For a CRUD-only to-do app, going from empty project to something that runs is much faster than writing it by hand — AI code generation shines on demo-scale tasks.
+
+But note: **this doesn't represent a real project**. Once the business logic gets complex and you're dealing with multiple files and an existing codebase, the odds of a one-shot clean generation drop sharply. Whether to switch comes down to testing it on your own work — not watching someone else build a to-do app.
 
 ## 3. How Does Trae Compare to Cursor?
 
+A few verifiable facts:
+
 | Dimension | Trae | Cursor |
-| --- | --- | --- |
-| Chinese support | Excellent | Average |
-| Completely free | ✅ | Partially |
-| Builder mode | ✅ | Composer |
-| Plugin ecosystem | Basic | Fully VS Code-compatible |
-| Performance | Excellent | Excellent |
+|-----------|------|--------|
+| Base | Built on VS Code | Built on VS Code |
+| Plugin ecosystem | Supports a subset of VS Code extensions | VS Code-compatible |
+| Pricing | Free-first; check official site for quotas | Free tier + paid plans |
+| Headline feature | Builder mode, prompt-to-app | Composer, similar positioning |
+
+Features, quotas, and platform support move fast. Check the official sites: [Trae](https://www.trae.ai/) ｜ [Cursor](https://www.cursor.com/).
 
 ## 4. Where Does It Excel?
 
-- Completely free (for now)
-- Best Chinese-language understanding
-- Builder mode is genuinely impressive
-- Fast access from within China
-- Choice of AI models
+- **Low barrier to entry:** free to start; check the official site for exact quotas
+- **Chinese-friendly:** domestic tool, native Chinese UI and prompts
+- **Builder mode:** prompt straight to a working project, good for rapid prototypes
+- **Accessible from within China:** servers are domestic
 
 ## 5. Where Does It Fall Short?
 

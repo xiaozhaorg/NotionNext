@@ -25,24 +25,27 @@ enSlug: "astro-vs-nextjs"
 
 Astro 的核心哲学是 **"ship less JavaScript"**。默认情况下，Astro 页面不包含任何客户端 JavaScript，所有组件在构建时渲染为纯 HTML。只有当页面需要交互时，才通过 Islands Architecture（孤岛架构）按需加载 JS。
 
-这使得 Astro 网站的初始加载极快，Lighthouse 评分通常接近满分。
+首屏不需要下载 JS 就能渲染，加载路径更短——这是架构决定的，不是跑分吹出来的。官方说明见 [Astro 文档](https://docs.astro.build/en/concepts/islands/)。
 
 ### Next.js：全栈 React
 
-Next.js 是 React 的全栈框架，提供了 SSR（服务端渲染）、SSG（静态生成）、ISR（增量静态再生）等多种渲染模式。2026 年的 Next.js 15 引入了 Server Components 和 React 19 的深度整合，让全栈开发更加高效。
+Next.js 是 React 的全栈框架，提供了 SSR（服务端渲染）、SSG（静态生成）、ISR（增量静态再生）等多种渲染模式。相对新的版本引入了 Server Components 和 React 19 的深度整合，让全栈开发更加高效。官方说明见 [Next.js 文档](https://nextjs.org/docs)。
 
 相比 Astro，Next.js 更适合需要丰富交互和动态数据的复杂应用。
 
 ## 性能谁更快？
 
-在纯静态内容网站的性能测试中，Astro 明显领先：
+先说清楚一件事：**性能没有通用跑分**。FCP、TTI、Lighthouse 数字取决于你的页面内容、图片、字体、托管线路和测速环境，别人文章里的毫秒数搬到你站点上一概不成立。本站迁移时做过一次全量对账，就是被"照搬数字"坑过，见《Astro 双语站 SEO 踩坑记》。
 
-| 指标 | Astro | Next.js |
+能确定的只有架构层面的差别，这个不依赖测速环境：
+
+| 维度 | Astro | Next.js |
 |------|-------|---------|
-| 首次内容绘制（FCP） | **0.8s** | 1.2s |
-| 可交互时间（TTI） | **0.9s** | 2.1s |
-| JavaScript 体积 | **0KB（默认）** | 85KB+ |
-| Lighthouse 性能分 | **98+** | 85-90 |
+| 默认客户端 JS | 零（组件构建时渲染成 HTML） | React 运行时随页面加载 |
+| 交互 JS | 岛屿架构，用到才加载 | 按组件/路由 hydrated |
+| 首屏路径 | 直接吐 HTML | 视渲染模式而定 |
+
+要判断谁更快，拿你自己的页面各跑一遍，用 PageSpeed Insights 或 Lighthouse 实测，比看任何对比表都准。
 
 但在需要大量客户端交互的场景（如仪表盘、后台管理），Next.js 的 React 生态和状态管理更具优势。
 
@@ -64,9 +67,9 @@ Next.js 是 React 的全栈框架，提供了 SSR（服务端渲染）、SSG（�
 
 ## 生态谁更丰富？
 
-Next.js 的生态系统明显更成熟。NPM 下载量是 Astro 的 10 倍以上，第三方库和教程资源丰富。
+Next.js 背靠 React，生态和第三方库更成熟，能直接复用的组件和教程资源更多。Astro 的优势在内容层（内容集合、Markdown/MDX），但涉及复杂表单、实时数据同步这类场景，现成方案相对少，多半要自己接。
 
-Astro 虽然增长迅速，但部分高级功能（如复杂表单处理、实时数据同步）的解决方案还在完善中。
+这里的取舍是：要生态复用选 Next.js，要内容优先的轻架构选 Astro。
 
 ## 什么场景该选哪个？
 
@@ -86,9 +89,9 @@ Astro 虽然增长迅速，但部分高级功能（如复杂表单处理、实�
 
 ## 2026 年有什么新变化？
 
-Astro 5.0 引入了 Server Islands 和国际化路由改进，让动态内容处理更灵活。Next.js 15 则专注于 React 19 整合和 Turbopack 稳定版，构建速度提升 50% 以上。
+Astro 引入了 Server Islands 和国际化路由改进，让动态内容处理更灵活。Next.js 则专注 React 19 整合和 Turbopack，构建工具链持续在换。具体版本号和特性以两家官网的更新日志为准——这类信息迭代很快，写死的年份数字很快就过期。
 
-两门框架都在向「静态 + 动态」的混合模式演进，差异在缩小。
+两门框架都在向「静态 + 动态」的混合模式演进，差异在缩小。做选择时别盯版本号，盯你自己的项目是内容多还是交互多。
 
 ## 总结
 

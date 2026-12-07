@@ -1,7 +1,7 @@
 ---
-title: "codebase-memory-mcp: The Tool That Lets AI Remember Your Entire Codebase, Indexing 158 Languages in Milliseconds"
+title: "codebase-memory-mcp: Let AI Remember Your Entire Codebase"
 pubDatetime: "2026-07-21T00:00:00.000Z"
-description: "codebase-memory-mcp is a high-performance code intelligence MCP server that indexes your entire codebase in milliseconds and supports 158 programming languages, so your AI coding assistant truly understands your project."
+description: "codebase-memory-mcp indexes your codebase into a local knowledge graph and exposes it to AI assistants over MCP. This guide covers the problem it solves, how to install it, who it's for, and where to check the real speed and language support figures."
 author: "Xiaozha"
 tags: ["MCP", "AI", "Development Tools", "Productivity"]
 draft: false
@@ -20,9 +20,7 @@ It's not that AI isn't smart enough. It's that AI can't see your entire codebase
 
 Traditional AI coding assistants either only see the handful of files you currently have open, or they force you to manually copy and paste context into the conversation. Faced with a large project of hundreds of thousands of lines, AI is like the proverbial blind men describing an elephant — it only sees the parts, never the whole.
 
-Today I want to introduce the tool built to solve exactly this problem: **codebase-memory-mcp**.
-
-Within four weeks of launch it racked up 7,400+ stars, gained 2,308 stars in a single day, and shot to the top of GitHub Trending as the fastest-growing project.
+**codebase-memory-mcp** is built to solve exactly this problem. Its popularity metrics — stars, growth rate — change daily, so check the [GitHub repo](https://github.com/DeusData/codebase-memory-mcp) for current numbers instead of memorizing a figure from an article.
 
 ---
 
@@ -39,16 +37,14 @@ With this setup, AI no longer blindly hunts through files. Instead, you can ask 
 - "What does the overall architecture of this module look like?"
 - "Find the code related to user authentication for me."
 
-**Key metrics at a glance:**
+**Core design — no hard numbers here**, since indexing speed, language count, and star count all change with each release. What holds over time:
 
-| Metric | Value |
-| --- | --- |
-| **Developed in** | C (for maximum performance) |
-| **Languages supported** | 158 programming languages |
-| **Indexing speed** | Millisecond-level (even large projects finish in seconds) |
-| **GitHub Stars** | 31.4K+ (growing fast) |
-| **Protocol support** | MCP (Model Context Protocol) |
-| **Indexing method** | Persistent knowledge graph |
+- **Local indexing:** structures your codebase into a persistent knowledge graph
+- **MCP protocol:** exposed to AI assistants through a standard interface
+- **Incremental updates:** edit a few files, rebuild only those
+- **Fully local:** indexing and queries never leave your machine
+
+For the current metrics (language count, indexing time, popularity), see the [repo README](https://github.com/DeusData/codebase-memory-mcp).
 
 ### What Is MCP?
 
@@ -69,25 +65,11 @@ AI assistants that currently support MCP include:
 
 ### 1. Millisecond-Level Indexing Speed
 
-Because codebase-memory-mcp is written in C, its performance is outstanding:
+How fast indexing runs depends on your project size, hardware, and the exact version — millisecond figures from someone else's setup don't transfer to yours. **Verify it yourself:** install it, run an index on your own project, and time it. More useful than any number here. The README's benchmark data is a reference, not a promise.
 
-- **Small projects** (a few thousand lines): indexed in a few milliseconds
-- **Medium projects** (tens of thousands of lines): indexed in a few hundred milliseconds
-- **Large projects** (hundreds of thousands of lines): indexed in a few seconds
+### 2. Multi-Language Support
 
-To put that in perspective: some similar tools need several minutes just to index a medium-sized project, while codebase-memory-mcp does it in milliseconds — a difference of over a thousandfold.
-
-### 2. Support for 158 Programming Languages
-
-No matter what language your project uses, this tool has it covered:
-
-- **Mainstream languages:** JavaScript/TypeScript, Python, Java, Go, Rust, C/C++, PHP, Ruby...
-- **Frontend frameworks:** React, Vue, Angular, Svelte...
-- **Backend frameworks:** Spring, Django, Flask, Express, FastAPI...
-- **Mobile development:** Swift, Kotlin, Flutter, React Native...
-- **And more:** SQL, Shell, Dockerfile, Markdown, YAML, JSON...
-
-Basically, if you can think of a programming language, it probably supports it.
+It covers mainstream languages and common framework configs — JavaScript/TypeScript, Python, Java, Go, Rust, C/C++, and more. For the exact language list and how deeply each is parsed, see the README's language section.
 
 ### 3. Deep Semantic Understanding
 
@@ -183,16 +165,16 @@ AI identifies all the dependencies and call sites, making your refactoring much 
 
 ## How Does It Compare?
 
-| Feature | codebase-memory-mcp | GitHub Copilot | Plain full-text search |
+| Dimension | codebase-memory-mcp | GitHub Copilot | Plain full-text search |
 | --- | --- | --- | --- |
-| **Indexing speed** | Milliseconds | Cloud-based indexing | Seconds to minutes |
-| **Semantic understanding** | ✅ Deep understanding | ✅ Partial support | ❌ Keyword-only |
-| **Runs locally** | ✅ Fully local | ❌ Cloud processing | ✅ Local |
-| **Code privacy** | ✅ Never uploaded | ❌ Uploaded to cloud | ✅ Never uploaded |
-| **Call-graph analysis** | ✅ Full call chains | ⚠️ Limited support | ❌ Not supported |
-| **Multi-language support** | ✅ 158 languages | ✅ Mainstream languages | ✅ All text |
-| **MCP protocol** | ✅ Native support | ❌ Not supported | ❌ Not supported |
-| **Open source** | ✅ Fully open source | ❌ Commercial product | — |
+| **Where it runs** | Fully local | Cloud processing | Local |
+| **Code privacy** | Never uploaded | Uploaded to cloud | Never uploaded |
+| **Semantic understanding** | Structured knowledge graph | Partial support | Keyword-only |
+| **Call-graph analysis** | Supports call chains | Limited support | Not supported |
+| **MCP protocol** | Native support | Not supported | Not supported |
+| **Open source** | Yes | No (commercial) | — |
+
+(This table compares design orientation, not benchmarks. Each product's implementation evolves — check official docs.)
 
 ---
 

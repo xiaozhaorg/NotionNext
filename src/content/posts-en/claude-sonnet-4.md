@@ -12,7 +12,7 @@ zhSlug: "claude-sonnet-4"
 
 Want an AI that actually writes code, not just autocompletes a line and falls over on a big project?
 
-**Claude Sonnet 4** is built for coding — it scores 72.7% on SWE-bench Verified, ahead of comparable models.
+**Claude Sonnet 4** is built for coding. It consistently ranks near the top on software-engineering benchmarks like SWE-bench Verified — the exact score changes with each release, so check the [official Anthropic page](https://www.anthropic.com/claude/sonnet) rather than memorizing a number from an article.
 
 Here's what it's good at, how to use the Claude Code tool, and how it compares to GPT and DeepSeek.
 
@@ -20,21 +20,19 @@ Here's what it's good at, how to use the Claude Code tool, and how it compares t
 
 ## Where Does Sonnet 4 Excel?
 
-### 1. A Breakthrough in Programming Capability
+### 1. Programming Capability
 
-Sonnet 4 scores **72.7%** on the SWE-bench Verified benchmark, beating every comparable model on the market.
+Its real strengths show up in day-to-day engineering:
 
-Specific improvements include:
+- More stable multi-file refactoring — changing one place is less likely to break others
+- Better grasp of long codebase context
+- Debugging that traces errors toward the root cause, not just the surface symptom
 
-- More stable multi-file refactoring
-- Better understanding of long codebase context
-- Debugging skills approaching the level of a senior engineer
+These are directional judgments, not benchmark conclusions. Whether it fits you is something to test on a real task from your own project.
 
 ### 2. Enhanced Reasoning Depth
 
-Compared with Sonnet 3.5, Sonnet 4 shows a clear leap in complex reasoning ability.
-
-It performs especially well on math competitions, logic puzzles, and coding contests.
+Compared with its predecessor, complex reasoning is noticeably stronger, especially on math, logic, and coding contests.
 
 ---
 
@@ -55,16 +53,21 @@ Claude Code is Anthropic's command-line AI coding assistant. Its core features i
 
 ## How Does It Compare?
 
-| Model | Coding Ability | Reasoning Ability | Price (Input/Output) |
-| --- | --- | --- | --- |
-| Claude Sonnet 4 | 9.5/10 | 9.5/10 | $3/$15 per 1M |
-| GPT-5.6 | 9.0/10 | 9.0/10 | $3/$12 per 1M |
-| DeepSeek V4 | 8.8/10 | 8.5/10 | $0.14/$0.28 per 1M |
+Here's the division of labor:
+
+- **Claude Sonnet 4:** strongest at cross-file refactoring, architecture understanding, and code review; pairs best with Claude Code
+- **GPT models:** mature ecosystem and tooling, steady on everyday coding tasks
+- **DeepSeek models:** far cheaper, good enough for routine coding, but verify on complex architecture work
+
+Prices shift every quarter. Check the live pricing pages: [Anthropic](https://www.anthropic.com/pricing), [OpenAI](https://openai.com/api/pricing/), [DeepSeek](https://api-docs.deepseek.com/quick_start/pricing).
 
 ---
 
 ## Summary
 
-Claude Sonnet 4 is currently one of the most powerful large models for programming. Combined with the Claude Code tool, it can significantly improve your development efficiency.
+Claude Sonnet 4 is a top-tier model for programming, and combined with Claude Code it can meaningfully improve your efficiency. If your project has high standards for code quality, spend a few minutes testing it on a real task — don't copy someone else's numbers or conclusions.
 
-If your project has high standards for code quality, it's well worth giving it a try.
+**Resources**
+- Claude: https://claude.ai/
+- Claude Code install: https://docs.anthropic.com/en/docs/claude-code
+- API pricing: https://www.anthropic.com/pricing

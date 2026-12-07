@@ -40,11 +40,14 @@ No cheerleading here. This guide breaks down language features, performance, con
 
 ## Which Is Faster?
 
-In benchmarks, Rust is typically 2–10x faster than Go, with the gap widest in CPU-bound workloads such as image processing and cryptographic computation.
+Bottom line: Rust has a higher performance ceiling, but there is no universal "N times faster" answer. Rust tends to score better on standardized tests like Benchmarks Game, but those push algorithms to the limit — in a real workload (database queries, network round trips) the gap can shrink to something you can't even measure. To see the numbers yourself, filter by language on [Benchmarks Game](https://benchmarksgame-team.pages.debian.net/benchmarksgame/) rather than memorizing any multiplier.
 
-In I/O-bound scenarios — web services and API gateways, for example — the difference narrows to under 20%.
+- **CPU-bound** (image processing, crypto, encoding/decoding): Rust has the edge — no GC, zero-cost abstractions, more room to optimize.
+- **I/O-bound** (web services, API gateways): close, because network latency dominates and drowns out language differences.
+- **Memory footprint and cold start:** Rust, since there's no runtime to initialize.
+- **Latency stability:** Rust, since Go's GC can cause occasional pauses.
 
-Go's garbage collector can become a bottleneck in latency-sensitive cases like high-frequency trading, whereas Rust's deterministic memory management is a better fit for that kind of workload.
+Go's garbage collector can become a bottleneck in latency-sensitive cases like high-frequency trading. Go's GC has improved a lot over the years, but determinism still favors Rust. Whether that matters for you is something to load-test on your own workload — not something a multiplier table can tell you.
 
 ---
 
@@ -88,9 +91,9 @@ For large projects, Rust's type system and module design do a better job of keep
 
 ## What's New in 2026?
 
-Go 1.24 introduces further generics optimizations and toolchain improvements, shaving about 15% off compile times.
+Go continues to refine generics and the toolchain, and keeps adding standard-library packages like `slices` and `maps`. For exactly what changed in each release, see the [official Go release notes](https://go.dev/doc/devel/release).
 
-Rust's 2024 Edition brings cleaner async syntax and better error messages, making the language a bit friendlier for newcomers.
+Rust's 2024 Edition brings cleaner async syntax and better error messages, making the language a bit friendlier for newcomers. Check the [official Rust announcements](https://blog.rust-lang.org/) for exact details.
 
 Both languages are steadily evolving toward the same goal: high performance plus ease of use.
 
