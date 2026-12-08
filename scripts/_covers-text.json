@@ -714,5 +714,53 @@
   "docker-running-but-cant-access-en": {
     "headline": "Running, But Not Reachable",
     "subhead": "Why Docker ports won't open, and where to look"
+  },
+  "android-ad-cleaner": {
+    "headline": "国产安卓广告 不root能关吗",
+    "subhead": "六种广告逐类清理 可一键还原"
+  },
+  "android-ad-cleaner-en": {
+    "headline": "Android Ads Without Root",
+    "subhead": "Six Categories, One-Click Rollback"
+  },
+  "ainiee": {
+    "headline": "游戏小说字幕漫画 一起翻",
+    "subhead": "AiNiee 四类翻译一个界面搞定"
+  },
+  "ainiee-en": {
+    "headline": "One Tool for All Translation",
+    "subhead": "Games, Books, Subtitles, Comics, Video"
+  },
+  "craft-anything": {
+    "headline": "看上别的软件 让AI照着做",
+    "subhead": "研究→构建→检查→迭代 四步走"
+  },
+  "craft-anything-en": {
+    "headline": "Let AI Study It and Rebuild It",
+    "subhead": "Study, Build, Check, Refine"
+  },
+  "mangodisk": {
+    "headline": "C盘又满了 谁在吃空间",
+    "subhead": "先看清占用 再动手清理"
+  },
+  "mangodisk-en": {
+    "headline": "What Is Eating Your C Drive",
+    "subhead": "See the Space, Then Clean It"
+  },
+  "orbitstart": {
+    "headline": "一键进入工作状态",
+    "subhead": "OrbitStart 把入口按任务组织"
+  },
+  "orbitstart-en": {
+    "headline": "One Click Into Work Mode",
+    "subhead": "OrbitStart Organizes by Task"
+  },
+  "opencode-plugins": {
+    "headline": "OpenCode 插件装哪些",
+    "subhead": "长期在用的7个 别乱装"
+  },
+  "opencode-plugins-en": {
+    "headline": "Which OpenCode Plugins to Install",
+    "subhead": "Seven I Actually Keep Around"
   }
 }
