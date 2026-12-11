@@ -735,6 +735,14 @@
     "headline": "看上别的软件 让AI照着做",
     "subhead": "研究→构建→检查→迭代 四步走"
   },
+  "omnivoice-voice-cloning": {
+    "headline": "一段录音复刻你的声音",
+    "subhead": "OmniVoice 零样本声音克隆 600种语言"
+  },
+  "omnivoice-voice-cloning-en": {
+    "headline": "Clone Your Voice From One Clip",
+    "subhead": "OmniVoice Zero-Shot TTS, 600+ Languages"
+  },
   "craft-anything-en": {
     "headline": "Let AI Study It and Rebuild It",
     "subhead": "Study, Build, Check, Refine"
