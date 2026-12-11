@@ -762,5 +762,13 @@
   "opencode-plugins-en": {
     "headline": "Which OpenCode Plugins to Install",
     "subhead": "Seven I Actually Keep Around"
+  },
+  "free-software-collection": {
+    "headline": "免费软件能替掉付费工具吗",
+    "subhead": "22个实用软件 按场景逐个说"
+  },
+  "free-software-collection-en": {
+    "headline": "Can Free Software Replace Paid Tools",
+    "subhead": "22 Picks by Real-World Task"
   }
 }
