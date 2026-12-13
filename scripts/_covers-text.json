@@ -743,6 +743,14 @@
     "headline": "Clone Your Voice From One Clip",
     "subhead": "OmniVoice Zero-Shot TTS, 600+ Languages"
   },
+  "codex-cli-getting-started": {
+    "headline": "Codex CLI 从零到第一次对话",
+    "subhead": "装好 登录 跑通 官方流程"
+  },
+  "codex-cli-getting-started-en": {
+    "headline": "Codex CLI From Zero to First Chat",
+    "subhead": "Install, Sign In, Run the Official Flow"
+  },
   "craft-anything-en": {
     "headline": "Let AI Study It and Rebuild It",
     "subhead": "Study, Build, Check, Refine"
