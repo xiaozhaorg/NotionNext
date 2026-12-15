@@ -1,0 +1,2 @@
+# 百度站长验证文件必须原样返回 200，禁止 Pages 的 .html 去后缀 308 跳转
+/baidu_verify_codeva-J6I1Q09NEA.html  /baidu_verify_codeva-J6I1Q09NEA.html  200
