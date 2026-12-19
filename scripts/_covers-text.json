@@ -786,5 +786,21 @@
   "free-software-collection-en": {
     "headline": "Can Free Software Replace Paid Tools",
     "subhead": "22 Picks by Real-World Task"
+  },
+  "hashpay-crypto-payment-gateway": {
+    "headline": "给网站加USDT收款不买服务器",
+    "subhead": "HashPay 多链收款网关 Cloudflare部署"
+  },
+  "hashpay-crypto-payment-gateway-en": {
+    "headline": "USDT Payments Without a Server",
+    "subhead": "HashPay Multi-Chain Gateway on Cloudflare"
+  },
+  "cffk-storefront-cloudflare": {
+    "headline": "不买服务器搭个自动发货商城",
+    "subhead": "CFFK 卡密发卡系统 Cloudflare部署"
+  },
+  "cffk-storefront-cloudflare-en": {
+    "headline": "Storefront With Auto Delivery, No Server",
+    "subhead": "CFFK Digital Goods Shop on Cloudflare"
   }
 }
