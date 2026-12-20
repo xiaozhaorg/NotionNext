@@ -1,7 +1,7 @@
 ---
-title: Buying a Mainland China Cloud Server? How to Use Aliyun's New-User Deals Right
+title: Is Aliyun's ¥99/Year Server Worth It? Let's Break Down the Numbers
 pubDatetime: "2026-12-20T22:05:00.000Z"
-description: "Aliyun runs frequent new-user ECS deals, but configs, regions and renewal prices are full of pitfalls. This guide covers how to pick the right config, check renewal pricing and handle ICP filing — and why I won't quote a fixed price. Data checked 2026-12-20; prices are subject to the live promo page."
+description: "Aliyun ECS Economy e instance: ¥99/year (2 cores, 2 GB, 3 Mbps unmetered, 40 GB ESSD), open to new and existing users, same-price renewal locked until 2029-03-31. This guide breaks down the specs, renewal rules, use cases and what to check before buying. Data checked 2026-12-20."
 author: 小吒
 tags:
   - VPS
@@ -9,114 +9,114 @@ tags:
   - deal
 draft: false
 ogImage: "/images/aliyun-ecs-promotion-en-real.webp"
-coverAlt: "Cloud server console illustration showing instance config, region choice and renewal price"
+coverAlt: "Cloud server specs and pricing illustration showing 2 cores 2 GB, 99 yuan per year and same-price renewal"
 enSlug: "aliyun-ecs-promotion"
 ---
 
-You want to host a site or a small app backend in mainland China — and the server prices make you wince.
+You want a mainland China server, and the quotes come back at hundreds a year. You pull your hand back.
 
-You search for Aliyun server deals and see screenshots of "2 cores, 2 GB, around 100 yuan a year." Click in and either you're not a new user, or the config is useless.
+You see a screenshot of "Aliyun ¥99/year" and your first thought is: a scam? New users only? Renewal doubles? Specs gutted?
 
-You finally order, then the renewal price jumps several times in year two — the first-year price was just the bait.
+Let's do the math properly — ¥99 a year is under ¥0.30 a day. What do you actually get?
 
-This guide covers the right way to buy an Aliyun ECS: how to pick a config, read the renewal price, and handle ICP filing. I won't quote a fixed price — the reason is below.
+This guide lays out the numbers: the exact specs, whether renewal is really the same price, what you can run on it, and what to check before buying. All figures come from Aliyun's official promo page, checked **2026-12-20**.
 
-> Information checked on **2026-12-20**. Cloud deals rotate and prices float in real time — confirm the current config and price on the **official promo page**.
+> Specs, eligibility and renewal rules can change. The official Aliyun promo page is the source of truth.
 
-## First: are you a "new user"?
+## What do you get for ¥99?
 
-Aliyun's low-price deals are almost all **new-user only** — usually meaning an account that has never bought any Aliyun product, or is buying a specific product for the first time.
+The promo machine is Aliyun ECS **Economy e instance**. The official page lists:
 
-Before ordering, confirm:
+- 🖥️ **2 CPU cores**
+- 🧠 **2 GB RAM**
+- 🌐 **3 Mbps fixed bandwidth, unmetered traffic**
+- 💾 **40 GB ESSD Entry disk**
+- 💰 **¥99/year**
+- 📉 List price **¥1,507.56/year** — about **¥0.27 per day**
 
-- ✅ Is your account freshly registered, with no prior Aliyun purchases?
-- ✅ Is this deal "new-user first purchase" or open to existing users?
-- ✅ A real-name identity typically gets one shot — don't cycle relatives' information to farm deals (risky)
+The line worth singling out: **3 Mbps fixed bandwidth with unmetered traffic**. Many low-price plans bill by traffic, so a few extra visitors cost extra. This one is fixed-bandwidth with no traffic charge — a personal site, blog or small tool won't get a surprise bill for bandwidth.
 
-This is the gate. Many people get all the way to checkout before finding out they don't qualify. Check eligibility first, then look at config.
+2 cores / 2 GB isn't high-end by today's standards, but for a blog, testing or a few lightweight projects, it's a solid entry tier.
 
-## How to pick a config
+## The real point: same-price renewal, locked to 2029
 
-Same budget, wrong config = wasted money. Match by use case:
+"¥99/year" alone isn't rare. What makes this deal stand out is the **renewal rule**.
 
-- **Personal blog / showcase site** → 1 core 2 GB or 2 core 2 GB is enough, 1–3 Mbps bandwidth
-- **Mini-program / API backend** → 2 core 4 GB is safer, bandwidth by concurrency
-- **Learning / Linux practice** → the lowest tier is fine for running commands and installing tools
+The official page states:
 
-**Two key reminders**:
+- ✅ **Open to new and existing users** — not new-user-only; existing users who qualify can buy
+- ✅ **Same-price renewal** — renew at ¥99/year, not a first-year teaser
+- ✅ **Price locked until 2029-03-31** — renewal at this rate up to that date
 
-1. **RAM matters more than CPU**: small sites are usually RAM-bound — 1 GB struggles with MySQL + a web server; take 2 GB if you can
-2. **Don't skimp on bandwidth**: 1 Mbps ≈ 128 KB/s to mainland users — image-heavy sites crawl; go 3 Mbps+ if budget allows
+Do the four-year math:
 
-## Why I won't quote a fixed price
+```
+¥99/year × 4 years = ¥396
+```
 
-This deserves a clear word.
+Four years for ¥396 — ¥99 a year, ¥8.25 a month. For a blog, test environment or small project that stays up long-term, that's effectively a rounding error.
 
-At topic-selection time I saw deals like "2 cores, 2 GB, 3 Mbps, ~99 yuan/year for several years." But **on the check date (2026-12-20) that specific plan wasn't visible on Aliyun's official promo page** — the page was pushing AI products, and ECS deals rotate through the activity section with changing configs and prices.
+**One honest caveat**: this is "same-price renewal if you meet the promo rules," not "locked at ¥99 forever." Each renewal still needs to meet the activity conditions — check the renewal page at the time.
 
-So the rule holds: **don't write a price I can't verify**. A stale number does less for you than a link to the live official page.
+## Three freebies — don't skip them
 
-(The purchase link is at the end — the official address.)
+The official page also lists perks that users who haven't bought these products can activate for free:
 
-## Renewal price: the biggest trap
+- 🛡️ **Free vulnerability patching + config checks**: automatic patching, weak-password and open-port checks
+- 🛡️ **Free enterprise host protection (1 instance)**: detects trojans, cryptominers, backdoors, alerts on abnormal processes
+- 💾 **100 GiB file backup**: recover from deletion, encryption or downtime; roll back to a pre-incident point
 
-The catch with cheap cloud servers is almost always renewal.
+These cost money separately, so claiming them adds a layer of protection to a cheap machine. After buying, go back to the promo page and activate the security bundle.
 
-- **First-purchase ≠ renewal**: many deals cover only year one (or a few years); renewal reverts to list price, often several times higher
-- **Read the rules**: expand "activity rules" before ordering and look for "renewal price" or "renews at list price"
-- **Do the total math**: don't just look at year one — add first purchase + renewal over your intended term and compute the annual average
+## What can you run on it?
 
-If you'll use it long-term, a slightly higher first price with transparent renewal beats a rock-bottom first-year trap.
+The official page lists three typical uses; here's the translation for a solo developer:
 
-## ICP filing: mandatory for mainland servers
+- **Personal blog / content site**: WordPress, Typecho or Halo — bind a domain and you're live. 3 Mbps unmetered means visitors are free to browse; 40 GB holds plenty of text and images.
+- **Dev testing / learning**: set up LNMP, Java Web or Node.js, run demos, deploy a graduation project, learn Linux and Docker. Break it and reinstall — no pain.
+- **Launch a personal project**: deploy a tool, bot or small site you wrote, give it a real address, keep cron jobs running, push updates anytime.
 
-A server in mainland China needs **ICP filing** for the site to be publicly accessible.
+In short: **if you want a stable place to host something without a monthly bill, this covers it.**
 
-- Aliyun offers free filing: submit documents → Aliyun's initial review → authority review (usually a couple of weeks)
-- The site can't be accessed during filing — plan for it
-- If you don't want to file, consider Hong Kong, China or overseas nodes — but speed and price are a different calculation
+For more serious production use, the page also shows an upgrade path — domains, SSL certificates, RDS and OSS can be added on demand, no rebuild needed.
 
-Beginners often miss this: they buy the server then realize they can't launch. Understand the filing process before ordering.
+## Five things to check before buying
 
-## Who it suits
+Cheap or not, run through these:
 
-**Good for**:
-
-- ✅ Sites/apps with mainly mainland China users needing low latency
-- ✅ New users eligible for the deal who want to cut year-one cost
-- ✅ People willing to do ICP filing for a long-term legitimate site
-
-**Not for**:
-
-- ❌ Purely temporary tests with no interest in filing (consider overseas nodes)
-- ❌ Existing Aliyun users who don't qualify (the price advantage is gone)
-- ❌ Complete beginners with no ops basics (you configure the environment yourself)
+1. **It's a mainland node**: good for mainland-facing sites; if your audience is overseas, look elsewhere
+2. **Real-name verification required**: both new and existing users must meet the promo conditions
+3. **Only the specified config is ¥99**: 2 cores / 2 GB / 3 Mbps / 40 GB ESSD Entry — not every Aliyun server is ¥99
+4. **Same-price renewal is conditional**: you must meet the promo rules each year, not locked forever
+5. **Add-ons cost extra**: domains, certificates, databases and OSS are billed separately — ¥99 isn't all-inclusive
 
 ## FAQ
 
-**How many times can I use a new-user deal?**
-Usually once per real-name identity — check the specific rules. Don't register repeatedly under others' names; account bans are a risk.
+**Can existing users really buy it?**
+The official page says "new and existing users." Whether you qualify depends on your account and the promo rules — check your dashboard.
 
-**Can I upgrade the config later?**
-Yes, ECS supports upgrades, but the upgraded config bills at list price — often not worth it. So pick a config good for one to two years up front.
+**Is ¥99 a permanent price?**
+No. It's "price locked to 2029-03-31, same-price renewal until then." Pricing after that depends on the activity at the time.
 
-**Do overseas nodes need filing?**
-No mainland filing needed, but access speed and stability for mainland users are worse than mainland nodes, and prices are usually higher.
+**Is 3 Mbps enough?**
+For a personal blog, showcase site or small tool, yes. High-concurrency, high-traffic workloads need an upgrade.
 
-**Is it refundable?**
-Cloud servers bill by usage time; refund policy depends on the specific deal. Read the rules before ordering.
+**Does it support ICP filing?**
+Yes. Mainland nodes can go through the filing process; Aliyun provides filing services.
+
+**Can I get a refund?**
+The official page notes "5-day no-reason refund" — check the specific terms.
 
 ## Resources
 
-- Aliyun site: https://www.aliyun.com
-- Promo page: https://www.aliyun.com/activity
+- Aliyun ¥99 promo: https://www.aliyun.com/activity/ecs/99program
 - ECS product: https://www.aliyun.com/product/ecs
 - ICP filing: https://beian.aliyun.com
 
 ## Wrap-up
 
-Buying an Aliyun server as a beginner isn't about grabbing the lowest price — it's about **confirming new-user eligibility, picking the right config, doing the renewal math, and planning for filing**. Get those four right and you won't get "bait-priced in year one, fleeced in year two."
+¥99/year, 2 cores / 2 GB, 3 Mbps unmetered, open to everyone, same-price renewal locked to 2029 — this Aliyun Economy e instance is a strong pick for developers who want to host a blog, test projects or learn Linux on the cheap. Read the config, renewal conditions and add-on costs before you buy — then don't miss it.
 
-> Prices and deals checked 2026-12-20 and subject to change — confirm on the live official promo page before ordering.
+> Data checked 2026-12-20; the promo can change. Confirm on the live official page before ordering.
 
-Share your Aliyun buying experience in the comments.
+What have you built on this machine? Share it in the comments.
