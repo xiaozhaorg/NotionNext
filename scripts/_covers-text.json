@@ -818,5 +818,13 @@
   "openlist-multi-drive-hub-en": {
     "headline": "45 Cloud Drives, One Entry Point",
     "subhead": "OpenList, the Community Fork of AList"
+  },
+  "gotify-self-hosted-push": {
+    "headline": "服务器告警 直达手机",
+    "subhead": "Gotify 自建推送 一条命令搞定"
+  },
+  "gotify-self-hosted-push-en": {
+    "headline": "Server Alerts, On Your Phone",
+    "subhead": "Gotify Self-Hosted Push in One Command"
   }
 }
