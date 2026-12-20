@@ -826,5 +826,13 @@
   "gotify-self-hosted-push-en": {
     "headline": "Server Alerts, On Your Phone",
     "subhead": "Gotify Self-Hosted Push in One Command"
+  },
+  "bark-ios-self-hosted-push": {
+    "headline": "iPhone 也能收自建推送",
+    "subhead": "Bark 补上 iOS 端 和 Gotify 组双端"
+  },
+  "bark-ios-self-hosted-push-en": {
+    "headline": "Push Alerts to Your iPhone",
+    "subhead": "Bark + Gotify, Both Ends Covered"
   }
 }
