@@ -842,5 +842,13 @@
   "newsnow-hot-news-aggregator-en": {
     "headline": "Eight Apps Just to Check Trends",
     "subhead": "Self-Host a Clean NewsNow Feed"
+  },
+  "pdfcraft-browser-pdf-tools": {
+    "headline": "PDF 处理不上传服务器",
+    "subhead": "PDFCraft 浏览器里全干完 隐私无忧"
+  },
+  "pdfcraft-browser-pdf-tools-en": {
+    "headline": "Process PDFs Without Uploading",
+    "subhead": "PDFCraft Runs Entirely in Your Browser"
   }
 }
