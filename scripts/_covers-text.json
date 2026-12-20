@@ -810,5 +810,13 @@
   "it-tools-dev-toolbox-en": {
     "headline": "86 Online Tools in One Box",
     "subhead": "IT-Tools Open-Source Toolbox, Runs Locally"
+  },
+  "openlist-multi-drive-hub": {
+    "headline": "45种网盘聚成一个入口",
+    "subhead": "OpenList AList社区分支 文件不再东一块西一块"
+  },
+  "openlist-multi-drive-hub-en": {
+    "headline": "45 Cloud Drives, One Entry Point",
+    "subhead": "OpenList, the Community Fork of AList"
   }
 }
