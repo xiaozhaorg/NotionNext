@@ -802,5 +802,13 @@
   "cffk-storefront-cloudflare-en": {
     "headline": "Storefront With Auto Delivery, No Server",
     "subhead": "CFFK Digital Goods Shop on Cloudflare"
+  },
+  "it-tools-dev-toolbox": {
+    "headline": "86个在线工具一次装齐",
+    "subhead": "IT-Tools 开源工具箱 本地运行数据不出浏览器"
+  },
+  "it-tools-dev-toolbox-en": {
+    "headline": "86 Online Tools in One Box",
+    "subhead": "IT-Tools Open-Source Toolbox, Runs Locally"
   }
 }
