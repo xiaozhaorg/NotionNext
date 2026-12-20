@@ -938,5 +938,13 @@
   "spaceship-domain-registration-en": {
     "headline": "No More Renewal Shock on Domains",
     "subhead": "Spaceship Charges You Its Cost, Every Year"
+  },
+  "aliyun-esa-free-cdn": {
+    "headline": "不限流量的海外 CDN 白嫖指南",
+    "subhead": "阿里云 ESA 免费版 长期免费无邀请码"
+  },
+  "aliyun-esa-free-cdn-en": {
+    "headline": "Unlimited-Traffic CDN, Free for Good",
+    "subhead": "Alibaba Cloud ESA Free Tier, No Invite Needed"
   }
 }
