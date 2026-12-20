@@ -834,5 +834,13 @@
   "bark-ios-self-hosted-push-en": {
     "headline": "Push Alerts to Your iPhone",
     "subhead": "Bark + Gotify, Both Ends Covered"
+  },
+  "newsnow-hot-news-aggregator": {
+    "headline": "刷热榜要开八个App",
+    "subhead": "NewsNow 自建一个干净的聚合页"
+  },
+  "newsnow-hot-news-aggregator-en": {
+    "headline": "Eight Apps Just to Check Trends",
+    "subhead": "Self-Host a Clean NewsNow Feed"
   }
 }
