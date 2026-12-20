@@ -906,5 +906,21 @@
   "cloudflare-temp-email-en": {
     "headline": "Stop Flooding Your Real Inbox",
     "subhead": "Self-Host a Temp Email on Cloudflare"
+  },
+  "umami-zero-cost-analytics": {
+    "headline": "访问统计 数据自己掌握",
+    "subhead": "Umami 免费额度自建 不花一分钱"
+  },
+  "umami-zero-cost-analytics-en": {
+    "headline": "Your Analytics, Your Data, Zero Cost",
+    "subhead": "Umami on Free Tiers, No Monthly Bill"
+  },
+  "free-php-hosting-2026": {
+    "headline": "三家免费主机 谁是真免费",
+    "subhead": "HyperPHP / TinkerHost / GoogieHost 对比"
+  },
+  "free-php-hosting-2026-en": {
+    "headline": "Three Free Hosts, Compared",
+    "subhead": "HyperPHP / TinkerHost / GoogieHost"
   }
 }
