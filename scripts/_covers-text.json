@@ -922,5 +922,29 @@
   "free-php-hosting-2026-en": {
     "headline": "Three Free Hosts, Compared",
     "subhead": "HyperPHP / TinkerHost / GoogieHost"
+  },
+  "raksmart-cn2-vps": {
+    "headline": "便宜 CN2 VPS 怎么买不踩坑",
+    "subhead": "RakSmart 下单前先看这几点"
+  },
+  "raksmart-cn2-vps-en": {
+    "headline": "Cheap CN2 VPS, Without the Traps",
+    "subhead": "What to Check Before Ordering RakSmart"
+  },
+  "aliyun-ecs-promotion": {
+    "headline": "阿里云服务器 新手怎么买才不亏",
+    "subhead": "新用户优惠的正确打开方式"
+  },
+  "aliyun-ecs-promotion-en": {
+    "headline": "Buying an Aliyun ECS? Read This First",
+    "subhead": "New-User Deals Without the Renewal Shock"
+  },
+  "spaceship-domain-registration": {
+    "headline": "域名别再被续费翻倍套路",
+    "subhead": "Spaceship 按成本价 注册续费一个价"
+  },
+  "spaceship-domain-registration-en": {
+    "headline": "No More Renewal Shock on Domains",
+    "subhead": "Spaceship Charges You Its Cost, Every Year"
   }
 }
