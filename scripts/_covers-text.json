@@ -850,5 +850,61 @@
   "pdfcraft-browser-pdf-tools-en": {
     "headline": "Process PDFs Without Uploading",
     "subhead": "PDFCraft Runs Entirely in Your Browser"
+  },
+  "inkstone-markdown-notebook": {
+    "headline": "笔记自建 不养服务器",
+    "subhead": "Inkstone 把 Markdown 塞进 Cloudflare"
+  },
+  "inkstone-markdown-notebook-en": {
+    "headline": "Self-Host Notes, No Server",
+    "subhead": "Inkstone Runs Markdown on Cloudflare"
+  },
+  "sink-link-shortener": {
+    "headline": "短链接自己搭 还带统计",
+    "subhead": "Sink 跑在 Cloudflare 免费额度上"
+  },
+  "sink-link-shortener-en": {
+    "headline": "Self-Host a Shortener, Analytics Included",
+    "subhead": "Sink Runs on Cloudflare's Free Tier"
+  },
+  "roim-picx-cloudflare-image-hosting": {
+    "headline": "图床零成本 自己掌控",
+    "subhead": "roim-picx 用 Cloudflare 免费额度搭图床"
+  },
+  "roim-picx-cloudflare-image-hosting-en": {
+    "headline": "Free Image Hosting, You Control It",
+    "subhead": "roim-picx on Cloudflare's Free Tier"
+  },
+  "edgechat-cloudflare-chat": {
+    "headline": "私密聊天室 不养服务器",
+    "subhead": "EdgeChat 跑在 Cloudflare 上"
+  },
+  "edgechat-cloudflare-chat-en": {
+    "headline": "Private Chat Without a Server",
+    "subhead": "EdgeChat Runs on Cloudflare"
+  },
+  "wallos-subscription-tracker": {
+    "headline": "自动续费 别再扣到麻木",
+    "subhead": "Wallos 自建续费提醒 钱花在哪一目了然"
+  },
+  "wallos-subscription-tracker-en": {
+    "headline": "Stop Auto-Renewal Surprises",
+    "subhead": "Self-Host Wallos and See Every Subscription"
+  },
+  "nodewarden-cloudflare-password-manager": {
+    "headline": "密码管理器 不养服务器",
+    "subhead": "NodeWarden 把 Bitwarden 塞进 Cloudflare"
+  },
+  "nodewarden-cloudflare-password-manager-en": {
+    "headline": "Password Manager, No Server",
+    "subhead": "NodeWarden Puts Bitwarden on Cloudflare"
+  },
+  "cloudflare-temp-email": {
+    "headline": "注册验证 别再污染主邮箱",
+    "subhead": "用 Cloudflare 自建临时邮箱"
+  },
+  "cloudflare-temp-email-en": {
+    "headline": "Stop Flooding Your Real Inbox",
+    "subhead": "Self-Host a Temp Email on Cloudflare"
   }
 }
