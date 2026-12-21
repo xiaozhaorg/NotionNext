@@ -948,19 +948,19 @@
     "subhead": "Alibaba Cloud ESA Free Tier, No Invite Needed"
   },
   "snow-shot-screenshot-tool": {
-    "headline": "截图取字贴图录屏，一个全包",
-    "subhead": "Snow Shot 免费开源 本地 OCR"
+    "headline": "截图取字不联网，贴图钉在屏幕上",
+    "subhead": "Snow Shot · 本地 OCR 与置顶"
   },
   "snow-shot-screenshot-tool-en": {
-    "headline": "One App for Screenshots and OCR",
-    "subhead": "Snow Shot, Free and Offline-Friendly"
+    "headline": "Local OCR, Pinned Above Your Windows",
+    "subhead": "Snow Shot · Bind One Shortcut First"
   },
   "filee-drag-drop-converter": {
-    "headline": "拖一下就转完，不上传",
-    "subhead": "Filee 270 种格式 离线转换"
+    "headline": "不用装 Office，也不用上传",
+    "subhead": "Filee · Ctrl 拖拽转 270 种格式"
   },
   "filee-drag-drop-converter-en": {
-    "headline": "Drag. Drop. Converted.",
-    "subhead": "Filee, 270 Formats, No Uploads"
+    "headline": "270 Formats, No Office, No Upload",
+    "subhead": "Filee · Hold Ctrl and Drag"
   }
 }

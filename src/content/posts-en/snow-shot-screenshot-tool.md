@@ -1,7 +1,7 @@
 ---
-title: Tired of Installing Separate Apps for Screenshots, OCR, Pins and Recording?
+title: "Snow Shot: Local OCR on a Selection, and Pinned Images Above Other Windows"
 pubDatetime: "2026-12-22T00:00:00.000Z"
-description: Snow Shot is a free, open-source screenshot and screen recording tool for Windows and macOS. Scrolling captures, annotation, local OCR, pinned images, GIF recording and MCP integration in one app. Here's how to install it and which edition to pick.
+description: Taking a screenshot is easy; the text extraction, side-by-side reference and recording afterward are the messy part. Snow Shot puts those in one app. Local OCR and pinned images are the two features I keep using, plus the real differences between the Full and Mini editions.
 author: 小吒
 tags:
   - Open Source
@@ -18,21 +18,19 @@ zhSlug: "snow-shot-screenshot-tool"
 
 Taking the screenshot is the easy part. It's everything after that gets messy.
 
-Want the text inside it — open an OCR app. Want to keep a reference pinned beside your code — install a pinning tool. Want to record a walkthrough — launch a screen recorder.
+A quote from a chat log you want as text. A reference image you want pinned next to your editor while you code. A short walkthrough to record for a colleague. That used to mean three apps, and the text extraction was the awkward one — screenshots with customer names or internal dashboards don't belong on a cloud OCR service.
 
-And some screenshots you just don't want to send to a cloud OCR service: chat logs, internal dashboards, that kind of thing.
+Snow Shot puts those jobs in one app. The two I keep coming back to are local OCR and pinned images.
 
-Snow Shot puts all of this into one free, open-source app for Windows and macOS, with 9,088 stars on GitHub as of 2026-12-22 ([repo](https://github.com/mg-chao/snow-shot)) under GPL-3.0-or-later. Two things sold me on it: **OCR runs locally**, and **you can pin images above other windows**. There's a lot else in there, but those two alone are worth the install.
+## Text that stays on the machine, images that stay on top
 
-## The two features I actually use
+Select a region and extract the text without anything leaving your computer. Translation, table recognition and AI conversion do call online services, but they're opt-in — leave them off and nothing goes online.
 
-Select a region and extract the text without anything leaving your machine. Translation, table recognition and AI conversion are optional online services — leave them off and nothing goes online.
+Pinning keeps an image or a clipboard item above your other windows while you work next to it, and lets you organize or restore pins later. When you're coding against a spec, that beats switching windows every thirty seconds.
 
-Pinning is even better. Keep an image or a clipboard item on top of your other windows, work next to it, then organize or restore your pins later. Much less window-juggling when you're coding against a spec.
+Scrolling captures, arrows, highlights, blur, numbered steps, recording to GIF / APNG / WebP and optional MCP for compatible AI clients are all in there too. The feature list is longer than this; I'm not going to read it out.
 
-The rest is in there too: region, window, full monitor, delayed and scrolling captures; arrows, highlights, blur and numbered steps; screen recording with system or microphone audio, exporting video or GIF, APNG and WebP; and optional MCP so a compatible AI client can call supported Snow Shot tools. Long feature list, but I'm not going to read it all out to you.
-
-## Set a shortcut first
+## Bind a shortcut first
 
 One line on Windows with WinGet:
 
@@ -42,35 +40,31 @@ winget install --exact --id mg-chao.snow-shot --source winget
 
 Scoop users: `scoop bucket add extras` then `scoop install extras/snowshot`. On macOS 15+, `brew install --cask mg-chao/tap/snow-shot`, or grab a DMG / installer from [Releases](https://github.com/mg-chao/snow-shot/releases).
 
-Don't start capturing right away — go to Global Shortcuts and bind a key first. Then it's **press the key ↓ select ↓ annotate or read text ↓ copy, save or pin**.
+The first thing to do after installing isn't capturing — it's binding a key in Global Shortcuts. After that it's press the key ↓ select ↓ extract text or pin.
 
 ## Full edition or Mini
 
-Two packages are published, so don't grab the wrong one.
+Two packages are published, and the difference isn't just size.
 
-The full edition has everything, and its offline installer bundles the default OCR resources so it works out of the box. Mini keeps capture, annotation, pinning, recording and manual text recognition, downloading OCR models on demand — but drops QR, tables, Markdown/HTML/LaTeX, translation and API configuration. Its text-recognition button is hidden by default and automatic recognition of pinned content is off. Mini is Windows and Apple Silicon Macs only.
+The full edition bundles the default OCR resources in its offline installer, so text extraction works right after install. Mini drops QR codes, tables, Markdown / HTML / LaTeX, translation and API configuration, downloads OCR models on demand, hides the text-recognition button by default and leaves automatic recognition of pinned images off. Mini only ships for Windows and Apple Silicon Macs.
 
-When in doubt, take the full edition. No reason to switch later.
+When in doubt, take the full edition. Saving one model download isn't worth hunting for a hidden button the first time you need it.
 
-## The honest bits
+## A few boundaries
 
-macOS needs version 15 or newer. Online translation uses Bilibili's free translation API, so treat that as a bonus, not something to build a workflow on. The last commit was 2026-12-21 with 5 open issues — maintenance looks healthy.
+macOS needs version 15 or newer. Online translation uses Bilibili's free translation API — a bonus, not something to build a workflow on. The repo has 9,088 stars (checked 2026-12-22), its last commit was 2026-12-21, and 5 issues remain open, so maintenance looks active.
 
-Wondering about ShareX? We mentioned it in our free software collection. Snow Shot adds macOS support, local OCR and pinned images, plus English and Chinese interfaces.
+Compared with ShareX, which we mentioned in our free software collection, Snow Shot adds macOS support, local OCR and pinned images.
 
 ## FAQ
 
 ### Does OCR really run locally?
 
-Yes. The README specifies local OCR for text extraction, and the full offline installer includes the default OCR resources. Only translation, table recognition and AI conversion use online services.
+Yes. The README specifies local OCR for text extraction, and the full offline installer includes the default OCR resources. Translation, table recognition and AI conversion are the online parts.
 
 ### Is it free?
 
 Yes, GPL-3.0-or-later, available straight from the website and Releases with no paid tier.
-
-### Does it work on Windows and Mac?
-
-Windows x64 and ARM64; macOS 15 or newer, with exact architectures listed in each release. Mini supports Windows and Apple Silicon Macs only.
 
 ## Links
 
@@ -80,5 +74,3 @@ Windows x64 and ARM64; macOS 15 or newer, with exact architectures listed in eac
 - Downloads: https://github.com/mg-chao/snow-shot/releases
 - Edition differences: https://github.com/mg-chao/snow-shot/blob/main/docs/snow-shot-releases.md
 - Issue tracker: https://github.com/mg-chao/snow-shot/issues
-
-Not having to hand my screenshots to a cloud service was enough to replace my old setup.
