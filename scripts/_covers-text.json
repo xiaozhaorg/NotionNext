@@ -946,5 +946,13 @@
   "aliyun-esa-free-cdn-en": {
     "headline": "Unlimited-Traffic CDN, Free for Good",
     "subhead": "Alibaba Cloud ESA Free Tier, No Invite Needed"
+  },
+  "snow-shot-screenshot-tool": {
+    "headline": "截图取字贴图录屏，一个全包",
+    "subhead": "Snow Shot 免费开源 本地 OCR"
+  },
+  "snow-shot-screenshot-tool-en": {
+    "headline": "One App for Screenshots and OCR",
+    "subhead": "Snow Shot, Free and Offline-Friendly"
   }
 }
