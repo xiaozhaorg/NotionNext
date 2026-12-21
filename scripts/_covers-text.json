@@ -954,5 +954,13 @@
   "snow-shot-screenshot-tool-en": {
     "headline": "One App for Screenshots and OCR",
     "subhead": "Snow Shot, Free and Offline-Friendly"
+  },
+  "filee-drag-drop-converter": {
+    "headline": "拖一下就转完，不上传",
+    "subhead": "Filee 270 种格式 离线转换"
+  },
+  "filee-drag-drop-converter-en": {
+    "headline": "Drag. Drop. Converted.",
+    "subhead": "Filee, 270 Formats, No Uploads"
   }
 }
