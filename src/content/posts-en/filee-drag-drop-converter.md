@@ -16,116 +16,88 @@ coverAlt: "Filee drag-and-drop file conversion diagram"
 zhSlug: "filee-drag-drop-converter"
 ---
 
-Need to convert a HEIC photo — so you find an online site, upload it, then download it again?
+I had a HEIC photo to turn into a JPG. My first instinct was to search for an online converter, upload it, wait, download it back.
 
-Afraid to upload contracts or internal docs to a third-party server, so you install Office or LibreOffice instead?
+Then I thought about a contract or an internal spreadsheet. That's where the workflow stops — I'm not uploading those anywhere.
 
-One tool for PDF compression, another for video-to-GIF, another for e-books — until your desktop is full of icons?
+So I went looking for something local. LibreOffice felt heavy for this, and most dedicated converters only handle one family of files: one for images, one for PDFs, one for video.
 
-And every single time: open app ↓ click "Add file" ↓ hunt for the format ↓ choose an output folder ↓ hit start.
+Filee is the one I've actually kept around. Free and open source under MIT, 38,210 stars on GitHub when I checked on 2026-12-22 ([repo](https://github.com/KnifeLemon/Filee)). The killer feature isn't the format count. It's that **nothing gets uploaded**, and you don't need Office installed to convert a Word doc.
 
-**Filee collapses all of that into one gesture: hold Ctrl, drag the file onto the format ring that pops up at your cursor, and let go.**
+## One gesture, no window
 
-## 1. How It Works
+It doesn't open an app window. Hold `Ctrl` (`Option` on macOS), start dragging a file, and a ring of formats appears at your cursor with only the ones that fit. Drag a photo and you won't be offered "convert to Word."
 
-Filee is a free, open-source file converter under the MIT license, with 38,210 stars on GitHub (verified 2026-12-22, [repository](https://github.com/KnifeLemon/Filee)).
+Drop it on PNG and conversion starts right there, saving the result next to the original.
 
-No app window. Hold `Ctrl` (`Option` on macOS), drag any file, and a "donut" of formats opens next to your cursor — showing **only formats that make sense for that file**. Drop it on PNG, PDF or WebP and conversion starts immediately, saving the result beside the original.
+The first time I used it I actually paused — there was no "open the app" step. You can also drag straight out of a browser: an image, a file link, a download. Links are fetched without your browser's sign-in.
 
-✅ **No uploads**: everything runs on your computer; files never leave it.
+That's the whole thing to remember: **hold Ctrl ↓ drag ↓ drop on a format**.
 
-✅ **No Office required**: the README lists images, PDF, Word, Excel, PowerPoint, HWP, e-books, archives, fonts, CAD, 3D models and geospatial data — all without Microsoft Office, Hancom Office or LibreOffice.
+## Install
 
-✅ **Format count**: the README says 270 formats, while the repository description says 300+ (the two sources differ slightly; the README is the reference here).
-
-✅ **Only relevant formats shown**: drag a photo and you won't be offered "convert to Word".
-
-## 2. Install
-
-Grab the package for your OS from [GitHub Releases](https://github.com/KnifeLemon/Filee/releases/latest). On Windows, WinGet is one line:
+On Windows, one line:
 
 ```powershell
 winget install KnifeLemon.Filee
 ```
 
-- ✅ **Windows 10/11**: run `Filee-<version>-win-Setup.exe`, or unzip `win-Portable.zip` and run `Filee.exe`. On ARM PCs, pick the `win-arm64` package for native execution. Setup can also add the Explorer context menu, start-at-sign-in and the `filee` command.
-- ✅ **Linux x64/ARM64** (Ubuntu 22.04+): unpack and run `./install.sh` — no root needed, Python 3 required.
-- ✅ **macOS 13+ (preview)**: unpack and run `./install.sh`, or open the `.dmg` and drag Filee to Applications.
+Otherwise grab a package from [Releases](https://github.com/KnifeLemon/Filee/releases/latest) or find it in the Microsoft Store. On Linux (Ubuntu 22.04+), unpack and run `./install.sh` — no root, Python 3 required.
 
-Then remember the sequence:
+There's a macOS 13+ build too, but it's a preview and isn't notarized, so the first launch needs an "Open Anyway" click in System Settings → Privacy & Security. I'd wait on that one if you're on a Mac.
 
-**Hold Ctrl ↓ drag the file ↓ pick a format on the ring ↓ release, and the result lands beside the original**
+The README says 270 formats while the repo description says 300+; the two disagree, so I'd go with the README. Honestly, the ones you'll use day to day are images, PDF, Office files and archives — the rest is nice to have. Images, PDF, Word, Excel, PowerPoint, HWP and e-books work without Office or LibreOffice. A few marked formats pull in optional engines like Ghostscript, Pandoc or FFmpeg, downloaded only when you use them.
 
-## 3. Beyond Drag and Drop
+## The parts I keep coming back to
 
-✅ **Drag straight from the browser**: images, file links and downloads in Chrome, Edge, Firefox or Safari work the same way. Links are downloaded without your browser's sign-in state.
+**Clean for redaction.** Cover email addresses, phone numbers and card numbers on a screenshot, strip its metadata, and do the text recognition locally. I get more use out of this than the format conversion itself.
 
-✅ **One toolbar per file type**: quality, size, DPI, PDF pages and compression, video/audio settings, output folder and filenames — all as customizable presets. There's also a [preset gallery](https://filee.sh/presets) of community-shared presets.
-
-✅ **Flip the ring**: press `Tab` or scroll the mouse wheel while the ring is open to reach less common formats and tools.
-
-✅ **Fix before converting**: crop images, develop camera RAW (white balance, exposure, shadows, side-by-side preview), and use Clean to cover email addresses, phone and card numbers and strip metadata — with text recognition running locally.
-
-✅ **Sign PDFs**: draw, type or photograph a signature and stamp it onto a copy of a PDF (an image signature, not a certificate-based digital signature).
-
-✅ **Batch and automation**: parallel conversion of many files, automatic multi-step routes (e.g. HWP → HWPX → DOCX), and watch folders that convert whatever lands in them.
-
-✅ **Command line**: the installer adds the `filee` command, sharing the same engines and presets as the app:
+**Presets and the CLI.** Quality, size, DPI and PDF compression can be saved as presets, and there's a [preset gallery](https://filee.sh/presets) of community ones. For batches, use the bundled `filee` command:
 
 ```powershell
-filee convert photo.heic --to jpg
 filee convert *.png --to webp --quality 80 -o converted
 filee watch D:\Inbox --to pdf --move-originals
 ```
 
-## 4. What "No Uploads" Means in Practice
+That second one watches a folder and converts anything you drop in.
 
-The README's privacy policy is refreshingly direct: conversion happens locally, with no usage data and no telemetry.
+There's also RAW development, image-based PDF signing, flipping the ring with Tab, and watch folders. All real features — I'm just not going to list every one of them at you.
 
-It connects to the internet only for specific things: checking GitHub for a new release shortly after startup (disable in Settings → About), downloading an update when you ask, downloading optional conversion engines and OCR languages on demand, loading the preset gallery while its window is open, and downloading a link you drag in from a browser.
+## On privacy, specifically
 
-In other words, **the conversion itself is completely offline**.
+The README's privacy policy is fairly plain: conversion runs locally, with no usage data and no telemetry.
 
-## 5. Caveats to Know First
+The only network calls are checking GitHub for a new release on startup (turn it off in Settings → About), downloading an update when you ask, fetching optional engines, loading the preset gallery, and downloading a link you dragged out of a browser. The conversion itself is completely offline.
 
-- **Some formats need optional engines**: marked formats download Ghostscript, LibreOffice, Pandoc, calibre or FFmpeg only when needed — see [engines](https://github.com/KnifeLemon/Filee/blob/main/docs/ENGINES.md).
-- **macOS is still a preview**: packages aren't notarized, so allow the first launch in System Settings → Privacy & Security → Open Anyway. Windows and Linux are the primary targets.
-- **No drag gestures on Wayland**: Linux drag gestures require X11; on Wayland use the drop zone and your file manager's right-click menu.
-- **Old Windows 10 builds may not start**: on PCs with CET support and a long-overdue update cycle, Filee and Setup can exit immediately. Installing the latest cumulative update fixes it; otherwise the README gives two PowerShell commands to disable UserShadowStack for `Filee.exe` and `filee-cli.exe`.
-- **Still young**: the repo was created on 2026-09-29 and currently has 165 open issues, so edge-case format failures are possible.
+## A few rough edges
+
+On older Windows 10 builds, if the CPU supports CET and the system hasn't been patched in a long time, double-clicking Filee may do nothing at all. Installing the latest cumulative update usually fixes it; if you can't, the README has two PowerShell commands to disable UserShadowStack for `Filee.exe`.
+
+On Linux with Wayland, drag gestures don't work — use the drop zone or your file manager's context menu instead. Gestures need X11.
+
+The repo was only created in 2026-09 and still has 165 open issues, so don't be surprised if an obscure format fails.
 
 ## FAQ
 
-### Is Filee really free?
+### Does it really not upload anything?
 
-Yes. It's MIT-licensed open source with no paid tier or conversion limits. The author accepts sponsorships, but they don't gate features.
+The README says "Filee converts files on your own computer and never uploads them." Conversion makes no network calls; the exceptions above are things you trigger yourself.
 
-### Are my files uploaded during conversion?
+### No Office install needed?
 
-No. The README states "Filee converts files on your own computer and never uploads them" and sends no telemetry. Network access is limited to the explicit cases listed above.
-
-### Do I really not need Office?
-
-The README states common images, PDF, Word, Excel, PowerPoint, HWP, e-books and archives work without Office, Hancom Office or LibreOffice. A few formats marked in the format list require an optional open-source engine downloaded on demand.
+Common images, PDF, Word, Excel, PowerPoint, HWP, e-books and archives need nothing extra. A few formats marked in the list require an optional open-source engine downloaded on demand.
 
 ### Does it work on Mac?
 
-Yes, macOS 13+ is supported as a preview build — not notarized, so the first launch needs manual approval. `install.sh` adds the `filee` command.
+Yes, macOS 13+ — but as an unnotarized preview that needs manual approval on first launch.
 
-### What about WebP, HEIC and GIF?
+## Links
 
-Image conversion is a core strength: HEIC → JPG and PNG → WebP are official CLI examples. The built-in video-to-GIF preset targets 12 fps and caps width at 480 px, with playback speed adjustable in the preset editor.
+- Website: https://filee.sh
+- Repository: https://github.com/KnifeLemon/Filee
+- Downloads: https://github.com/KnifeLemon/Filee/releases/latest
+- CLI docs: https://filee.sh/cli/
+- Preset gallery: https://filee.sh/presets
+- Engines: https://github.com/KnifeLemon/Filee/blob/main/docs/ENGINES.md
 
-## Resources
-
-- ✅ Official website: https://filee.sh
-- ✅ GitHub repository: https://github.com/KnifeLemon/Filee
-- ✅ Downloads: https://github.com/KnifeLemon/Filee/releases/latest
-- ✅ Command line docs: https://filee.sh/cli/
-- ✅ Preset gallery: https://filee.sh/presets
-- ✅ Engines: https://github.com/KnifeLemon/Filee/blob/main/docs/ENGINES.md
-- ✅ Privacy policy: https://github.com/KnifeLemon/Filee#privacy-policy
-
-*Data verified on 2026-12-22 from Filee's official README, repository page and GitHub API.*
-
-A converter that never uploads, needs no Office and finishes in one drag deserves a spot on your desktop. What do you use today — tell us in the comments, and follow the channel for more open-source breakdowns.
+Not uploading your files is reason enough to give it a spot on the desktop.

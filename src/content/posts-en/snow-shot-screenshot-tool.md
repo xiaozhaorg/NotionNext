@@ -16,125 +16,69 @@ coverAlt: "Snow Shot screenshot and annotation tool interface"
 zhSlug: "snow-shot-screenshot-tool"
 ---
 
-Take a screenshot, then need to read the text inside it — so you open an OCR app?
+Taking the screenshot is the easy part. It's everything after that gets messy.
 
-Want to keep a reference visible next to your code — so you install a pinning tool?
+Want the text inside it — open an OCR app. Want to keep a reference pinned beside your code — install a pinning tool. Want to record a walkthrough — launch a screen recorder.
 
-Need to record a quick walkthrough — so you launch a screen recorder, then another converter for GIF?
+And some screenshots you just don't want to send to a cloud OCR service: chat logs, internal dashboards, that kind of thing.
 
-And the part that really gets to you: **some of those screenshots contain private information, and sending them to a cloud OCR service feels wrong**.
+Snow Shot puts all of this into one free, open-source app for Windows and macOS, with 9,088 stars on GitHub as of 2026-12-22 ([repo](https://github.com/mg-chao/snow-shot)) under GPL-3.0-or-later. Two things sold me on it: **OCR runs locally**, and **you can pin images above other windows**. There's a lot else in there, but those two alone are worth the install.
 
-One free, open-source app handles all of it. Here's how to install Snow Shot, what it replaces, and which edition to download.
+## The two features I actually use
 
-## 1. What Does It Replace
+Select a region and extract the text without anything leaving your machine. Translation, table recognition and AI conversion are optional online services — leave them off and nothing goes online.
 
-Snow Shot is a free, open-source screenshot and screen recording tool for Windows and macOS, with 9,088 stars on GitHub (verified 2026-12-22) under GPL-3.0-or-later.
+Pinning is even better. Keep an image or a clipboard item on top of your other windows, work next to it, then organize or restore your pins later. Much less window-juggling when you're coding against a spec.
 
-✅ **Capture**: region, focused window, current monitor, delayed capture and scrolling screenshots.
+The rest is in there too: region, window, full monitor, delayed and scrolling captures; arrows, highlights, blur and numbered steps; screen recording with system or microphone audio, exporting video or GIF, APNG and WebP; and optional MCP so a compatible AI client can call supported Snow Shot tools. Long feature list, but I'm not going to read it all out to you.
 
-✅ **Annotate**: arrows, shapes, text, numbered steps, highlights and blur — also works on images you already have.
+## Set a shortcut first
 
-✅ **Extract text**: local OCR plus QR code reading. Translation, table recognition and AI conversion are optional online services; leave them off and nothing goes online.
-
-✅ **Pin**: keep images and clipboard content above other windows, organize and restore your pins. Handy when you're coding against a spec.
-
-✅ **Record**: capture your screen with optional system or microphone audio, and export video or GIF, APNG and WebP animations.
-
-✅ **Extras**: stitch images, split them, or sketch on a full-screen canvas.
-
-✅ **Make it yours**: custom shortcuts, toolbars, themes and export settings, with English, Simplified Chinese and Traditional Chinese interfaces.
-
-✅ **Connect to your workflow**: optionally enable MCP so a compatible AI client can call supported Snow Shot tools.
-
-One app for capture → annotate → read → pin → record. Four or five desktop icons fewer.
-
-## 2. Install It in One Command
-
-The simplest route is [GitHub Releases](https://github.com/mg-chao/snow-shot/releases) — pick the package for your OS and processor. Windows gets an installer or portable ZIP; the full offline installer includes the default OCR resources. macOS 15+ gets DMG and Homebrew builds.
-
-If you prefer a package manager:
-
-**Windows · WinGet** (includes default OCR resources):
+One line on Windows with WinGet:
 
 ```powershell
 winget install --exact --id mg-chao.snow-shot --source winget
 ```
 
-**Windows · Scoop** (x64 portable edition):
+Scoop users: `scoop bucket add extras` then `scoop install extras/snowshot`. On macOS 15+, `brew install --cask mg-chao/tap/snow-shot`, or grab a DMG / installer from [Releases](https://github.com/mg-chao/snow-shot/releases).
 
-```powershell
-scoop bucket add extras
-scoop install extras/snowshot
-```
+Don't start capturing right away — go to Global Shortcuts and bind a key first. Then it's **press the key ↓ select ↓ annotate or read text ↓ copy, save or pin**.
 
-**macOS · Homebrew**:
+## Full edition or Mini
 
-```sh
-brew update
-brew install --cask mg-chao/tap/snow-shot
-```
+Two packages are published, so don't grab the wrong one.
 
-Then set a shortcut before you start:
+The full edition has everything, and its offline installer bundles the default OCR resources so it works out of the box. Mini keeps capture, annotation, pinning, recording and manual text recognition, downloading OCR models on demand — but drops QR, tables, Markdown/HTML/LaTeX, translation and API configuration. Its text-recognition button is hidden by default and automatic recognition of pinned content is off. Mini is Windows and Apple Silicon Macs only.
 
-**Open Global Shortcuts ↓ bind a key to a capture action ↓ select and annotate ↓ copy, save or pin the result**
+When in doubt, take the full edition. No reason to switch later.
 
-## 3. Full Edition or Mini
+## The honest bits
 
-Two builds are published — don't grab the wrong one:
+macOS needs version 15 or newer. Online translation uses Bilibili's free translation API, so treat that as a bonus, not something to build a workflow on. The last commit was 2026-12-21 with 5 open issues — maintenance looks healthy.
 
-| Item | Snow Shot (Full) | Snow Shot Mini |
-|---|---|---|
-| Capture / annotate / pin / record | ✅ | ✅ |
-| Text recognition | ✅ with default OCR resources | ✅ manual only, OCR models downloaded on demand |
-| QR, table, Markdown, HTML, LaTeX, translation | ✅ | ❌ |
-| Extended features and API configuration | ✅ | ❌ |
-| Platforms | Windows x64/ARM64, macOS 15+ | Windows, Apple Silicon Macs |
-
-- **Full edition**: everything at once, and the offline installer bundles OCR resources so it works right away. Downside: a larger download.
-- **Mini**: lighter, keeps only the everyday tools and downloads OCR models when needed. Downside: drops QR, translation, tables and API configuration; its text-recognition toolbar button is hidden by default and automatic recognition of pinned content is off.
-
-When in doubt, take the full edition. WinGet and Scoop cover Windows; Mac users go with Homebrew or a DMG.
-
-## 4. Details Worth Knowing
-
-- ✅ **Local OCR**: text extraction runs locally, so private screenshots don't leave your machine. Translation, table recognition and AI conversion are the optional online parts.
-- ✅ **Actually open source**: built with C++ / Qt and Rust under GPL-3.0-or-later.
-- ✅ **Actively maintained**: last commit 2026-12-21, with 5 open issues (verified 2026-12-22).
-- ✅ **Chinese UI**: Simplified Chinese, Traditional Chinese and English.
-
-The honest caveats: macOS requires version 15 or newer; Mini cuts a lot of features; and online translation relies on Bilibili's free translation API, so treat it as a bonus rather than a core dependency.
+Wondering about ShareX? We mentioned it in our free software collection. Snow Shot adds macOS support, local OCR and pinned images, plus English and Chinese interfaces.
 
 ## FAQ
 
-### Is Snow Shot really free?
-
-Yes. It's open source under GPL-3.0-or-later, available directly from the website and GitHub Releases with no paid tier.
-
 ### Does OCR really run locally?
 
-Yes. The README specifies local OCR for text extraction, and the full offline installer includes the default OCR resources. Only translation, table recognition and AI conversion use optional online services.
+Yes. The README specifies local OCR for text extraction, and the full offline installer includes the default OCR resources. Only translation, table recognition and AI conversion use online services.
+
+### Is it free?
+
+Yes, GPL-3.0-or-later, available straight from the website and Releases with no paid tier.
 
 ### Does it work on Windows and Mac?
 
-Windows supports x64 and ARM64; macOS requires 15 or newer (Apple Silicon / Intel — check the specific release for available architectures). Mini supports Windows and Apple Silicon Macs only.
+Windows x64 and ARM64; macOS 15 or newer, with exact architectures listed in each release. Mini supports Windows and Apple Silicon Macs only.
 
-### How is it different from ShareX?
+## Links
 
-We mentioned ShareX in our free software collection. Snow Shot stands out by supporting macOS as well, focusing on local OCR and pinned images, and offering optional MCP integration for AI clients, with English and Chinese interfaces.
+- Website: https://snowshot.top
+- Chinese site: https://snowshot.top/zh
+- Repository: https://github.com/mg-chao/snow-shot
+- Downloads: https://github.com/mg-chao/snow-shot/releases
+- Edition differences: https://github.com/mg-chao/snow-shot/blob/main/docs/snow-shot-releases.md
+- Issue tracker: https://github.com/mg-chao/snow-shot/issues
 
-### Can I build it myself?
-
-Yes. It's built with C++ / Qt and Rust; the [development guide](https://github.com/mg-chao/snow-shot/blob/main/docs/development.md) covers setup, and the source lives in [snow-apps](https://github.com/mg-chao/snow-apps).
-
-## Resources
-
-- ✅ Official website: https://snowshot.top
-- ✅ Chinese website: https://snowshot.top/zh
-- ✅ GitHub repository: https://github.com/mg-chao/snow-shot
-- ✅ Downloads: https://github.com/mg-chao/snow-shot/releases
-- ✅ Edition differences: https://github.com/mg-chao/snow-shot/blob/main/docs/snow-shot-releases.md
-- ✅ Issue tracker: https://github.com/mg-chao/snow-shot/issues
-
-*Data verified on 2026-12-22 from Snow Shot's official README (English and Chinese) and GitHub repository page.*
-
-Screenshots deserve a tool that's capable and doesn't need the cloud. What are you using right now — drop it in the comments, and follow the channel for more open-source breakdowns.
+Not having to hand my screenshots to a cloud service was enough to replace my old setup.
