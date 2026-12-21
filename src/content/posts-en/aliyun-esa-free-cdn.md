@@ -76,7 +76,7 @@ The international free tier needs no invitation code — just activate:
 
 **3. Pick the Entrance plan** — on the plan selection page choose the free (Entrance) tier, then CNAME your domain to the address it provides and wait for DNS to propagate.
 
-No referrals, no invitation code. This is a different thing from the domestic site's "refer friends for quota" campaign.
+No referrals, no invitation code.
 
 ## 5. What It Can and Can't Do
 
@@ -91,17 +91,7 @@ But here's the honest part:
 
 So the sensible use is personal sites, overseas blogs, staging environments and non-core workloads — great value to get for free. For revenue-critical business, move to a paid tier.
 
-## 6. What About That "Refer Friends for a Plan" Campaign
-
-If you arrived via an invitation link, you may have landed on a page about "invite friends to get a free plan and vouchers."
-
-Here's the honest note: **that's a domestic-site referral campaign that ran from 2025-12-11 to 2026-03-15 — it has already ended.**
-
-The leaderboards, vouchers and physical prizes on that page were part of the old campaign and can no longer be claimed. The international free tier doesn't go through that process at all — just open the Entrance tier in the console.
-
-Don't get sidetracked by an expired campaign page, and don't click invitation links with tracking codes shared by others — that only credits someone else's referral count.
-
-## 7. How It Compares with EdgeOne and Cloudflare
+## 6. How It Compares with EdgeOne and Cloudflare
 
 The boundaries are fairly clear:
 
@@ -128,7 +118,7 @@ The international Entrance edition is labeled "Eternal-Free" — an ongoing free
 The free tier's acceleration region excludes mainland China. For domestic visitors, use EdgeOne or a domestic CDN.
 
 ### Do I need an invitation code or referrals?
-The international free tier needs neither — activate directly in the console. The domestic "refer friends for quota" campaign ended on 2026-03-15.
+No — activate directly in the console.
 
 ### Is the free tier traffic really unlimited?
 The international Entrance edition is officially "Unlimited free traffic." The domestic free plan is positioned for testing and not for high-traffic workloads — don't treat it as a core production environment.
@@ -138,4 +128,4 @@ ESA for overseas visitors, EdgeOne for domestic visitors. They cover different d
 
 ---
 
-*Data verified on 2026-12-21, sourced from Alibaba Cloud's official campaign page and product documentation. Free policies and campaign periods may change — check the official pages for current terms before activating.*
+*Data verified on 2026-12-21, sourced from Alibaba Cloud's official campaign page and product documentation. Free policies may change — check the official pages for current terms before activating.*
