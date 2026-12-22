@@ -978,5 +978,13 @@
   "nectarlink-phone-pc-link-en": {
     "headline": "Your Phone, On Your PC",
     "subhead": "NectarLink · One App Instead of Three"
+  },
+  "aerial-tv-clean-launcher": {
+    "headline": "给国产电视换块干净桌面",
+    "subhead": "Aerial · 开机广告仍在"
+  },
+  "aerial-tv-clean-launcher-en": {
+    "headline": "A Clean Launcher for Chinese TVs",
+    "subhead": "Aerial · Boot Ads Still Stay"
   }
 }
