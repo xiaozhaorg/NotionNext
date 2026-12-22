@@ -962,5 +962,13 @@
   "filee-drag-drop-converter-en": {
     "headline": "270 Formats, No Office, No Upload",
     "subhead": "Filee · Hold Ctrl and Drag"
+  },
+  "oink-keyboard-mouse-sharing": {
+    "headline": "两台电脑，一套键鼠",
+    "subhead": "Oink · 剪贴板也跟着过去"
+  },
+  "oink-keyboard-mouse-sharing-en": {
+    "headline": "One Keyboard, Two Desks",
+    "subhead": "Oink · Clipboard Included"
   }
 }
