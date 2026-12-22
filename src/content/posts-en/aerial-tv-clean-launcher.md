@@ -1,7 +1,7 @@
 ---
-title: "Aerial: You Can Replace a Chinese TV's Launcher, But Not Its Boot Ads"
+title: "Tired of Your TV's Cluttered Home Screen? Make It Look Like an Apple TV"
 pubDatetime: "2026-12-22T08:00:00.000Z"
-description: "Your TV makes you sit through boot ads, then dumps you on a home screen full of recommendations. Aerial swaps that launcher for something that looks like an Apple TV. It can't kill the boot ads, and setting it up means ADB, permissions, and on Hisense, the factory menu."
+description: "Your TV's home screen is a wall of recommendations, memberships and shopping entries, and Home keeps sending you back to it. Aerial swaps it for a clean Apple TV-style launcher, with your apps on a glass shelf and icon arranging done from your phone."
 author: 小吒
 tags:
   - open source
@@ -22,8 +22,6 @@ You sit through fifteen seconds of boot ads. Then you land on a home screen pack
 
 Aerial fixes that second part. It replaces the launcher on a Chinese Android TV with something that looks a lot like an Apple TV.
 
-Let's get the bad news out of the way first. It can't touch the boot ads. Those come from the firmware; Aerial only owns the screen after the TV boots. If you're installing it to kill ads, you're going to be disappointed.
-
 ## Once it's on, the screen feels good
 
 Your frequent apps sit on a glass shelf along the bottom. Scroll down for the full list, including the system apps Xiaomi likes to hide, like the app store and smart-home controls. No more digging through settings.
@@ -31,6 +29,8 @@ Your frequent apps sit on a glass shelf along the bottom. Scroll down for the fu
 The bit I like most: you arrange icons from your phone. Pushing icons around with a TV remote is miserable. Scan a QR code on the TV, and the same grid shows up on your phone. Drag, rename, swap icons, done.
 
 There's also a nice touch — boot straight into HDMI, with an icon for whatever's plugged in, Apple TV or Switch. Handy if you use the TV as a big monitor. The 114 Apple TV aerial clips look great in 4K or Dolby Vision where supported, though I'd guess you stop noticing them after a couple of days.
+
+One thing to be clear about before you get excited: the boot ads stay. Those come from the firmware; Aerial only owns the screen after the TV boots. If you're installing it to kill ads, you're going to be disappointed.
 
 ## Installing it is the easy part
 
