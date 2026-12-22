@@ -970,5 +970,13 @@
   "oink-keyboard-mouse-sharing-en": {
     "headline": "One Keyboard, Two Desks",
     "subhead": "Oink · Clipboard Included"
+  },
+  "nectarlink-phone-pc-link": {
+    "headline": "手机电脑合为一体",
+    "subhead": "NectarLink · 不用装三个软件"
+  },
+  "nectarlink-phone-pc-link-en": {
+    "headline": "Your Phone, On Your PC",
+    "subhead": "NectarLink · One App Instead of Three"
   }
 }
