@@ -986,5 +986,13 @@
   "aerial-tv-clean-launcher-en": {
     "headline": "A Clean Home Screen for Your TV",
     "subhead": "Aerial · Rearrange from Your Phone"
+  },
+  "motty-native-ssh-client": {
+    "headline": "一个窗口装下 SSH 和传文件",
+    "subhead": "Motty · 不用 Electron"
+  },
+  "motty-native-ssh-client-en": {
+    "headline": "One Window for SSH and Files",
+    "subhead": "Motty · No Webview"
   }
 }
