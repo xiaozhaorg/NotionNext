@@ -994,5 +994,13 @@
   "motty-native-ssh-client-en": {
     "headline": "One Window for SSH and Files",
     "subhead": "Motty · No Webview"
+  },
+  "cups-web-home-print-server": {
+    "headline": "USB 打印机挂上去，全家直接打",
+    "subhead": "cups-web · 网页里先预览"
+  },
+  "cups-web-home-print-server-en": {
+    "headline": "Put Your USB Printer on the LAN",
+    "subhead": "cups-web · Preview Before You Print"
   }
 }
