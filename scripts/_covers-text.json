@@ -1002,5 +1002,13 @@
   "cups-web-home-print-server-en": {
     "headline": "Put Your USB Printer on the LAN",
     "subhead": "cups-web · Preview Before You Print"
+  },
+  "arcmd-native-markdown-editor": {
+    "headline": "百万字 Markdown，输入 0.107 毫秒",
+    "subhead": "ArcMD · 没套 Electron"
+  },
+  "arcmd-native-markdown-editor-en": {
+    "headline": "1M Characters, 0.107 ms Input",
+    "subhead": "ArcMD · No Electron"
   }
 }
